@@ -1,0 +1,278 @@
+{
+    "input_path": "vlm_in/20260925540585_p7.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1654,
+    "height": 2340,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "岡谷鋼機株(7485)令和9年2月期第2四半期（中間期）決算短信",
+            "block_bbox": [
+                715,
+                71,
+                1457,
+                102
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    715.0,
+                    71.0
+                ],
+                [
+                    1457.0,
+                    71.0
+                ],
+                [
+                    1457.0,
+                    102.0
+                ],
+                [
+                    715.0,
+                    102.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "（单位：百万円）",
+            "block_bbox": [
+                1276,
+                159,
+                1454,
+                189
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    1276.0,
+                    159.0
+                ],
+                [
+                    1454.0,
+                    159.0
+                ],
+                [
+                    1454.0,
+                    189.0
+                ],
+                [
+                    1276.0,
+                    189.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>前連結会計年度\\n(令和8年2月28日)</td><td>当中間連結会計期間\\n(令和8年8月31日)</td></tr><tr><td>負債の部</td><td></td><td></td></tr><tr><td>流動負債</td><td></td><td></td></tr><tr><td>支払手形及び買掛金</td><td>135,772</td><td>137,560</td></tr><tr><td>電子記録債務</td><td>38,316</td><td>26,984</td></tr><tr><td>短期借入金</td><td>124,998</td><td>142,914</td></tr><tr><td>未払法人税等</td><td>6,828</td><td>7,096</td></tr><tr><td>賞与引当金</td><td>2,845</td><td>3,170</td></tr><tr><td>その他</td><td>30,227</td><td>31,166</td></tr><tr><td>流動負債合計</td><td>338,989</td><td>348,893</td></tr><tr><td>固定負債</td><td></td><td></td></tr><tr><td>長期借入金</td><td>36,032</td><td>32,329</td></tr><tr><td>綠延税金負債</td><td>99,347</td><td>94,276</td></tr><tr><td>役員退職慰労引当金</td><td>1,211</td><td>1,180</td></tr><tr><td>退職給付に係る負債</td><td>3,995</td><td>4,031</td></tr><tr><td>その他</td><td>3,906</td><td>4,025</td></tr><tr><td>固定負債合計</td><td>144,494</td><td>135,842</td></tr><tr><td>負債合計</td><td>483,484</td><td>484,735</td></tr><tr><td>純資産の部</td><td></td><td></td></tr><tr><td>株主資本</td><td></td><td></td></tr><tr><td>資本金</td><td>9,128</td><td>9,128</td></tr><tr><td>資本剰余金</td><td>7,888</td><td>7,888</td></tr><tr><td>利益剰余金</td><td>264,511</td><td>281,915</td></tr><tr><td>自己株式</td><td>△518</td><td>△519</td></tr><tr><td>株主資本合計</td><td>281,010</td><td>298,413</td></tr><tr><td>その他の包括利益累計額</td><td></td><td></td></tr><tr><td>その他有価証券評価差額金</td><td>175,846</td><td>164,993</td></tr><tr><td>繰延ヘッジ損益</td><td>860</td><td>572</td></tr><tr><td>為替換算調整勘定</td><td>15,488</td><td>15,484</td></tr><tr><td>退職給付に係る調整累計額</td><td>23,057</td><td>21,539</td></tr><tr><td>その他の包括利益累計額合計</td><td>215,252</td><td>202,589</td></tr><tr><td>非支配株主持分</td><td>21,417</td><td>22,484</td></tr><tr><td>純資産合計</td><td>517,680</td><td>523,487</td></tr><tr><td>負債純資産合計</td><td>1,001,164</td><td>1,008,223</td></tr></table>",
+            "block_bbox": [
+                150,
+                180,
+                1470,
+                1519
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    150.0,
+                    180.0
+                ],
+                [
+                    1470.0,
+                    180.0
+                ],
+                [
+                    1470.0,
+                    1519.0
+                ],
+                [
+                    150.0,
+                    1519.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "5",
+            "block_bbox": [
+                813,
+                2240,
+                843,
+                2266
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    813.0,
+                    2240.0
+                ],
+                [
+                    842.0,
+                    2240.0
+                ],
+                [
+                    842.0,
+                    2265.0
+                ],
+                [
+                    813.0,
+                    2265.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8224920630455017,
+                "coordinate": [
+                    715,
+                    71,
+                    1457,
+                    102
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        715.0,
+                        71.0
+                    ],
+                    [
+                        1457.0,
+                        71.0
+                    ],
+                    [
+                        1457.0,
+                        102.0
+                    ],
+                    [
+                        715.0,
+                        102.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.41246673464775085,
+                "coordinate": [
+                    1276,
+                    159,
+                    1454,
+                    189
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1276.0,
+                        159.0
+                    ],
+                    [
+                        1454.0,
+                        159.0
+                    ],
+                    [
+                        1454.0,
+                        189.0
+                    ],
+                    [
+                        1276.0,
+                        189.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9609740972518921,
+                "coordinate": [
+                    150,
+                    180,
+                    1470,
+                    1519
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        150.0,
+                        180.0
+                    ],
+                    [
+                        1470.0,
+                        180.0
+                    ],
+                    [
+                        1470.0,
+                        1519.0
+                    ],
+                    [
+                        150.0,
+                        1519.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6504201292991638,
+                "coordinate": [
+                    813,
+                    2240,
+                    843,
+                    2266
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        813.0,
+                        2240.0
+                    ],
+                    [
+                        842.0,
+                        2240.0
+                    ],
+                    [
+                        842.0,
+                        2265.0
+                    ],
+                    [
+                        813.0,
+                        2265.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

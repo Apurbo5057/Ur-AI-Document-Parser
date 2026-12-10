@@ -1,7 +1,15 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# LaTeX build files
 *.aux
 *.log
 *.out
-.git_nested_bak/
+!runs/kaggle/*/*.log
+
+# local outputs (see README: python -m bsparse parse ... --out out)
+/out/
+/vlm_in/
+/vlm_out/
+/results.zip

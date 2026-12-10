@@ -1,0 +1,1182 @@
+[{"stream_name":"stderr","time":7.7819647849999996,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.782003607,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.78201035,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.782013855,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.400350504,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.400379002,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.400385543,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.400389303,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":41.402603272,"data":"repo: /kaggle/input/datasets/mosharafapurbo/bs-parser-code -\u003e /kaggle/working/bs-parser\n"}
+,{"stream_name":"stdout","time":41.402632842,"data":"$ /usr/bin/python3 -m pip install -q pdfplumber apted pytest\n"}
+,{"stream_name":"stdout","time":48.42460729,"data":"[exit 0 after 7.0 s]\n"}
+,{"stream_name":"stdout","time":48.425790645,"data":"$ nvidia-smi\n"}
+,{"stream_name":"stdout","time":48.458641235,"data":"Thu Oct 22 14:14:12 2026       \n"}
+,{"stream_name":"stdout","time":48.458666791,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":48.459571541,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":48.460497635,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":48.461457647,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":48.462364409,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":48.463115516,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":48.463898859,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":48.488771809,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":48.489662987,"data":"| N/A   45C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":48.490615968,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":48.4915488,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":48.492486927,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":48.493381642,"data":"| N/A   46C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":48.494320191,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":48.495293347,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":48.496245161,"data":"\n"}
+,{"stream_name":"stdout","time":48.497271715,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":48.498118536,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":48.499164011,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":48.500010089,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":48.500842799,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":48.501608744,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":48.50237373,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":48.817736534,"data":"[exit 0 after 0.4 s]\n"}
+,{"stream_name":"stdout","time":48.868775525,"data":"{'python': '3.13.15', 'platform': 'Linux-6.18.48+-x86_64-with-glibc2.39', 'cpus': 4, 'gpu': ['Tesla T4, 15360 MiB, 580.178.04', 'Tesla T4, 15360 MiB, 580.178.04'], 'packages': {'pdfplumber': '0.11.10', 'pypdfium2': '5.14.0', 'pillow': '12.3.0', 'apted': '1.0.3', 'pytest': '8.4.2', 'numpy': '2.1.3', 'torch': '2.11.0+cu128', 'transformers': '5.16.1'}}\n"}
+,{"stream_name":"stdout","time":48.883491588,"data":"data: /kaggle/input/datasets/mosharafapurbo/bs-parser-tdnet-sample 30 PDFs, 30 XBRL archives\n"}
+,{"stream_name":"stdout","time":48.900172278,"data":"Writing /kaggle/working/run_scripts/gpu_peak.py\n"}
+,{"stream_name":"stdout","time":48.913195096,"data":"Writing /kaggle/working/run_scripts/reader_tf32.py\n"}
+,{"stream_name":"stdout","time":48.925067595,"data":"Writing /kaggle/working/run_scripts/reader_paddle.py\n"}
+,{"stream_name":"stdout","time":48.937538142,"data":"$ /usr/bin/python3 benchmark/xbrl_key.py /kaggle/input/datasets/mosharafapurbo/bs-parser-tdnet-sample results/benchmark/keys\n"}
+,{"stream_name":"stdout","time":150.888410118,"data":"58 pages from 30 documents; failed: {}\n"}
+,{"stream_name":"stdout","time":151.001005109,"data":"[exit 0 after 102.1 s]\n"}
+,{"stream_name":"stdout","time":151.002154841,"data":"58 pages; keys that failed: {}\n"}
+,{"stream_name":"stdout","time":159.742150219,"data":"58 page images\n"}
+,{"stream_name":"stdout","time":159.755614012,"data":"$ /usr/bin/python3 -m pip install -q 'transformers\u003e=5.0.0'\n"}
+,{"stream_name":"stdout","time":163.155802618,"data":"[exit 0 after 3.4 s]\n"}
+,{"stream_name":"stdout","time":163.156674907,"data":"$ /usr/bin/python3 /kaggle/working/run_scripts/reader_tf32.py results/kaggle_run/runs/paddleocr_vl_16_tf32.run.json\n"}
+,{"stream_name":"stdout","time":194.741080216,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":194.750841762,"data":"[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}\n"}
+,{"stream_name":"stdout","time":213.599840953,"data":"\n"}
+,{"stream_name":"stdout","time":214.490005556,"data":"[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.\n"}
+,{"stream_name":"stdout","time":216.795265462,"data":"[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.\n"}
+,{"stream_name":"stdout","time":217.128805402,"data":"[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}\n"}
+,{"stream_name":"stdout","time":219.58715774,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":227.157301353,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 118, 'max_new_tokens': 512, 'seconds': 7.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":227.158169173,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":235.993625602,"data":"  256 new tokens, 29.1 tokens/s\n"}
+,{"stream_name":"stdout","time":242.170610674,"data":"  512 new tokens, 34.2 tokens/s\n"}
+,{"stream_name":"stdout","time":248.351843387,"data":"  768 new tokens, 36.3 tokens/s\n"}
+,{"stream_name":"stdout","time":254.575510702,"data":"  1024 new tokens, 37.4 tokens/s\n"}
+,{"stream_name":"stdout","time":257.833924703,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1158, 'max_new_tokens': 4096, 'seconds': 30.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":257.846255968,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":262.545359654,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 129, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":262.545392699,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":271.788170831,"data":"  256 new tokens, 27.8 tokens/s\n"}
+,{"stream_name":"stdout","time":277.904565843,"data":"  512 new tokens, 33.4 tokens/s\n"}
+,{"stream_name":"stdout","time":284.057537954,"data":"  768 new tokens, 35.8 tokens/s\n"}
+,{"stream_name":"stdout","time":289.028983893,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 973, 'max_new_tokens': 4096, 'seconds': 26.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":289.042560444,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":294.275823875,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 145, 'max_new_tokens': 512, 'seconds': 5.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":294.276588852,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":303.577450204,"data":"  256 new tokens, 27.6 tokens/s\n"}
+,{"stream_name":"stdout","time":309.67264157,"data":"  512 new tokens, 33.3 tokens/s\n"}
+,{"stream_name":"stdout","time":312.650710179,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 634, 'max_new_tokens': 4096, 'seconds': 18.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":312.666215803,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":318.040334319,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 150, 'max_new_tokens': 512, 'seconds': 5.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":318.041132548,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":327.457853378,"data":"  256 new tokens, 27.3 tokens/s\n"}
+,{"stream_name":"stdout","time":333.626238252,"data":"  512 new tokens, 32.9 tokens/s\n"}
+,{"stream_name":"stdout","time":335.272122321,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 580, 'max_new_tokens': 4096, 'seconds': 17.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":335.286857372,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":339.971222517,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 116, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":339.972127606,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":349.577499038,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":353.241350645,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 408, 'max_new_tokens': 4096, 'seconds': 13.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":353.255862513,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":358.10683047,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 122, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":358.107685625,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":367.783759992,"data":"  256 new tokens, 26.5 tokens/s\n"}
+,{"stream_name":"stdout","time":373.974260227,"data":"  512 new tokens, 32.3 tokens/s\n"}
+,{"stream_name":"stdout","time":380.121486901,"data":"  768 new tokens, 34.9 tokens/s\n"}
+,{"stream_name":"stdout","time":380.337557285,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 777, 'max_new_tokens': 4096, 'seconds': 22.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":380.352575568,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":385.314347453,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 128, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":385.315174158,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":394.894506724,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":401.033847026,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":407.142659261,"data":"  768 new tokens, 35.2 tokens/s\n"}
+,{"stream_name":"stdout","time":413.241779904,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1020, 'max_new_tokens': 4096, 'seconds': 27.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":413.257090633,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":418.119176507,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 125, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":418.120037807,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":427.802847321,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":433.739997392,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 500, 'max_new_tokens': 4096, 'seconds': 15.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":433.757259842,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":438.121234064,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 102, 'max_new_tokens': 512, 'seconds': 4.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":438.122114707,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":447.693515757,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":453.827902486,"data":"  512 new tokens, 32.7 tokens/s\n"}
+,{"stream_name":"stdout","time":455.402081463,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 577, 'max_new_tokens': 4096, 'seconds': 17.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":455.417187259,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":459.0953736,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 74, 'max_new_tokens': 512, 'seconds': 3.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":459.09638413,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":468.590241271,"data":"  256 new tokens, 27.0 tokens/s\n"}
+,{"stream_name":"stdout","time":474.798161218,"data":"  512 new tokens, 32.7 tokens/s\n"}
+,{"stream_name":"stdout","time":480.92943778,"data":"  768 new tokens, 35.2 tokens/s\n"}
+,{"stream_name":"stdout","time":481.56227167,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 793, 'max_new_tokens': 4096, 'seconds': 22.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":481.58012641,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":486.462697881,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 124, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":486.464336621,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":496.131115995,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":502.31523305,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":508.515406467,"data":"  768 new tokens, 34.9 tokens/s\n"}
+,{"stream_name":"stdout","time":509.78349995,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 821, 'max_new_tokens': 4096, 'seconds': 23.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":509.798491787,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":514.620170277,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 121, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":514.621027718,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":524.276234846,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":527.363035806,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 384, 'max_new_tokens': 4096, 'seconds': 12.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":527.372809859,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":532.359981316,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 127, 'max_new_tokens': 512, 'seconds': 5.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":532.360855318,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":541.993380774,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":548.125422519,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":554.253226103,"data":"  768 new tokens, 35.1 tokens/s\n"}
+,{"stream_name":"stdout","time":560.401639113,"data":"  1024 new tokens, 36.6 tokens/s\n"}
+,{"stream_name":"stdout","time":563.223874866,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1139, 'max_new_tokens': 4096, 'seconds': 30.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":563.238926718,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":567.587760786,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 104, 'max_new_tokens': 512, 'seconds': 4.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":567.588502995,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":577.191394532,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":583.388198793,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":586.342513179,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 635, 'max_new_tokens': 4096, 'seconds': 18.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":586.35719144,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":591.168150258,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 118, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":591.169226749,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":600.763654991,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":606.901496205,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":610.698025391,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 670, 'max_new_tokens': 4096, 'seconds': 19.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":610.713054989,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":615.397109708,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 109, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":615.397929437,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":625.067458926,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":626.662310931,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 323, 'max_new_tokens': 4096, 'seconds': 11.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":626.677662737,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":631.275041714,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 111, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":631.276006124,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":640.860560296,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":646.998921038,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":653.17319409,"data":"  768 new tokens, 35.1 tokens/s\n"}
+,{"stream_name":"stdout","time":657.404839298,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 941, 'max_new_tokens': 4096, 'seconds': 26.1, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":657.414084574,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":661.599126339,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 93, 'max_new_tokens': 512, 'seconds': 4.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":661.599970939,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":671.239754467,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":677.429457564,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":683.672637866,"data":"  768 new tokens, 34.8 tokens/s\n"}
+,{"stream_name":"stdout","time":684.329370004,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 795, 'max_new_tokens': 4096, 'seconds': 22.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":684.344252861,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":689.289094158,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 124, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":689.290117039,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":698.893524263,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":705.063483972,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":711.250312634,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":714.244446419,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 892, 'max_new_tokens': 4096, 'seconds': 24.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":714.259548831,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":718.911623313,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 114, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":718.912429213,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":728.497102952,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":734.712365744,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":740.444067247,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 750, 'max_new_tokens': 4096, 'seconds': 21.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":740.459616662,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":745.410287417,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 128, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":745.411115074,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":754.993930194,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":761.212567632,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":766.252745789,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 721, 'max_new_tokens': 4096, 'seconds': 20.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":766.267950636,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":770.588505759,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 101, 'max_new_tokens': 512, 'seconds': 4.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":770.58932531,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":780.2224052,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":786.454830338,"data":"  512 new tokens, 32.3 tokens/s\n"}
+,{"stream_name":"stdout","time":792.677506737,"data":"  768 new tokens, 34.8 tokens/s\n"}
+,{"stream_name":"stdout","time":792.840293244,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 775, 'max_new_tokens': 4096, 'seconds': 22.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":792.85545479,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":798.090213826,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 139, 'max_new_tokens': 512, 'seconds': 5.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":798.091133712,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":807.741979211,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":813.958378,"data":"  512 new tokens, 32.3 tokens/s\n"}
+,{"stream_name":"stdout","time":814.38912445,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 530, 'max_new_tokens': 4096, 'seconds': 16.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":814.40432262,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":819.05845818,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 115, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":819.059311199,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":828.591559838,"data":"  256 new tokens, 27.0 tokens/s\n"}
+,{"stream_name":"stdout","time":834.786512822,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":838.272052887,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 657, 'max_new_tokens': 4096, 'seconds': 19.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":838.286664429,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":843.106506963,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 119, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":843.108124707,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":852.710580854,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":858.903489615,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":861.399995817,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 614, 'max_new_tokens': 4096, 'seconds': 18.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":861.415239334,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":865.98916959,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 112, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":865.989992667,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":875.61105796,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":881.842723148,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":884.265318846,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 612, 'max_new_tokens': 4096, 'seconds': 18.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":884.281831827,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":889.340402671,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 127, 'max_new_tokens': 512, 'seconds': 5.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":889.341651385,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":898.894846801,"data":"  256 new tokens, 26.9 tokens/s\n"}
+,{"stream_name":"stdout","time":905.081979828,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":908.995535757,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 675, 'max_new_tokens': 4096, 'seconds': 19.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":909.010291396,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":913.390604119,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 103, 'max_new_tokens': 512, 'seconds': 4.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":913.391354288,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":923.062682572,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":929.203894892,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":933.796332606,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 702, 'max_new_tokens': 4096, 'seconds': 20.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":933.811365722,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":938.69914338,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 126, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":938.700168446,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":948.276115812,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":954.508083175,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":960.658864894,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":966.836990547,"data":"  1024 new tokens, 36.4 tokens/s\n"}
+,{"stream_name":"stdout","time":968.716758,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1103, 'max_new_tokens': 4096, 'seconds': 30.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":968.731819505,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":973.522868487,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 119, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":973.523651386,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":983.126671736,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":985.337084387,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 348, 'max_new_tokens': 4096, 'seconds': 11.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":985.344316403,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":989.805113692,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 108, 'max_new_tokens': 512, 'seconds': 4.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":989.806092928,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":999.431463228,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1005.666573919,"data":"  512 new tokens, 32.3 tokens/s\n"}
+,{"stream_name":"stdout","time":1011.122072077,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 738, 'max_new_tokens': 4096, 'seconds': 21.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1011.137295828,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1015.621397068,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 108, 'max_new_tokens': 512, 'seconds': 4.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1015.622358642,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1025.351470799,"data":"  256 new tokens, 26.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1031.546617877,"data":"  512 new tokens, 32.2 tokens/s\n"}
+,{"stream_name":"stdout","time":1035.387031605,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 671, 'max_new_tokens': 4096, 'seconds': 19.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1035.402219582,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1040.35339195,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 127, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1040.354767512,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1049.939437263,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1056.19904259,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1058.032396089,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 588, 'max_new_tokens': 4096, 'seconds': 17.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1058.046547214,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1063.044744649,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 129, 'max_new_tokens': 512, 'seconds': 5.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1063.045772537,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1072.684929341,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1078.775079104,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1084.92544625,"data":"  768 new tokens, 35.2 tokens/s\n"}
+,{"stream_name":"stdout","time":1085.423285977,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 789, 'max_new_tokens': 4096, 'seconds': 22.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1085.438057658,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1089.949154115,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 109, 'max_new_tokens': 512, 'seconds': 4.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1089.950045926,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1099.466475124,"data":"  256 new tokens, 27.0 tokens/s\n"}
+,{"stream_name":"stdout","time":1105.668357986,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1111.877206747,"data":"  768 new tokens, 35.1 tokens/s\n"}
+,{"stream_name":"stdout","time":1117.67505992,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1010, 'max_new_tokens': 4096, 'seconds': 27.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1117.682077506,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1121.829909443,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 92, 'max_new_tokens': 512, 'seconds': 4.1, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1121.830872306,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1131.480388541,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1137.627220841,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1143.815371421,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":1148.599201476,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 967, 'max_new_tokens': 4096, 'seconds': 26.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1148.605469826,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1153.335085158,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 116, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1153.336407336,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1162.975199697,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1169.130610923,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1175.264814644,"data":"  768 new tokens, 35.1 tokens/s\n"}
+,{"stream_name":"stdout","time":1176.191881295,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 807, 'max_new_tokens': 4096, 'seconds': 22.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1176.207248195,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1180.835605925,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 113, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1180.836591388,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1190.44440874,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1196.667464763,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1199.166553364,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 614, 'max_new_tokens': 4096, 'seconds': 18.3, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1199.182492384,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1204.139067105,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 125, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1204.139944503,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1213.726142635,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1219.84218729,"data":"  512 new tokens, 32.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1226.014382583,"data":"  768 new tokens, 35.2 tokens/s\n"}
+,{"stream_name":"stdout","time":1232.194140909,"data":"  1024 new tokens, 36.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1238.363580405,"data":"  1280 new tokens, 37.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1238.391540869,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1281, 'max_new_tokens': 4096, 'seconds': 34.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1238.406964023,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1243.364158967,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 127, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1243.365054964,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1253.038557223,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1259.168662605,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1265.344033825,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":1271.490687995,"data":"  1024 new tokens, 36.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1273.834624582,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1122, 'max_new_tokens': 4096, 'seconds': 30.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1273.851045575,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1277.800252817,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 86, 'max_new_tokens': 512, 'seconds': 3.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1277.801094379,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1287.499397221,"data":"  256 new tokens, 26.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1293.702424716,"data":"  512 new tokens, 32.3 tokens/s\n"}
+,{"stream_name":"stdout","time":1296.621902908,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 633, 'max_new_tokens': 4096, 'seconds': 18.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1296.636941662,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1301.041411031,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 105, 'max_new_tokens': 512, 'seconds': 4.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1301.04219767,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1310.640338266,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1316.800885549,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1321.892119399,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 722, 'max_new_tokens': 4096, 'seconds': 20.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1321.894593666,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1326.419188163,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 111, 'max_new_tokens': 512, 'seconds': 4.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1326.419993246,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1335.995976938,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1342.185283852,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1348.280622569,"data":"  768 new tokens, 35.2 tokens/s\n"}
+,{"stream_name":"stdout","time":1354.454801974,"data":"  1024 new tokens, 36.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1356.921699693,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1128, 'max_new_tokens': 4096, 'seconds': 30.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1356.937753017,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1361.852618399,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 125, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1361.85294367,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1371.442338356,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1377.456818314,"data":"  512 new tokens, 32.9 tokens/s\n"}
+,{"stream_name":"stdout","time":1383.580511175,"data":"  768 new tokens, 35.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1388.296337355,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 964, 'max_new_tokens': 4096, 'seconds': 26.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1388.300657911,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1392.844023935,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 109, 'max_new_tokens': 512, 'seconds': 4.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1392.844844373,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1402.417176497,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1408.514991265,"data":"  512 new tokens, 32.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1411.882958884,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 650, 'max_new_tokens': 4096, 'seconds': 19.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1411.897916291,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1416.021543269,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 92, 'max_new_tokens': 512, 'seconds': 4.1, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1416.022842073,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1425.708475637,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1431.872717517,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1438.040990524,"data":"  768 new tokens, 34.9 tokens/s\n"}
+,{"stream_name":"stdout","time":1438.284115636,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 778, 'max_new_tokens': 4096, 'seconds': 22.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1438.301154575,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1442.985311584,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 113, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1442.986192795,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1452.655734614,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1458.880943917,"data":"  512 new tokens, 32.3 tokens/s\n"}
+,{"stream_name":"stdout","time":1465.098772859,"data":"  768 new tokens, 34.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1470.132371506,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 976, 'max_new_tokens': 4096, 'seconds': 27.1, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1470.148478604,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1474.209013515,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 91, 'max_new_tokens': 512, 'seconds': 4.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1474.209850153,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1483.857576124,"data":"  256 new tokens, 26.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1490.029983908,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1496.213155379,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":1497.079186663,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 804, 'max_new_tokens': 4096, 'seconds': 22.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1497.094145029,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1501.82954639,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 115, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1501.830443238,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1511.596099883,"data":"  256 new tokens, 26.3 tokens/s\n"}
+,{"stream_name":"stdout","time":1516.445025876,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 454, 'max_new_tokens': 4096, 'seconds': 14.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1516.461146751,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1521.299788487,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 122, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1521.300706983,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1530.832587928,"data":"  256 new tokens, 26.9 tokens/s\n"}
+,{"stream_name":"stdout","time":1536.930071699,"data":"  512 new tokens, 32.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1538.793914417,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 590, 'max_new_tokens': 4096, 'seconds': 17.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1538.808607989,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1543.461343734,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 114, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1543.462416281,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1553.160562698,"data":"  256 new tokens, 26.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1559.247970335,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1565.48059072,"data":"  768 new tokens, 34.9 tokens/s\n"}
+,{"stream_name":"stdout","time":1571.660574651,"data":"  1024 new tokens, 36.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1573.080813559,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1083, 'max_new_tokens': 4096, 'seconds': 29.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1573.096066083,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1577.697707943,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 112, 'max_new_tokens': 512, 'seconds': 4.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1577.698563638,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1587.334680528,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1591.27339586,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 418, 'max_new_tokens': 4096, 'seconds': 13.5, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1591.288259068,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1596.149052248,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 122, 'max_new_tokens': 512, 'seconds': 4.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1596.149929342,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1605.773321791,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1611.937777453,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1618.135042335,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":1624.395561087,"data":"  1024 new tokens, 36.3 tokens/s\n"}
+,{"stream_name":"stdout","time":1630.372183406,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1270, 'max_new_tokens': 4096, 'seconds': 34.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1630.386824593,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1635.32269993,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 127, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1635.32344393,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1644.940909606,"data":"  256 new tokens, 26.7 tokens/s\n"}
+,{"stream_name":"stdout","time":1651.081422942,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1653.529510161,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 615, 'max_new_tokens': 4096, 'seconds': 18.2, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1653.545169445,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1658.226640375,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 116, 'max_new_tokens': 512, 'seconds': 4.7, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1658.227433617,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1667.787157907,"data":"  256 new tokens, 26.9 tokens/s\n"}
+,{"stream_name":"stdout","time":1673.978873855,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1676.115003995,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 602, 'max_new_tokens': 4096, 'seconds': 17.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1676.12980501,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1681.027588716,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 121, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1681.02840891,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1690.644247573,"data":"  256 new tokens, 26.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1696.895079601,"data":"  512 new tokens, 32.4 tokens/s\n"}
+,{"stream_name":"stdout","time":1703.118607222,"data":"  768 new tokens, 34.8 tokens/s\n"}
+,{"stream_name":"stdout","time":1709.304747251,"data":"  1024 new tokens, 36.3 tokens/s\n"}
+,{"stream_name":"stdout","time":1715.525537695,"data":"  1280 new tokens, 37.1 tokens/s\n"}
+,{"stream_name":"stdout","time":1715.839328248,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1293, 'max_new_tokens': 4096, 'seconds': 34.8, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1715.855673162,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1720.762986109,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 126, 'max_new_tokens': 512, 'seconds': 4.9, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1720.764192878,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1730.305869055,"data":"  256 new tokens, 26.9 tokens/s\n"}
+,{"stream_name":"stdout","time":1736.481584088,"data":"  512 new tokens, 32.6 tokens/s\n"}
+,{"stream_name":"stdout","time":1741.7548136,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 730, 'max_new_tokens': 4096, 'seconds': 21.0, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1741.770110556,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1746.917170185,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 134, 'max_new_tokens': 512, 'seconds': 5.1, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":1746.918458314,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":1756.620280692,"data":"  256 new tokens, 26.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1762.702062787,"data":"  512 new tokens, 32.5 tokens/s\n"}
+,{"stream_name":"stdout","time":1768.861985839,"data":"  768 new tokens, 35.0 tokens/s\n"}
+,{"stream_name":"stdout","time":1772.099493174,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 901, 'max_new_tokens': 4096, 'seconds': 25.1, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":1772.286124606,"data":"{\"seconds_total\": 1552.6, \"seconds_per_page\": 26.77, \"peak_gpu_mib\": 682, \"peak_used_mib\": 4552, \"used_at_start_mib\": 3870, \"idle_before_reader_mib\": 0, \"gpu\": \"Tesla T4, Tesla T4\", \"model\": \"PaddlePaddle/PaddleOCR-VL-1.6\", \"dtype\": \"torch.float32\", \"load_seconds\": 25.0, \"generations\": [{\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 118, \"max_new_tokens\": 512, \"seconds\": 7.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1158, \"max_new_tokens\": 4096, \"seconds\": 30.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 129, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 973, \"max_new_tokens\": 4096, \"seconds\": 26.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 145, \"max_new_tokens\": 512, \"seconds\": 5.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 634, \"max_new_tokens\": 4096, \"seconds\": 18.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 150, \"max_new_tokens\": 512, \"seconds\": 5.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 580, \"max_new_tokens\": 4096, \"seconds\": 17.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 116, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 408, \"max_new_tokens\": 4096, \"seconds\": 13.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 122, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 777, \"max_new_tokens\": 4096, \"seconds\": 22.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 128, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1020, \"max_new_tokens\": 4096, \"seconds\": 27.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 125, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 500, \"max_new_tokens\": 4096, \"seconds\": 15.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 102, \"max_new_tokens\": 512, \"seconds\": 4.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 577, \"max_new_tokens\": 4096, \"seconds\": 17.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 74, \"max_new_tokens\": 512, \"seconds\": 3.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 793, \"max_new_tokens\": 4096, \"seconds\": 22.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 124, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 821, \"max_new_tokens\": 4096, \"seconds\": 23.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 121, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 384, \"max_new_tokens\": 4096, \"seconds\": 12.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 127, \"max_new_tokens\": 512, \"seconds\": 5.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1139, \"max_new_tokens\": 4096, \"seconds\": 30.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 104, \"max_new_tokens\": 512, \"seconds\": 4.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 635, \"max_new_tokens\": 4096, \"seconds\": 18.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 118, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 670, \"max_new_tokens\": 4096, \"seconds\": 19.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 109, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 323, \"max_new_tokens\": 4096, \"seconds\": 11.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 111, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 941, \"max_new_tokens\": 4096, \"seconds\": 26.1, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 93, \"max_new_tokens\": 512, \"seconds\": 4.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 795, \"max_new_tokens\": 4096, \"seconds\": 22.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 124, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 892, \"max_new_tokens\": 4096, \"seconds\": 24.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 114, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 750, \"max_new_tokens\": 4096, \"seconds\": 21.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 128, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 721, \"max_new_tokens\": 4096, \"seconds\": 20.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 101, \"max_new_tokens\": 512, \"seconds\": 4.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 775, \"max_new_tokens\": 4096, \"seconds\": 22.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 139, \"max_new_tokens\": 512, \"seconds\": 5.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 530, \"max_new_tokens\": 4096, \"seconds\": 16.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 115, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 657, \"max_new_tokens\": 4096, \"seconds\": 19.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 119, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 614, \"max_new_tokens\": 4096, \"seconds\": 18.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 112, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 612, \"max_new_tokens\": 4096, \"seconds\": 18.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 127, \"max_new_tokens\": 512, \"seconds\": 5.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 675, \"max_new_tokens\": 4096, \"seconds\": 19.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 103, \"max_new_tokens\": 512, \"seconds\": 4.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 702, \"max_new_tokens\": 4096, \"seconds\": 20.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 126, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1103, \"max_new_tokens\": 4096, \"seconds\": 30.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 119, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 348, \"max_new_tokens\": 4096, \"seconds\": 11.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 108, \"max_new_tokens\": 512, \"seconds\": 4.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 738, \"max_new_tokens\": 4096, \"seconds\": 21.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 108, \"max_new_tokens\": 512, \"seconds\": 4.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 671, \"max_new_tokens\": 4096, \"seconds\": 19.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 127, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 588, \"max_new_tokens\": 4096, \"seconds\": 17.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 129, \"max_new_tokens\": 512, \"seconds\": 5.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 789, \"max_new_tokens\": 4096, \"seconds\": 22.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 109, \"max_new_tokens\": 512, \"seconds\": 4.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1010, \"max_new_tokens\": 4096, \"seconds\": 27.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 92, \"max_new_tokens\": 512, \"seconds\": 4.1, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 967, \"max_new_tokens\": 4096, \"seconds\": 26.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 116, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 807, \"max_new_tokens\": 4096, \"seconds\": 22.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 113, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 614, \"max_new_tokens\": 4096, \"seconds\": 18.3, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 125, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1281, \"max_new_tokens\": 4096, \"seconds\": 34.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 127, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1122, \"max_new_tokens\": 4096, \"seconds\": 30.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 86, \"max_new_tokens\": 512, \"seconds\": 3.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 633, \"max_new_tokens\": 4096, \"seconds\": 18.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 105, \"max_new_tokens\": 512, \"seconds\": 4.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 722, \"max_new_tokens\": 4096, \"seconds\": 20.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 111, \"max_new_tokens\": 512, \"seconds\": 4.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1128, \"max_new_tokens\": 4096, \"seconds\": 30.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 125, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 964, \"max_new_tokens\": 4096, \"seconds\": 26.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 109, \"max_new_tokens\": 512, \"seconds\": 4.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 650, \"max_new_tokens\": 4096, \"seconds\": 19.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 92, \"max_new_tokens\": 512, \"seconds\": 4.1, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 778, \"max_new_tokens\": 4096, \"seconds\": 22.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 113, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 976, \"max_new_tokens\": 4096, \"seconds\": 27.1, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 91, \"max_new_tokens\": 512, \"seconds\": 4.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 804, \"max_new_tokens\": 4096, \"seconds\": 22.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 115, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 454, \"max_new_tokens\": 4096, \"seconds\": 14.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 122, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 590, \"max_new_tokens\": 4096, \"seconds\": 17.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 114, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1083, \"max_new_tokens\": 4096, \"seconds\": 29.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 112, \"max_new_tokens\": 512, \"seconds\": 4.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 418, \"max_new_tokens\": 4096, \"seconds\": 13.5, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 122, \"max_new_tokens\": 512, \"seconds\": 4.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1270, \"max_new_tokens\": 4096, \"seconds\": 34.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 127, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 615, \"max_new_tokens\": 4096, \"seconds\": 18.2, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 116, \"max_new_tokens\": 512, \"seconds\": 4.7, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 602, \"max_new_tokens\": 4096, \"seconds\": 17.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 121, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1293, \"max_new_tokens\": 4096, \"seconds\": 34.8, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 126, \"max_new_tokens\": 512, \"seconds\": 4.9, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 730, \"max_new_tokens\": 4096, \"seconds\": 21.0, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}, {\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 134, \"max_new_tokens\": 512, \"seconds\": 5.1, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 901, \"max_new_tokens\": 4096, \"seconds\": 25.1, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}], \"min_pixels\": 112896, \"max_pixels\": 1003520, \"max_seconds_per_call\": 900, \"checkpoint_generation_use_cache\": false, \"torch_max_allocated_mib\": 3818, \"torch\": \"2.11.0+cu128\", \"transformers\": \"5.16.1\"}\n"}
+,{"stream_name":"stdout","time":1777.284789379,"data":"[exit 0 after 1614.1 s]\n"}
+,{"stream_name":"stdout","time":1777.285784587,"data":"{\n"}
+,{"stream_name":"stdout","time":1777.285804994,"data":" \"seconds_total\": 1552.6,\n"}
+,{"stream_name":"stdout","time":1777.285809554,"data":" \"seconds_per_page\": 26.77,\n"}
+,{"stream_name":"stdout","time":1777.285813328,"data":" \"peak_gpu_mib\": 682,\n"}
+,{"stream_name":"stdout","time":1777.28581697,"data":" \"peak_used_mib\": 4552,\n"}
+,{"stream_name":"stdout","time":1777.285820674,"data":" \"used_at_start_mib\": 3870,\n"}
+,{"stream_name":"stdout","time":1777.285824314,"data":" \"idle_before_reader_mib\": 0,\n"}
+,{"stream_name":"stdout","time":1777.285827931,"data":" \"gpu\": \"Tesla T4, Tesla T4\",\n"}
+,{"stream_name":"stdout","time":1777.285831667,"data":" \"model\": \"PaddlePaddle/PaddleOCR-VL-1.6\",\n"}
+,{"stream_name":"stdout","time":1777.285835768,"data":" \"dtype\": \"torch.float32\",\n"}
+,{"stream_name":"stdout","time":1777.285839976,"data":" \"load_seconds\": 25.0,\n"}
+,{"stream_name":"stdout","time":1777.285844416,"data":" \"generations\": [\n"}
+,{"stream_name":"stdout","time":1777.285848804,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.285852948,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.285857178,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.285860785,"data":"   \"new_tokens\": 118,\n"}
+,{"stream_name":"stdout","time":1777.285875339,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.28587863,"data":"   \"seconds\": 7.5,\n"}
+,{"stream_name":"stdout","time":1777.285881854,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.285885196,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.285888523,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.285891783,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.285895014,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.285898321,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.285901506,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.285904784,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.28590792,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.285911018,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.285915959,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.285924022,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.285942597,"data":"   \"new_tokens\": 1158,\n"}
+,{"stream_name":"stdout","time":1777.285946992,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.285950822,"data":"   \"seconds\": 30.6,\n"}
+,{"stream_name":"stdout","time":1777.285954912,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.28595888,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.28596225,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.285965528,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.2859688,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.285971966,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.285975233,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.285989353,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.285992607,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.285995753,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.285998993,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.28600235,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286005597,"data":"   \"new_tokens\": 129,\n"}
+,{"stream_name":"stdout","time":1777.286008874,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286012291,"data":"   \"seconds\": 4.7,\n"}
+,{"stream_name":"stdout","time":1777.286017257,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286024307,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.2860398,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286043854,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286047616,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286051591,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286055593,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286059448,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286063204,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286066106,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286069619,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286073153,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.286076976,"data":"   \"new_tokens\": 973,\n"}
+,{"stream_name":"stdout","time":1777.286080579,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.286084356,"data":"   \"seconds\": 26.4,\n"}
+,{"stream_name":"stdout","time":1777.286087747,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286091149,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286094472,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286097581,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.28610072,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286103938,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286107142,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286110274,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286113435,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286116602,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286119751,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286123794,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286128029,"data":"   \"new_tokens\": 145,\n"}
+,{"stream_name":"stdout","time":1777.286131828,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286135932,"data":"   \"seconds\": 5.2,\n"}
+,{"stream_name":"stdout","time":1777.286139896,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286143848,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286147634,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286150646,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286153588,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286156642,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286159748,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286162848,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286166023,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286169158,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286172171,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286197869,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.286202215,"data":"   \"new_tokens\": 634,\n"}
+,{"stream_name":"stdout","time":1777.286206027,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.286209969,"data":"   \"seconds\": 18.3,\n"}
+,{"stream_name":"stdout","time":1777.286214545,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286218559,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286222795,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286226509,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286229916,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286233365,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286236738,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286240144,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286243519,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286246926,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286250291,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286253854,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286257442,"data":"   \"new_tokens\": 150,\n"}
+,{"stream_name":"stdout","time":1777.286261013,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286264525,"data":"   \"seconds\": 5.4,\n"}
+,{"stream_name":"stdout","time":1777.286268367,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286271936,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286275481,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286278849,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286283931,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286302181,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286310847,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286314799,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286318291,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286321693,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.28632509,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286328697,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.286332253,"data":"   \"new_tokens\": 580,\n"}
+,{"stream_name":"stdout","time":1777.286335787,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.286339338,"data":"   \"seconds\": 17.2,\n"}
+,{"stream_name":"stdout","time":1777.28634287,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286346449,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286349975,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286353523,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286358891,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286362929,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286367419,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286377029,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286380483,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286395643,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.28639912,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286403072,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286406344,"data":"   \"new_tokens\": 116,\n"}
+,{"stream_name":"stdout","time":1777.286414751,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286418886,"data":"   \"seconds\": 4.7,\n"}
+,{"stream_name":"stdout","time":1777.286422294,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.28642561,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286428935,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286432129,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286435374,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286438599,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286441828,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286444973,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286448197,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286451411,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.28645462,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.28645807,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.28646144,"data":"   \"new_tokens\": 408,\n"}
+,{"stream_name":"stdout","time":1777.286464739,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.286468025,"data":"   \"seconds\": 13.2,\n"}
+,{"stream_name":"stdout","time":1777.286471282,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286474639,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286492884,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286497014,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286500862,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286504092,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286507222,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286510382,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286513726,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286517356,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286520804,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286524475,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286548207,"data":"   \"new_tokens\": 122,\n"}
+,{"stream_name":"stdout","time":1777.286551849,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286555365,"data":"   \"seconds\": 4.8,\n"}
+,{"stream_name":"stdout","time":1777.286558804,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286562346,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286565607,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286568664,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286572,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286575388,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.28657865,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286581904,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286584999,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286587863,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286591007,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286594364,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.286597865,"data":"   \"new_tokens\": 777,\n"}
+,{"stream_name":"stdout","time":1777.286601823,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.286605562,"data":"   \"seconds\": 22.2,\n"}
+,{"stream_name":"stdout","time":1777.286613962,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286617516,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286620834,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286624002,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286627251,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286630409,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286633737,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286637159,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286640472,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286643636,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286646658,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.28665019,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286653519,"data":"   \"new_tokens\": 128,\n"}
+,{"stream_name":"stdout","time":1777.286656916,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.28666033,"data":"   \"seconds\": 4.9,\n"}
+,{"stream_name":"stdout","time":1777.28666381,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286667428,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286670877,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286674548,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286677801,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286681145,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286684544,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286687876,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286691204,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286694582,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286697774,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286701035,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.286704474,"data":"   \"new_tokens\": 1020,\n"}
+,{"stream_name":"stdout","time":1777.28670773,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.2867112,"data":"   \"seconds\": 27.9,\n"}
+,{"stream_name":"stdout","time":1777.286714552,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286718027,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.28672114,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.28672438,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.28672764,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286730599,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286734059,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286740226,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286744135,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286747392,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286750687,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286753979,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286757132,"data":"   \"new_tokens\": 125,\n"}
+,{"stream_name":"stdout","time":1777.286760507,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286763937,"data":"   \"seconds\": 4.8,\n"}
+,{"stream_name":"stdout","time":1777.286767287,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286771015,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286774543,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286782861,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286787661,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286791887,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286795266,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286799085,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286802755,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286806333,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286809501,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286812905,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.28681624,"data":"   \"new_tokens\": 500,\n"}
+,{"stream_name":"stdout","time":1777.286819521,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.28682283,"data":"   \"seconds\": 15.6,\n"}
+,{"stream_name":"stdout","time":1777.286826105,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286829429,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.28683275,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286836028,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286839283,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286842902,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.28684666,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286850819,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286854598,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286857822,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.28686103,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286864383,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286867724,"data":"   \"new_tokens\": 102,\n"}
+,{"stream_name":"stdout","time":1777.286870997,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.286874456,"data":"   \"seconds\": 4.3,\n"}
+,{"stream_name":"stdout","time":1777.2868778,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286881247,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286884605,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286889546,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286893811,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.286897088,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.286900382,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286904086,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286907811,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286911151,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286916912,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.286920452,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.286923947,"data":"   \"new_tokens\": 577,\n"}
+,{"stream_name":"stdout","time":1777.286927294,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.286930731,"data":"   \"seconds\": 17.2,\n"}
+,{"stream_name":"stdout","time":1777.286934271,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.286938328,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.286942334,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.286945205,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.286948532,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.286952424,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.286961088,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.286966378,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.286970213,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.286974093,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.286978003,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.286982678,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.286986568,"data":"   \"new_tokens\": 74,\n"}
+,{"stream_name":"stdout","time":1777.286990931,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.2869949,"data":"   \"seconds\": 3.7,\n"}
+,{"stream_name":"stdout","time":1777.286998901,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.287003195,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287007533,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.287010624,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287014003,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.287017574,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.287021417,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.287024718,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287028235,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287032303,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.28703565,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.2870393,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.287043364,"data":"   \"new_tokens\": 793,\n"}
+,{"stream_name":"stdout","time":1777.287046774,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.287050718,"data":"   \"seconds\": 22.4,\n"}
+,{"stream_name":"stdout","time":1777.287054738,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.287058267,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287061763,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.287065164,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287068919,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.287072671,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.287076198,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.287080167,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287083241,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287086338,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.287089618,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.28709324,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.287096651,"data":"   \"new_tokens\": 124,\n"}
+,{"stream_name":"stdout","time":1777.287100163,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.287103258,"data":"   \"seconds\": 4.9,\n"}
+,{"stream_name":"stdout","time":1777.287106533,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.287109788,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287113135,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.287116523,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287119845,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.287122953,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.28712632,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.287129475,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287133133,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287140931,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.287144347,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.287164191,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.287167673,"data":"   \"new_tokens\": 821,\n"}
+,{"stream_name":"stdout","time":1777.287171334,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.287175674,"data":"   \"seconds\": 23.3,\n"}
+,{"stream_name":"stdout","time":1777.287179452,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.287183346,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287186694,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.287190472,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287194378,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.287197964,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.287201301,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.28720492,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287208172,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287211463,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.28721516,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.287220439,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.287223827,"data":"   \"new_tokens\": 121,\n"}
+,{"stream_name":"stdout","time":1777.287228216,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.287232797,"data":"   \"seconds\": 4.8,\n"}
+,{"stream_name":"stdout","time":1777.2872366,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.28724074,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287244222,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.28724752,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287250984,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.287254524,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.287258563,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.28726187,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287265369,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287268818,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.287272133,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.287275714,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.287279282,"data":"   \"new_tokens\": 384,\n"}
+,{"stream_name":"stdout","time":1777.287282927,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.287286464,"data":"   \"seconds\": 12.7,\n"}
+,{"stream_name":"stdout","time":1777.28729002,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.287293701,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287297317,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.28730088,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287304721,"data":"     84,\n"}
+,{"stream_name":"stdout","time":1777.28730859,"data":"     60\n"}
+,{"stream_name":"stdout","time":1777.287312104,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.287315698,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287319268,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287322939,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.287326415,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":1777.28733026,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":1777.287339264,"data":"   \"new_tokens\": 127,\n"}
+,{"stream_name":"stdout","time":1777.287343284,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":1777.287347005,"data":"   \"seconds\": 5.0,\n"}
+,{"stream_name":"stdout","time":1777.287350661,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":1777.287354126,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":1777.287357744,"data":"    [\n"}
+,{"stream_name":"stdout","time":1777.28736177,"data":"     1,\n"}
+,{"stream_name":"stdout","time":1777.287365494,"data":"     28,\n"}
+,{"stream_name":"stdout","time":1777.287369308,"data":"     118\n"}
+,{"stream_name":"stdout","time":1777.287381484,"data":"    ]\n"}
+,{"stream_name":"stdout","time":1777.287384958,"data":"   ]\n"}
+,{"stream_name":"stdout","time":1777.287388037,"data":"  },\n"}
+,{"stream_name":"stdout","time":1777.287391237,"data":"  {\n"}
+,{"stream_name":"stdout","time":1777.287394614,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":1777.287398574,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":1777.287403471,"data":"   \"new_tokens\": 1139,\n"}
+,{"stream_name":"stdout","time":1777.287407638,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":1777.287411611,"data":"   \"seconds\": 30.8,\n"}
+,{"stream_name":"stdout","time":1777.287415902,"data":"   \"ended_with_eos\": t\n"}
+,{"stream_name":"stdout","time":1779.188339707,"data":"$ /usr/bin/python3 -m pip install -q paddlepaddle-gpu==3.2.1 -i https://www.paddlepaddle.org.cn/packages/stable/cu126/\n"}
+,{"stream_name":"stdout","time":2214.695882736,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":2214.696835544,"data":"torch 2.11.0+cu128 requires nvidia-cudnn-cu12==9.19.0.56; platform_system == \"Linux\", but you have nvidia-cudnn-cu12 9.5.1.17 which is incompatible.\n"}
+,{"stream_name":"stdout","time":2214.697576824,"data":"torch 2.11.0+cu128 requires nvidia-cusparselt-cu12==0.7.1; platform_system == \"Linux\", but you have nvidia-cusparselt-cu12 0.6.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":2214.698328547,"data":"torch 2.11.0+cu128 requires nvidia-nccl-cu12==2.28.9; platform_system == \"Linux\", but you have nvidia-nccl-cu12 2.25.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":2215.13213269,"data":"[exit 0 after 435.9 s]\n"}
+,{"stream_name":"stdout","time":2215.133309374,"data":"$ /usr/bin/python3 -m pip install -q -U 'paddleocr[doc-parser]\u003e=3.6.0'\n"}
+,{"stream_name":"stdout","time":2236.318237644,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":2236.319156365,"data":"ydata-profiling 4.18.4 requires PyYAML\u003c6.1,\u003e=6.0.3, but you have pyyaml 6.0.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":2236.319923356,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":2236.456494372,"data":"[exit 0 after 21.3 s]\n"}
+,{"stream_name":"stdout","time":2238.182907054,"data":"restoring torch's CUDA libraries: {'nvidia-cublas-cu12': '12.8.4.1', 'nvidia-cuda-cccl-cu12': '12.9.27', 'nvidia-cuda-cupti-cu12': '12.8.90', 'nvidia-cuda-nvrtc-cu12': '12.8.93', 'nvidia-cuda-runtime-cu12': '12.8.90', 'nvidia-cudnn-cu12': '9.19.0.56', 'nvidia-cufft-cu12': '11.3.3.83', 'nvidia-cufile-cu12': '1.13.1.3', 'nvidia-curand-cu12': '10.3.9.90', 'nvidia-cusolver-cu12': '11.7.3.90', 'nvidia-cusparse-cu12': '12.5.8.93', 'nvidia-cusparselt-cu12': '0.7.1', 'nvidia-nccl-cu12': '2.28.9', 'nvidia-nvjitlink-cu12': '12.8.93', 'nvidia-nvtx-cu12': '12.8.90'}\n"}
+,{"stream_name":"stdout","time":2238.182949383,"data":"$ /usr/bin/python3 -m pip install -q --no-deps nvidia-cublas-cu12==12.8.4.1 nvidia-cuda-cccl-cu12==12.9.27 nvidia-cuda-cupti-cu12==12.8.90 nvidia-cuda-nvrtc-cu12==12.8.93 nvidia-cuda-runtime-cu12==12.8.90 nvidia-cudnn-cu12==9.19.0.56 nvidia-cufft-cu12==11.3.3.83 nvidia-cufile-cu12==1.13.1.3 nvidia-curand-cu12==10.3.9.90 nvidia-cusolver-cu12==11.7.3.90 nvidia-cusparse-cu12==12.5.8.93 nvidia-cusparselt-cu12==0.7.1 nvidia-nccl-cu12==2.28.9 nvidia-nvjitlink-cu12==12.8.93 nvidia-nvtx-cu12==12.8.90\n"}
+,{"stream_name":"stdout","time":2500.495204297,"data":"[exit 0 after 262.3 s]\n"}
+,{"stream_name":"stdout","time":2500.496036582,"data":"$ /usr/bin/python3 /kaggle/working/run_scripts/reader_paddle.py results/kaggle_run/runs/paddleocr_vl_16.run.json\n"}
+,{"stream_name":"stdout","time":2509.161981206,"data":"/usr/local/lib/python3.13/dist-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md\n"}
+,{"stream_name":"stdout","time":2509.16286619,"data":"  warnings.warn(warning_message)\n"}
+,{"stream_name":"stdout","time":2530.627551668,"data":"\u001b[32mCreating model: ('PP-DocLayoutV3', None, None)\u001b[0m\n"}
+,{"stream_name":"stdout","time":2530.628457433,"data":"\u001b[33mConnectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.\u001b[0m\n"}
+,{"stream_name":"stdout","time":2530.629218827,"data":"\u001b[32mUsing official model (PP-DocLayoutV3), the model files will be automatically downloaded and saved in `/root/.paddlex/official_models/PP-DocLayoutV3`.\u001b[0m\n"}
+,{"stream_name":"stdout","time":2530.783659133,"data":"\n"}
+,{"stream_name":"stdout","time":2535.541481243,"data":"\u001b[32mCreating model: ('PaddleOCR-VL-1.6-0.9B', None, None)\u001b[0m\n"}
+,{"stream_name":"stdout","time":2535.542256999,"data":"\u001b[32mUsing official model (PaddleOCR-VL-1.6), the model files will be automatically downloaded and saved in `/root/.paddlex/official_models/PaddleOCR-VL-1.6`.\u001b[0m\n"}
+,{"stream_name":"stdout","time":2535.650697798,"data":"\n"}
+,{"stream_name":"stdout","time":2539.762513621,"data":"\u001b[33mBucketed engine_config has no entry for resolved engine 'paddle_dynamic'; using an empty config for that engine.\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.446664093,"data":"\u001b[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/config.json\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.447555467,"data":"\u001b[32mLoading weights file /root/.paddlex/official_models/PaddleOCR-VL-1.6/model.safetensors\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.60317584,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.606067622,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.609328674,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.612727141,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.616085106,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.619276125,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.622314941,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.625839663,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.629265307,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.633158917,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.636614871,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.639990654,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.643184782,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.646848541,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.65047006,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.653967755,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.657490797,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.660964461,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":2545.668812357,"data":"/usr/local/lib/python3.13/dist-packages/paddle/utils/decorator_utils.py:420: Warning: \n"}
+,{"stream_name":"stdout","time":2545.669799269,"data":"Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.\n"}
+,{"stream_name":"stdout","time":2545.670571622,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2546.297268495,"data":"\u001b[32mLoaded weights file from disk, setting weights to model.\u001b[0m\n"}
+,{"stream_name":"stdout","time":2546.763701987,"data":"\u001b[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.\n"}
+,{"stream_name":"stdout","time":2546.763737273,"data":"\u001b[0m\n"}
+,{"stream_name":"stdout","time":2546.763741928,"data":"\u001b[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /root/.paddlex/official_models/PaddleOCR-VL-1.6.\n"}
+,{"stream_name":"stdout","time":2546.764291117,"data":"If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.\u001b[0m\n"}
+,{"stream_name":"stdout","time":2546.766258434,"data":"\u001b[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/generation_config.json\u001b[0m\n"}
+,{"stream_name":"stdout","time":2548.351486024,"data":"/usr/local/lib/python3.13/dist-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).\n"}
+,{"stream_name":"stdout","time":2548.352306144,"data":"  return tensor(\n"}
+,{"stream_name":"stdout","time":2548.393137299,"data":"/usr/local/lib/python3.13/dist-packages/paddle/utils/decorator_utils.py:420: Warning: \n"}
+,{"stream_name":"stdout","time":2548.394112636,"data":"Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.\n"}
+,{"stream_name":"stdout","time":2548.394927167,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":4305.640761579,"data":"{\"seconds_total\": 1718.2, \"seconds_per_page\": 29.62, \"peak_gpu_mib\": 0, \"peak_used_mib\": 13138, \"used_at_start_mib\": 13138, \"idle_before_reader_mib\": 0, \"gpu\": \"Tesla T4, Tesla T4\", \"pipeline_version\": \"v1.6\", \"setup_seconds_incl_download_and_warmup\": 56.5, \"device\": \"gpu:0\", \"paddle\": \"3.2.1\", \"paddleocr\": \"3.7.0\", \"paddle_cuda\": \"12.6\", \"paddle_max_allocated_mib\": 8121}\n"}
+,{"stream_name":"stdout","time":4310.549989328,"data":"[exit 0 after 1810.1 s]\n"}
+,{"stream_name":"stdout","time":4310.551347757,"data":"{\n"}
+,{"stream_name":"stdout","time":4310.551368567,"data":" \"seconds_total\": 1718.2,\n"}
+,{"stream_name":"stdout","time":4310.551390101,"data":" \"seconds_per_page\": 29.62,\n"}
+,{"stream_name":"stdout","time":4310.55139379,"data":" \"peak_gpu_mib\": 0,\n"}
+,{"stream_name":"stdout","time":4310.551397447,"data":" \"peak_used_mib\": 13138,\n"}
+,{"stream_name":"stdout","time":4310.551401245,"data":" \"used_at_start_mib\": 13138,\n"}
+,{"stream_name":"stdout","time":4310.551404949,"data":" \"idle_before_reader_mib\": 0,\n"}
+,{"stream_name":"stdout","time":4310.551408593,"data":" \"gpu\": \"Tesla T4, Tesla T4\",\n"}
+,{"stream_name":"stdout","time":4310.551412348,"data":" \"pipeline_version\": \"v1.6\",\n"}
+,{"stream_name":"stdout","time":4310.5514162,"data":" \"setup_seconds_incl_download_and_warmup\": 56.5,\n"}
+,{"stream_name":"stdout","time":4310.551435851,"data":" \"device\": \"gpu:0\",\n"}
+,{"stream_name":"stdout","time":4310.55143959,"data":" \"paddle\": \"3.2.1\",\n"}
+,{"stream_name":"stdout","time":4310.551443438,"data":" \"paddleocr\": \"3.7.0\",\n"}
+,{"stream_name":"stdout","time":4310.551446205,"data":" \"paddle_cuda\": \"12.6\",\n"}
+,{"stream_name":"stdout","time":4310.551448665,"data":" \"paddle_max_allocated_mib\": 8121\n"}
+,{"stream_name":"stdout","time":4310.551451055,"data":"}\n"}
+,{"stream_name":"stdout","time":4310.551453435,"data":"$ find vlm_out -maxdepth 3 | head -50\n"}
+,{"stream_name":"stdout","time":4310.567725791,"data":"vlm_out\n"}
+,{"stream_name":"stdout","time":4310.568553429,"data":"vlm_out/paddleocr_vl_16\n"}
+,{"stream_name":"stdout","time":4310.569305044,"data":"vlm_out/paddleocr_vl_16/20260930543478_p41.md\n"}
+,{"stream_name":"stdout","time":4310.57015737,"data":"vlm_out/paddleocr_vl_16/20261007547248_p8.md\n"}
+,{"stream_name":"stdout","time":4310.570965561,"data":"vlm_out/paddleocr_vl_16/20261002545556_p7.md\n"}
+,{"stream_name":"stdout","time":4310.571706983,"data":"vlm_out/paddleocr_vl_16/20261007547084_p6.md\n"}
+,{"stream_name":"stdout","time":4310.572583458,"data":"vlm_out/paddleocr_vl_16/20260928540923_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.573324353,"data":"vlm_out/paddleocr_vl_16/20261002545556_p8.md\n"}
+,{"stream_name":"stdout","time":4310.574376757,"data":"vlm_out/paddleocr_vl_16/20261014550668_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.575320029,"data":"vlm_out/paddleocr_vl_16/20261002545339_p5.md\n"}
+,{"stream_name":"stdout","time":4310.576301303,"data":"vlm_out/paddleocr_vl_16/20261015551701_p6_res.json\n"}
+,{"stream_name":"stdout","time":4310.577295759,"data":"vlm_out/paddleocr_vl_16/20260903531293_p8.md\n"}
+,{"stream_name":"stdout","time":4310.578339444,"data":"vlm_out/paddleocr_vl_16/20260930543478_p40_res.json\n"}
+,{"stream_name":"stdout","time":4310.579420901,"data":"vlm_out/paddleocr_vl_16/20261002545556_p8_res.json\n"}
+,{"stream_name":"stdout","time":4310.580404743,"data":"vlm_out/paddleocr_vl_16/20260928540923_p6_res.json\n"}
+,{"stream_name":"stdout","time":4310.581456067,"data":"vlm_out/paddleocr_vl_16/20261009548564_p6_res.json\n"}
+,{"stream_name":"stdout","time":4310.582304301,"data":"vlm_out/paddleocr_vl_16/20261014550474_p7.md\n"}
+,{"stream_name":"stdout","time":4310.583263963,"data":"vlm_out/paddleocr_vl_16/20261015551081_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.584090322,"data":"vlm_out/paddleocr_vl_16/20261008547906_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.584893719,"data":"vlm_out/paddleocr_vl_16/20261005546139_p6.md\n"}
+,{"stream_name":"stdout","time":4310.585795923,"data":"vlm_out/paddleocr_vl_16/20261001544135_p6.md\n"}
+,{"stream_name":"stdout","time":4310.586649454,"data":"vlm_out/paddleocr_vl_16/20261005546285_p8_res.json\n"}
+,{"stream_name":"stdout","time":4310.58746644,"data":"vlm_out/paddleocr_vl_16/20261007547084_p7.md\n"}
+,{"stream_name":"stdout","time":4310.588140164,"data":"vlm_out/paddleocr_vl_16/20261006546736_p6.md\n"}
+,{"stream_name":"stdout","time":4310.589146252,"data":"vlm_out/paddleocr_vl_16/20261008547781_p6.md\n"}
+,{"stream_name":"stdout","time":4310.590006074,"data":"vlm_out/paddleocr_vl_16/20260925540585_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.590906108,"data":"vlm_out/paddleocr_vl_16/20261005546139_p6_res.json\n"}
+,{"stream_name":"stdout","time":4310.591755269,"data":"vlm_out/paddleocr_vl_16/20261015551443_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.592593038,"data":"vlm_out/paddleocr_vl_16/20261002545556_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.593496387,"data":"vlm_out/paddleocr_vl_16/20261008547781_p6_res.json\n"}
+,{"stream_name":"stdout","time":4310.594479784,"data":"vlm_out/paddleocr_vl_16/20261008548118_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.595438014,"data":"vlm_out/paddleocr_vl_16/20261014550474_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.596139323,"data":"vlm_out/paddleocr_vl_16/20261002545200_p7.md\n"}
+,{"stream_name":"stdout","time":4310.596903773,"data":"vlm_out/paddleocr_vl_16/20261007547084_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.597614908,"data":"vlm_out/paddleocr_vl_16/20261005546285_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.598366857,"data":"vlm_out/paddleocr_vl_16/20261001544135_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.599107288,"data":"vlm_out/paddleocr_vl_16/20261014550423_p11_res.json\n"}
+,{"stream_name":"stdout","time":4310.599891416,"data":"vlm_out/paddleocr_vl_16/20261013549760_p10_res.json\n"}
+,{"stream_name":"stdout","time":4310.600612267,"data":"vlm_out/paddleocr_vl_16/20261015551081_p6.md\n"}
+,{"stream_name":"stdout","time":4310.601568127,"data":"vlm_out/paddleocr_vl_16/20260826526557_p11_res.json\n"}
+,{"stream_name":"stdout","time":4310.602235066,"data":"vlm_out/paddleocr_vl_16/20260903531293_p8_res.json\n"}
+,{"stream_name":"stdout","time":4310.603073969,"data":"vlm_out/paddleocr_vl_16/20261006546861_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.604002782,"data":"vlm_out/paddleocr_vl_16/20261015551081_p7.md\n"}
+,{"stream_name":"stdout","time":4310.604851141,"data":"vlm_out/paddleocr_vl_16/20261002545339_p6.md\n"}
+,{"stream_name":"stdout","time":4310.606107095,"data":"vlm_out/paddleocr_vl_16/20261014550474_p6.md\n"}
+,{"stream_name":"stdout","time":4310.606932553,"data":"vlm_out/paddleocr_vl_16/20261006546736_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.607725241,"data":"vlm_out/paddleocr_vl_16/20260826526557_p10_res.json\n"}
+,{"stream_name":"stdout","time":4310.608456642,"data":"vlm_out/paddleocr_vl_16/20261006546313_p8.md\n"}
+,{"stream_name":"stdout","time":4310.609194291,"data":"vlm_out/paddleocr_vl_16/20261007547248_p7_res.json\n"}
+,{"stream_name":"stdout","time":4310.610010317,"data":"vlm_out/paddleocr_vl_16/20260930543478_p40.md\n"}
+,{"stream_name":"stdout","time":4310.61078433,"data":"[exit 0 after 0.0 s]\n"}
+,{"stream_name":"stdout","time":4310.654011406,"data":"$ /usr/bin/python3 benchmark/score.py /kaggle/input/datasets/mosharafapurbo/bs-parser-tdnet-sample results/benchmark/keys vlm_out results/benchmark\n"}
+,{"stream_name":"stdout","time":4346.401845901,"data":"A · PDF text layer                     exact 50/58 (86%)    numbers 2970/2972 (100%) verified  27  silent errors 0\n"}
+,{"stream_name":"stdout","time":4346.402808089,"data":"B · PaddleOCR-VL-1.6 pipeline (3A)     exact 28/58 (48%)    numbers 2972/2972 (100%) verified  22  silent errors 7\n"}
+,{"stream_name":"stdout","time":4346.403556944,"data":"B · PaddleOCR-VL-1.6 whole page (3B)   exact 0/58 (0%)      numbers 913/2972 (31%)   verified   2  silent errors 2\n"}
+,{"stream_name":"stdout","time":4346.404284047,"data":"A + 3A arbitrated                      exact 28/58 (48%)    numbers 2972/2972 (100%) verified  22  silent errors 7\n"}
+,{"stream_name":"stdout","time":4346.602402437,"data":"[exit 0 after 35.9 s]\n"}
+,{"stream_name":"stdout","time":4346.604249187,"data":"# Benchmark: 58 balance-sheet pages from 30 TDnet earnings releases\n"}
+,{"stream_name":"stdout","time":4346.604269341,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604274044,"data":"Answer keys: the filers' own inline XBRL (benchmark/xbrl_key.py), made by no reader and no model. Exact = every row, label, parent, number and printed header fact right. Silent error = marked `verified` but not exact.\n"}
+,{"stream_name":"stdout","time":4346.604279994,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604284123,"data":"## All pages\n"}
+,{"stream_name":"stdout","time":4346.604288295,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604292361,"data":"| reader | pages | exact pages | numbers right | marked verified | verified and exact | silent errors | could not read |\n"}
+,{"stream_name":"stdout","time":4346.604296836,"data":"|---|---:|---:|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":4346.604302584,"data":"| A · PDF text layer | 58 | 50/58 (86%) | 2970/2972 (100%) | 27/58 (47%) | 27/27 (100%) | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604312354,"data":"| B · PaddleOCR-VL-1.6 pipeline (3A) | 58 | 28/58 (48%) | 2972/2972 (100%) | 22/58 (38%) | 15/22 (68%) | 7 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604315629,"data":"| B · PaddleOCR-VL-1.6 whole page (3B) | 58 | 0/58 (0%) | 913/2972 (31%) | 2/58 (3%) | 0/2 (0%) | 2 | 12 |\n"}
+,{"stream_name":"stdout","time":4346.604318774,"data":"| A + 3A arbitrated | 58 | 28/58 (48%) | 2972/2972 (100%) | 22/58 (38%) | 15/22 (68%) | 7 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604321856,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604324611,"data":"## JP GAAP, consolidated\n"}
+,{"stream_name":"stdout","time":4346.604327403,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604330151,"data":"| reader | pages | exact pages | numbers right | marked verified | verified and exact | silent errors | could not read |\n"}
+,{"stream_name":"stdout","time":4346.604333112,"data":"|---|---:|---:|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":4346.604335884,"data":"| A · PDF text layer | 38 | 35/38 (92%) | 2068/2068 (100%) | 19/38 (50%) | 19/19 (100%) | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604338794,"data":"| B · PaddleOCR-VL-1.6 pipeline (3A) | 38 | 24/38 (63%) | 2068/2068 (100%) | 19/38 (50%) | 14/19 (74%) | 5 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604341799,"data":"| B · PaddleOCR-VL-1.6 whole page (3B) | 38 | 0/38 (0%) | 560/2068 (27%) | 2/38 (5%) | 0/2 (0%) | 2 | 10 |\n"}
+,{"stream_name":"stdout","time":4346.604344697,"data":"| A + 3A arbitrated | 38 | 24/38 (63%) | 2068/2068 (100%) | 19/38 (50%) | 14/19 (74%) | 5 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604347577,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604350241,"data":"## JP GAAP, non-consolidated\n"}
+,{"stream_name":"stdout","time":4346.604360072,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604362393,"data":"| reader | pages | exact pages | numbers right | marked verified | verified and exact | silent errors | could not read |\n"}
+,{"stream_name":"stdout","time":4346.604364821,"data":"|---|---:|---:|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":4346.604366988,"data":"| A · PDF text layer | 10 | 10/10 (100%) | 476/476 (100%) | 5/10 (50%) | 5/5 (100%) | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604369297,"data":"| B · PaddleOCR-VL-1.6 pipeline (3A) | 10 | 4/10 (40%) | 476/476 (100%) | 3/10 (30%) | 1/3 (33%) | 2 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604371581,"data":"| B · PaddleOCR-VL-1.6 whole page (3B) | 10 | 0/10 (0%) | 83/476 (17%) | 0/10 (0%) | - | 0 | 2 |\n"}
+,{"stream_name":"stdout","time":4346.604374645,"data":"| A + 3A arbitrated | 10 | 4/10 (40%) | 476/476 (100%) | 3/10 (30%) | 1/3 (33%) | 2 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604376913,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604378969,"data":"## IFRS, consolidated\n"}
+,{"stream_name":"stdout","time":4346.604381115,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604383179,"data":"| reader | pages | exact pages | numbers right | marked verified | verified and exact | silent errors | could not read |\n"}
+,{"stream_name":"stdout","time":4346.604385625,"data":"|---|---:|---:|---:|---:|---:|---:|---:|\n"}
+,{"stream_name":"stdout","time":4346.604387805,"data":"| A · PDF text layer | 10 | 5/10 (50%) | 426/428 (100%) | 3/10 (30%) | 3/3 (100%) | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604390087,"data":"| B · PaddleOCR-VL-1.6 pipeline (3A) | 10 | 0/10 (0%) | 428/428 (100%) | 0/10 (0%) | - | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604392458,"data":"| B · PaddleOCR-VL-1.6 whole page (3B) | 10 | 0/10 (0%) | 270/428 (63%) | 0/10 (0%) | - | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.60439474,"data":"| A + 3A arbitrated | 10 | 0/10 (0%) | 428/428 (100%) | 0/10 (0%) | - | 0 | 0 |\n"}
+,{"stream_name":"stdout","time":4346.604397134,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604399213,"data":"## Pages that were not exact\n"}
+,{"stream_name":"stdout","time":4346.604401704,"data":"\n"}
+,{"stream_name":"stdout","time":4346.604421422,"data":"- 20260826526557_p10 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 38 numbers, labels 0.4615, parents 0.1538 (e.g. 現金及び預金 c1 11,303,492→None; 現金及び預金 c2 9,762,820→None)\n"}
+,{"stream_name":"stdout","time":4346.604426214,"data":"- 20260826526557_p11 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9706\n"}
+,{"stream_name":"stdout","time":4346.604430384,"data":"- 20260826526557_p11 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 56 numbers, labels 0.0, parents 0.0 (e.g. 支払手形及び買掛金 c1 3,623,087→None; 支払手形及び買掛金 c2 3,251,276→None)\n"}
+,{"stream_name":"stdout","time":4346.604434923,"data":"- 20260826526557_p11 · A + 3A arbitrated · flagged: labels 0.9706\n"}
+,{"stream_name":"stdout","time":4346.604438601,"data":"- 20260903531293_p8 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header unit, header statement\n"}
+,{"stream_name":"stdout","time":4346.604442838,"data":"- 20260903531293_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 4 numbers, labels 0.7619, parents 0.0476 (e.g. 現金及び現金同等物 c1 360,981→None; 現金及び現金同等物 c2 355,780→None)\n"}
+,{"stream_name":"stdout","time":4346.604447019,"data":"- 20260903531293_p8 · A + 3A arbitrated · flagged: header unit, header statement\n"}
+,{"stream_name":"stdout","time":4346.604450658,"data":"- 20260903531293_p9 · A · PDF text layer · flagged: 2 numbers, labels 0.9688, parents 0.9688 (e.g. 親会社の所有者に帰属する 持分合計 c1 610,601→None; 親会社の所有者に帰属する 持分合計 c2 658,819→None)\n"}
+,{"stream_name":"stdout","time":4346.60445887,"data":"- 20260903531293_p9 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9688, parents 0.875\n"}
+,{"stream_name":"stdout","time":4346.604463703,"data":"- 20260903531293_p9 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 52 numbers, labels 0.125, parents 0.0 (e.g. 営業債務及びその他の債務 c1 380,590→None; 営業債務及びその他の債務 c2 330,010→None)\n"}
+,{"stream_name":"stdout","time":4346.604468759,"data":"- 20260903531293_p9 · A + 3A arbitrated · flagged: labels 0.9688, parents 0.875\n"}
+,{"stream_name":"stdout","time":4346.604473087,"data":"- 20260925540585_p6 · A · PDF text layer · flagged: header periods\n"}
+,{"stream_name":"stdout","time":4346.604477994,"data":"- 20260925540585_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 26 numbers, labels 0.8571, parents 0.381 (e.g. 現金及び預金 c1 23,467→276,797; 現金及び預金 c2 20,045→None)\n"}
+,{"stream_name":"stdout","time":4346.604482805,"data":"- 20260925540585_p7 · A · PDF text layer · flagged: header periods\n"}
+,{"stream_name":"stdout","time":4346.604486846,"data":"- 20260925540585_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9697\n"}
+,{"stream_name":"stdout","time":4346.604491379,"data":"- 20260925540585_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 16 numbers, labels 0.5758, parents 0.0303 (e.g. 支払手形及び買掛金 c1 135,772→None; 支払手形及び買掛金 c2 137,560→None)\n"}
+,{"stream_name":"stdout","time":4346.604495138,"data":"- 20260925540585_p7 · A + 3A arbitrated · flagged: labels 0.9697\n"}
+,{"stream_name":"stdout","time":4346.604498308,"data":"- 20260928540923_p6 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604501981,"data":"- 20260928540923_p7 · A · PDF text layer · flagged: header periods\n"}
+,{"stream_name":"stdout","time":4346.604505355,"data":"- 20260928540923_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 2 numbers, labels 0.7333, parents 0.4 (e.g. 資本金 c1 3,566,800→None; 資本金 c2 3,566,800→None)\n"}
+,{"stream_name":"stdout","time":4346.604508989,"data":"- 20260930543478_p40 · A · PDF text layer · flagged: header unit, header periods\n"}
+,{"stream_name":"stdout","time":4346.604512414,"data":"- 20260930543478_p40 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.95\n"}
+,{"stream_name":"stdout","time":4346.604515965,"data":"- 20260930543478_p40 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header statement, 2 numbers, labels 0.75, parents 0.45 (e.g. 現金及び現金同等物 c1 246,254→None; 現金及び現金同等物 c2 852,204→None)\n"}
+,{"stream_name":"stdout","time":4346.604519902,"data":"- 20260930543478_p40 · A + 3A arbitrated · flagged: labels 0.95\n"}
+,{"stream_name":"stdout","time":4346.604523748,"data":"- 20260930543478_p41 · A · PDF text layer · flagged: header unit, header periods\n"}
+,{"stream_name":"stdout","time":4346.604527662,"data":"- 20260930543478_p41 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: parents 0.9333\n"}
+,{"stream_name":"stdout","time":4346.604555008,"data":"- 20260930543478_p41 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 52 numbers, labels 0.0, parents 0.0 (e.g. 短期借入金 c1 93,710→None; 短期借入金 c2 587,026→None)\n"}
+,{"stream_name":"stdout","time":4346.604559546,"data":"- 20260930543478_p41 · A + 3A arbitrated · flagged: parents 0.9333\n"}
+,{"stream_name":"stdout","time":4346.604563001,"data":"- 20261001544135_p6 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.9744\n"}
+,{"stream_name":"stdout","time":4346.604571164,"data":"- 20261001544135_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 62 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 14,169→None; 現金及び預金 c2 13,298→None)\n"}
+,{"stream_name":"stdout","time":4346.604575233,"data":"- 20261001544135_p6 · A + 3A arbitrated · verified: labels 0.9744\n"}
+,{"stream_name":"stdout","time":4346.604578545,"data":"- 20261001544135_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 2 numbers, labels 0.8, parents 0.3333 (e.g. 資本金 c1 500→None; 資本金 c2 500→None)\n"}
+,{"stream_name":"stdout","time":4346.604582452,"data":"- 20261002545200_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 36 numbers, labels 0.7692, parents 0.4872 (e.g. 現金及び預金 c1 12,218,467→None; 現金及び預金 c2 13,280,703→None)\n"}
+,{"stream_name":"stdout","time":4346.604586499,"data":"- 20261002545200_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 36 numbers, labels 0.0, parents 0.0 (e.g. 買掛金 c1 1,587,676→None; 買掛金 c2 1,787,272→None)\n"}
+,{"stream_name":"stdout","time":4346.604590539,"data":"- 20261002545339_p5 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header statement\n"}
+,{"stream_name":"stdout","time":4346.60459413,"data":"- 20261002545339_p5 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 52 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 11,103→None; 現金及び預金 c2 10,381→None)\n"}
+,{"stream_name":"stdout","time":4346.604598181,"data":"- 20261002545339_p5 · A + 3A arbitrated · flagged: header statement\n"}
+,{"stream_name":"stdout","time":4346.604601674,"data":"- 20261002545339_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 11 numbers, labels 0.5833, parents 0.0833 (e.g. 資本金 c1 2,220→None; 資本金 c2 2,220→None)\n"}
+,{"stream_name":"stdout","time":4346.604605568,"data":"- 20261002545556_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604609204,"data":"- 20261002545556_p8 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.973\n"}
+,{"stream_name":"stdout","time":4346.604614141,"data":"- 20261002545556_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 60 numbers, labels 0.0811, parents 0.027 (e.g. 短期借入金 c1 13,612→None; 短期借入金 c2 8,059→None)\n"}
+,{"stream_name":"stdout","time":4346.604619101,"data":"- 20261002545556_p8 · A + 3A arbitrated · flagged: labels 0.973\n"}
+,{"stream_name":"stdout","time":4346.604622611,"data":"- 20261005546139_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 30 numbers, labels 0.4595, parents 0.1081 (e.g. 現金及び預金 c1 65,598→None; 現金及び預金 c2 57,390→None)\n"}
+,{"stream_name":"stdout","time":4346.604627303,"data":"- 20261005546139_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9706\n"}
+,{"stream_name":"stdout","time":4346.604631114,"data":"- 20261005546139_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604634762,"data":"- 20261005546139_p7 · A + 3A arbitrated · flagged: labels 0.9706\n"}
+,{"stream_name":"stdout","time":4346.604639158,"data":"- 20261005546285_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604643179,"data":"- 20261005546285_p8 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604647279,"data":"- 20261006546313_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header unit, header statement, labels 0.8947\n"}
+,{"stream_name":"stdout","time":4346.604656125,"data":"- 20261006546313_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 2 numbers, labels 0.8421, parents 0.4737 (e.g. 現金及び現金同等物 c1 17,497→None; 現金及び現金同等物 c2 17,425→None)\n"}
+,{"stream_name":"stdout","time":4346.604660317,"data":"- 20261006546313_p7 · A + 3A arbitrated · flagged: header unit, header statement, labels 0.8947\n"}
+,{"stream_name":"stdout","time":4346.60466448,"data":"- 20261006546313_p8 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9655, parents 0.8966\n"}
+,{"stream_name":"stdout","time":4346.604669093,"data":"- 20261006546313_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 14 numbers, labels 0.8966, parents 0.4483 (e.g. 営業債務及びその他の債務 c1 4,949→5,837; 営業債務及びその他の債務 c2 6,001→6,520)\n"}
+,{"stream_name":"stdout","time":4346.604673583,"data":"- 20261006546313_p8 · A + 3A arbitrated · flagged: labels 0.9655, parents 0.8966\n"}
+,{"stream_name":"stdout","time":4346.604677053,"data":"- 20261006546736_p6 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header statement, labels 0.9429\n"}
+,{"stream_name":"stdout","time":4346.604680594,"data":"- 20261006546736_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · checks_pass_partial_coverage: 14 numbers, labels 0.6, parents 0.0571 (e.g. 現金及び預金 c1 1,591→None; 現金及び預金 c2 982→None)\n"}
+,{"stream_name":"stdout","time":4346.604685698,"data":"- 20261006546736_p6 · A + 3A arbitrated · flagged: header statement, labels 0.9429\n"}
+,{"stream_name":"stdout","time":4346.604690332,"data":"- 20261006546736_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9429\n"}
+,{"stream_name":"stdout","time":4346.604693998,"data":"- 20261006546736_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 58 numbers, labels 0.1143, parents 0.0286 (e.g. 買掛金 c1 65→None; 買掛金 c2 21→None)\n"}
+,{"stream_name":"stdout","time":4346.604697885,"data":"- 20261006546736_p7 · A + 3A arbitrated · flagged: labels 0.9429\n"}
+,{"stream_name":"stdout","time":4346.604701372,"data":"- 20261006546861_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 48 numbers, labels 0.5, parents 0.125 (e.g. 現金及び預金 c1 10,378→None; 現金及び預金 c2 6,737→None)\n"}
+,{"stream_name":"stdout","time":4346.604705267,"data":"- 20261006546861_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9706\n"}
+,{"stream_name":"stdout","time":4346.604708777,"data":"- 20261006546861_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 44 numbers, labels 0.5294, parents 0.0294 (e.g. 支払手形及び買掛金 c1 10,489→None; 支払手形及び買掛金 c2 12,299→None)\n"}
+,{"stream_name":"stdout","time":4346.604712734,"data":"- 20261006546861_p7 · A + 3A arbitrated · flagged: labels 0.9706\n"}
+,{"stream_name":"stdout","time":4346.604716161,"data":"- 20261007547084_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · verified: labels 0.9318\n"}
+,{"stream_name":"stdout","time":4346.604719749,"data":"- 20261007547084_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604723412,"data":"- 20261007547248_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604727029,"data":"- 20261007547248_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 44 numbers, labels 0.0, parents 0.0 (e.g. 買掛金 c1 923,513→None; 買掛金 c2 933,236→None)\n"}
+,{"stream_name":"stdout","time":4346.604730943,"data":"- 20261008547781_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 46 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 21,638→None; 現金及び預金 c2 26,550→None)\n"}
+,{"stream_name":"stdout","time":4346.604738282,"data":"- 20261008547781_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 36 numbers, labels 0.7027, parents 0.1351 (e.g. 支払手形及び買掛金 c1 6,331→None; 支払手形及び買掛金 c2 7,946→None)\n"}
+,{"stream_name":"stdout","time":4346.604742792,"data":"- 20261008547906_p6 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.9459\n"}
+,{"stream_name":"stdout","time":4346.604746715,"data":"- 20261008547906_p6 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604750649,"data":"- 20261008547906_p6 · A + 3A arbitrated · verified: labels 0.9459\n"}
+,{"stream_name":"stdout","time":4346.604754512,"data":"- 20261008547906_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.825\n"}
+,{"stream_name":"stdout","time":4346.604758289,"data":"- 20261008547906_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604762105,"data":"- 20261008547906_p7 · A + 3A arbitrated · flagged: labels 0.825\n"}
+,{"stream_name":"stdout","time":4346.60476629,"data":"- 20261008548118_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 48 numbers, labels 0.2222, parents 0.0 (e.g. 現金及び預金 c1 1,639,195→None; 現金及び預金 c2 3,035,544→None)\n"}
+,{"stream_name":"stdout","time":4346.604770502,"data":"- 20261008548118_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 42 numbers, labels 0.0, parents 0.0 (e.g. 買掛金 c1 3,056→None; 買掛金 c2 36,952→None)\n"}
+,{"stream_name":"stdout","time":4346.604775099,"data":"- 20261009548564_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · checks_pass_partial_coverage: 8 numbers, labels 0.7273, parents 0.1364 (e.g. 現金及び預金 c1 16,637,579→None; 現金及び預金 c2 15,870,735→None)\n"}
+,{"stream_name":"stdout","time":4346.604779856,"data":"- 20261009548564_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9744\n"}
+,{"stream_name":"stdout","time":4346.604783575,"data":"- 20261009548564_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 66 numbers, labels 0.0, parents 0.0 (e.g. 買掛金 c1 2,419,632→None; 買掛金 c2 2,034,444→None)\n"}
+,{"stream_name":"stdout","time":4346.604788248,"data":"- 20261009548564_p7 · A + 3A arbitrated · flagged: labels 0.9744\n"}
+,{"stream_name":"stdout","time":4346.604792308,"data":"- 20261013549760_p10 · A · PDF text layer · flagged: header unit, header periods\n"}
+,{"stream_name":"stdout","time":4346.604796963,"data":"- 20261013549760_p10 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header unit, header statement, labels 0.9545, parents 0.8182\n"}
+,{"stream_name":"stdout","time":4346.604801275,"data":"- 20261013549760_p10 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header unit, 2 numbers, labels 0.8182, parents 0.4545 (e.g. 現金及び現金同等物 c1 36,099→None; 現金及び現金同等物 c2 26,212→None)\n"}
+,{"stream_name":"stdout","time":4346.604805332,"data":"- 20261013549760_p10 · A + 3A arbitrated · flagged: header unit, header statement, labels 0.9545, parents 0.8182\n"}
+,{"stream_name":"stdout","time":4346.604809497,"data":"- 20261013549760_p11 · A · PDF text layer · flagged: header unit, header periods\n"}
+,{"stream_name":"stdout","time":4346.604815435,"data":"- 20261013549760_p11 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header unit, parents 0.9032\n"}
+,{"stream_name":"stdout","time":4346.604819605,"data":"- 20261013549760_p11 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header unit, 2 numbers, labels 0.8387, parents 0.4516 (e.g. 社債及び借入金 c1 45,220→None; 社債及び借入金 c2 82,209→None)\n"}
+,{"stream_name":"stdout","time":4346.60482715,"data":"- 20261013549760_p11 · A + 3A arbitrated · flagged: header unit, parents 0.9032\n"}
+,{"stream_name":"stdout","time":4346.604830676,"data":"- 20261014550423_p11 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.9756\n"}
+,{"stream_name":"stdout","time":4346.60483418,"data":"- 20261014550423_p11 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 46 numbers, labels 0.3659, parents 0.0488 (e.g. 現金及び預金 c1 3,059,019→None; 現金及び預金 c2 3,319,769→None)\n"}
+,{"stream_name":"stdout","time":4346.604838096,"data":"- 20261014550423_p11 · A + 3A arbitrated · verified: labels 0.9756\n"}
+,{"stream_name":"stdout","time":4346.604841555,"data":"- 20261014550423_p12 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9189\n"}
+,{"stream_name":"stdout","time":4346.604845189,"data":"- 20261014550423_p12 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 62 numbers, labels 0.0, parents 0.0 (e.g. 支払手形・工事未払金等 c1 2,415,917→None; 支払手形・工事未払金等 c2 1,957,975→None)\n"}
+,{"stream_name":"stdout","time":4346.604849306,"data":"- 20261014550423_p12 · A + 3A arbitrated · flagged: labels 0.9189\n"}
+,{"stream_name":"stdout","time":4346.604853535,"data":"- 20261014550474_p6 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header statement\n"}
+,{"stream_name":"stdout","time":4346.604857619,"data":"- 20261014550474_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · checks_pass_partial_coverage: 6 numbers, labels 0.7, parents 0.05 (e.g. 現金及び現金同等物 c1 3,063,874→None; 現金及び現金同等物 c2 3,867,007→None)\n"}
+,{"stream_name":"stdout","time":4346.604861862,"data":"- 20261014550474_p6 · A + 3A arbitrated · flagged: header statement\n"}
+,{"stream_name":"stdout","time":4346.604865476,"data":"- 20261014550474_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: parents 0.8966\n"}
+,{"stream_name":"stdout","time":4346.604869558,"data":"- 20261014550474_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 22 numbers, labels 0.4138, parents 0.0 (e.g. 営業債務及びその他の債務 c1 1,669,564→None; 営業債務及びその他の債務 c2 1,785,174→None)\n"}
+,{"stream_name":"stdout","time":4346.604874269,"data":"- 20261014550474_p7 · A + 3A arbitrated · flagged: parents 0.8966\n"}
+,{"stream_name":"stdout","time":4346.60487779,"data":"- 20261014550668_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.9697\n"}
+,{"stream_name":"stdout","time":4346.604881584,"data":"- 20261014550668_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · checks_pass_partial_coverage: header periods, 54 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 2,912,067→None; 現金及び預金 c2 2,951,352→None)\n"}
+,{"stream_name":"stdout","time":4346.60488558,"data":"- 20261014550668_p7 · A + 3A arbitrated · verified: labels 0.9697\n"}
+,{"stream_name":"stdout","time":4346.604889,"data":"- 20261014550668_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 49 numbers, labels 0.1562, parents 0.0312 (e.g. 買掛金 c1 1,104,621→None; 買掛金 c2 667,266→None)\n"}
+,{"stream_name":"stdout","time":4346.604892925,"data":"- 20261015551081_p6 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.9412\n"}
+,{"stream_name":"stdout","time":4346.604896422,"data":"- 20261015551081_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 26 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 855,904→None; 現金及び預金 c2 951,957→None)\n"}
+,{"stream_name":"stdout","time":4346.604900847,"data":"- 20261015551081_p6 · A + 3A arbitrated · verified: labels 0.9412\n"}
+,{"stream_name":"stdout","time":4346.604905035,"data":"- 20261015551081_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 36 numbers, labels 0.0, parents 0.0 (e.g. 買掛金 c1 84,674→None; 買掛金 c2 89,529→None)\n"}
+,{"stream_name":"stdout","time":4346.604912037,"data":"- 20261015551188_p17 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: header unit, labels 0.9608\n"}
+,{"stream_name":"stdout","time":4346.604915707,"data":"- 20261015551188_p17 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, labels 0.902, parents 0.8039\n"}
+,{"stream_name":"stdout","time":4346.604927079,"data":"- 20261015551188_p17 · A + 3A arbitrated · flagged: header unit, labels 0.9608\n"}
+,{"stream_name":"stdout","time":4346.604930891,"data":"- 20261015551188_p18 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604934665,"data":"- 20261015551308_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.907\n"}
+,{"stream_name":"stdout","time":4346.604938618,"data":"- 20261015551308_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 68 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 4,987,515→None; 現金及び預金 c2 4,674,487→None)\n"}
+,{"stream_name":"stdout","time":4346.604943461,"data":"- 20261015551308_p7 · A + 3A arbitrated · verified: labels 0.907\n"}
+,{"stream_name":"stdout","time":4346.604947285,"data":"- 20261015551443_p6 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.60495133,"data":"- 20261015551443_p7 · B · PaddleOCR-VL-1.6 pipeline (3A) · flagged: labels 0.9375\n"}
+,{"stream_name":"stdout","time":4346.604958335,"data":"- 20261015551443_p7 · B · PaddleOCR-VL-1.6 whole page (3B): could not read (ValueError: no column of numbers in VLM table)\n"}
+,{"stream_name":"stdout","time":4346.604963904,"data":"- 20261015551443_p7 · A + 3A arbitrated · flagged: labels 0.9375\n"}
+,{"stream_name":"stdout","time":4346.604968105,"data":"- 20261015551610_p8 · B · PaddleOCR-VL-1.6 pipeline (3A) · verified: labels 0.9623\n"}
+,{"stream_name":"stdout","time":4346.604971987,"data":"- 20261015551610_p8 · B · PaddleOCR-VL-1.6 whole page (3B) · verified: labels 0.9057\n"}
+,{"stream_name":"stdout","time":4346.604976005,"data":"- 20261015551610_p8 · A + 3A arbitrated · verified: labels 0.9623\n"}
+,{"stream_name":"stdout","time":4346.60498011,"data":"- 20261015551701_p6 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: 36 numbers, labels 0.0, parents 0.0 (e.g. 現金及び預金 c1 5,054,462→None; 現金及び預金 c2 4,061,556→None)\n"}
+,{"stream_name":"stdout","time":4346.604984687,"data":"- 20261015551701_p7 · B · PaddleOCR-VL-1.6 whole page (3B) · flagged: header periods, 35 numbers, labels 0.697, parents 0.0303 (e.g. 支払手形及び買掛金 c1 2,013,419→None; 支払手形及び買掛金 c2 1,740,300→None)\n"}
+,{"stream_name":"stdout","time":4346.604989317,"data":"\n"}
+,{"stream_name":"stdout","time":4346.946967943,"data":"{\n"}
+,{"stream_name":"stdout","time":4346.946994095,"data":" \"pip_cpu\": {\n"}
+,{"stream_name":"stdout","time":4346.946998903,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947003011,"data":"  \"seconds\": 7.0\n"}
+,{"stream_name":"stdout","time":4346.947006983,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947010711,"data":" \"bench_keys\": {\n"}
+,{"stream_name":"stdout","time":4346.94701434,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947018442,"data":"  \"seconds\": 102.1\n"}
+,{"stream_name":"stdout","time":4346.947022333,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947025888,"data":" \"pip_transformers\": {\n"}
+,{"stream_name":"stdout","time":4346.947038883,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947042282,"data":"  \"seconds\": 3.4\n"}
+,{"stream_name":"stdout","time":4346.947045583,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947048745,"data":" \"reader_tf32\": {\n"}
+,{"stream_name":"stdout","time":4346.947052075,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947055324,"data":"  \"seconds\": 1614.1\n"}
+,{"stream_name":"stdout","time":4346.947058779,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947061911,"data":" \"pip_paddle\": {\n"}
+,{"stream_name":"stdout","time":4346.947065294,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947068588,"data":"  \"seconds\": 435.9\n"}
+,{"stream_name":"stdout","time":4346.947072001,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947075159,"data":" \"pip_paddleocr\": {\n"}
+,{"stream_name":"stdout","time":4346.947078406,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947082084,"data":"  \"seconds\": 21.3\n"}
+,{"stream_name":"stdout","time":4346.94708709,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947090142,"data":" \"pip_restore_cuda_libs\": {\n"}
+,{"stream_name":"stdout","time":4346.947093529,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947098426,"data":"  \"seconds\": 262.3\n"}
+,{"stream_name":"stdout","time":4346.947101736,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947105463,"data":" \"reader_paddle\": {\n"}
+,{"stream_name":"stdout","time":4346.947109135,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947112948,"data":"  \"seconds\": 1810.1\n"}
+,{"stream_name":"stdout","time":4346.947116812,"data":" },\n"}
+,{"stream_name":"stdout","time":4346.947120641,"data":" \"bench_score\": {\n"}
+,{"stream_name":"stdout","time":4346.947124728,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":4346.947128041,"data":"  \"seconds\": 35.9\n"}
+,{"stream_name":"stdout","time":4346.947131636,"data":" }\n"}
+,{"stream_name":"stdout","time":4346.947134772,"data":"}\n"}
+,{"stream_name":"stderr","time":4349.515718141,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4349.515747713,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4349.706155444,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4349.706179668,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4350.532230448,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4350.673667849,"data":"[NbConvertApp] Writing 145007 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4353.236702766,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4353.812076756,"data":"[NbConvertApp] Writing 484434 bytes to __results__.html\n"}
+]

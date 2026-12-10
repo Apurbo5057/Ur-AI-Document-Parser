@@ -1,0 +1,827 @@
+{
+    "input_path": "vlm_in/segment_profit.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 918,
+    "height": 892,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "text",
+            "block_content": "3. 報告セグメントごとの連結業務粗利益、連結実質業務純益及び固定資産の金額に関する情報",
+            "block_bbox": [
+                59,
+                24,
+                743,
+                44
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    59.0,
+                    24.0
+                ],
+                [
+                    742.0,
+                    24.0
+                ],
+                [
+                    742.0,
+                    43.0
+                ],
+                [
+                    59.0,
+                    43.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "前連結会計年度（自2022年4月1日至2023年3月31日）",
+            "block_bbox": [
+                57,
+                50,
+                488,
+                71
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    57.0,
+                    50.0
+                ],
+                [
+                    488.0,
+                    50.0
+                ],
+                [
+                    488.0,
+                    71.0
+                ],
+                [
+                    57.0,
+                    71.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "（单位：百万円）",
+            "block_bbox": [
+                728,
+                73,
+                839,
+                91
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    727.9999389648438,
+                    72.99999237060547
+                ],
+                [
+                    837.9999389648438,
+                    72.99999237060547
+                ],
+                [
+                    837.9999389648438,
+                    89.99999237060547
+                ],
+                [
+                    727.9999389648438,
+                    89.99999237060547
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td rowspan=\"2\" colspan=\"2\"></td><td rowspan=\"2\">リテール部門</td><td colspan=\"4\">法人マーケット</td><td rowspan=\"2\">受託財産部門</td><td rowspan=\"2\">市場部門</td><td rowspan=\"2\">その他</td><td rowspan=\"2\">合計</td></tr><tr><td>部門</td><td>不動産事業</td><td>証券代行事業</td><td>資産金融事業</td></tr><tr><td colspan=\"2\">連結業務粗利益</td><td>56, 049</td><td>111, 572</td><td>50, 894</td><td>47, 536</td><td>13, 141</td><td>353, 553</td><td>28, 245</td><td>19, 790</td><td>569, 210</td></tr><tr><td rowspan=\"4\" colspan=\"2\">単体</td><td>39, 200</td><td>100, 903</td><td>45, 110</td><td>42, 657</td><td>13, 135</td><td>105, 409</td><td>21, 355</td><td>39, 607</td><td>306, 476</td></tr><tr><td>7, 987</td><td>2, 581</td><td>—</td><td>—</td><td>2, 581</td><td>9, 369</td><td>310, 759</td><td>40, 208</td><td>370, 906</td></tr><tr><td>非金利収支</td><td>31, 213</td><td>98, 322</td><td>45, 110</td><td>42, 657</td><td>10, 553</td><td>96, 040</td><td>△289, 404</td><td>△601</td></tr><tr><td>子会社等</td><td>16, 848</td><td>10, 668</td><td>5, 784</td><td>4, 878</td><td>5</td><td>248, 143</td><td>6, 889</td><td>△19, 816</td></tr><tr><td colspan=\"2\">経費</td><td>51, 388</td><td>39, 426</td><td>16, 174</td><td>17, 087</td><td>6, 164</td><td>250, 716</td><td>30, 186</td><td>44, 859</td><td>416, 578</td></tr><tr><td colspan=\"2\">連結実質業務純益</td><td>4, 660</td><td>72, 146</td><td>34, 720</td><td>30, 448</td><td>6, 976</td><td>102, 836</td><td>△1, 941</td><td>△25, 068</td><td>152, 632</td></tr><tr><td colspan=\"2\">固定資産</td><td>32, 208</td><td>11, 767</td><td>2, 447</td><td>6, 774</td><td>2, 545</td><td>18, 822</td><td>26, 439</td><td>128, 301</td><td>217, 539</td></tr><tr><td colspan=\"2\">固定資産の増加額</td><td>10, 243</td><td>6, 555</td><td>1, 178</td><td>4, 230</td><td>1, 146</td><td>11, 553</td><td>4, 845</td><td>15, 824</td><td>49, 023</td></tr><tr><td colspan=\"2\">減価償却費</td><td>4, 365</td><td>4, 446</td><td>918</td><td>2, 519</td><td>1, 009</td><td>6, 016</td><td>4, 727</td><td>11, 259</td><td>30, 815</td></tr></table>",
+            "block_bbox": [
+                27,
+                88,
+                861,
+                564
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    27.0,
+                    88.0
+                ],
+                [
+                    861.0,
+                    88.0
+                ],
+                [
+                    861.0,
+                    564.0
+                ],
+                [
+                    27.0,
+                    564.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "（注）1. 一般企業の売上高に代えて、連結業務粗利益を記載しております。",
+            "block_bbox": [
+                43,
+                566,
+                583,
+                585
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    43.0,
+                    566.0
+                ],
+                [
+                    582.0,
+                    566.0
+                ],
+                [
+                    582.0,
+                    584.0
+                ],
+                [
+                    43.0,
+                    584.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "2. 連結業務粗利益は、信託勘定償却前であります。",
+            "block_bbox": [
+                82,
+                587,
+                458,
+                606
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    587.0
+                ],
+                [
+                    457.0,
+                    587.0
+                ],
+                [
+                    457.0,
+                    605.0
+                ],
+                [
+                    82.0,
+                    605.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "3. 連結実質業務純益は、一般貸倒引当金繰入前・信託勘定償却前であります。",
+            "block_bbox": [
+                82,
+                607,
+                647,
+                626
+            ],
+            "block_id": 6,
+            "block_order": null,
+            "group_id": 6,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    606.9999389648438
+                ],
+                [
+                    645.9998779296875,
+                    606.9999389648438
+                ],
+                [
+                    645.9998779296875,
+                    624.9999389648438
+                ],
+                [
+                    82.0,
+                    624.9999389648438
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "4. 固定資産のセグメントごとの金額については、当社に係る固定資産の金額を記載しており、「その他」には、セグメントに配分していない共用資産が含まれております。また配分対象外の連結子会社に係る固定資産及び連結調整等は485,727百万円です。",
+            "block_bbox": [
+                82,
+                629,
+                876,
+                689
+            ],
+            "block_id": 7,
+            "block_order": null,
+            "group_id": 7,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    629.0
+                ],
+                [
+                    876.0,
+                    629.0
+                ],
+                [
+                    876.0,
+                    689.0
+                ],
+                [
+                    82.0,
+                    689.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "なお、各セグメントに配分していない固定資産について、関連する費用については合理的な配分基準で各セグメントに配分しているものがあります。",
+            "block_bbox": [
+                111,
+                691,
+                875,
+                731
+            ],
+            "block_id": 8,
+            "block_order": null,
+            "group_id": 8,
+            "block_polygon_points": [
+                [
+                    111.0,
+                    691.0
+                ],
+                [
+                    875.0,
+                    691.0
+                ],
+                [
+                    875.0,
+                    731.0
+                ],
+                [
+                    111.0,
+                    731.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "5. 法人マーケット部門については、「不動産事業」「証券代行事業」「資産金融事業」の各事業内訳を開示しております。",
+            "block_bbox": [
+                82,
+                733,
+                875,
+                773
+            ],
+            "block_id": 9,
+            "block_order": null,
+            "group_id": 9,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    733.0
+                ],
+                [
+                    875.0,
+                    733.0
+                ],
+                [
+                    875.0,
+                    773.0
+                ],
+                [
+                    82.0,
+                    773.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "6. 当社の米国子会社は、株式会社三菱UFJ銀行及び株式会社三菱UFJフナンシャル・グループが出資する米国持株会社（MUFG Americas Holdings Corporation）に移管しております。当該移管した会社の業績については引き続き受託財産部門に含めております。",
+            "block_bbox": [
+                82,
+                775,
+                876,
+                836
+            ],
+            "block_id": 10,
+            "block_order": null,
+            "group_id": 10,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    775.0
+                ],
+                [
+                    876.0,
+                    775.0
+                ],
+                [
+                    876.0,
+                    836.0
+                ],
+                [
+                    82.0,
+                    836.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "7. 固定資産の増加額については、当社に係る固定資産の増加額を記載しております。",
+            "block_bbox": [
+                82,
+                839,
+                693,
+                858
+            ],
+            "block_id": 11,
+            "block_order": null,
+            "group_id": 11,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    839.0
+                ],
+                [
+                    692.0,
+                    839.0
+                ],
+                [
+                    692.0,
+                    857.0
+                ],
+                [
+                    82.0,
+                    857.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "8. 減価償却費については、当社に係る減価償却費の金額を記載しております。",
+            "block_bbox": [
+                82,
+                860,
+                646,
+                880
+            ],
+            "block_id": 12,
+            "block_order": null,
+            "group_id": 12,
+            "block_polygon_points": [
+                [
+                    82.0,
+                    860.0
+                ],
+                [
+                    645.0,
+                    860.0
+                ],
+                [
+                    645.0,
+                    879.0
+                ],
+                [
+                    82.0,
+                    879.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.42278844118118286,
+                "coordinate": [
+                    59,
+                    24,
+                    743,
+                    44
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        59.0,
+                        24.0
+                    ],
+                    [
+                        742.0,
+                        24.0
+                    ],
+                    [
+                        742.0,
+                        43.0
+                    ],
+                    [
+                        59.0,
+                        43.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6955955624580383,
+                "coordinate": [
+                    57,
+                    50,
+                    488,
+                    71
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        57.0,
+                        50.0
+                    ],
+                    [
+                        488.0,
+                        50.0
+                    ],
+                    [
+                        488.0,
+                        71.0
+                    ],
+                    [
+                        57.0,
+                        71.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.4863682985305786,
+                "coordinate": [
+                    728,
+                    73,
+                    839,
+                    91
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        727.9999389648438,
+                        72.99999237060547
+                    ],
+                    [
+                        837.9999389648438,
+                        72.99999237060547
+                    ],
+                    [
+                        837.9999389648438,
+                        89.99999237060547
+                    ],
+                    [
+                        727.9999389648438,
+                        89.99999237060547
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9778956770896912,
+                "coordinate": [
+                    27,
+                    88,
+                    861,
+                    564
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        27.0,
+                        88.0
+                    ],
+                    [
+                        861.0,
+                        88.0
+                    ],
+                    [
+                        861.0,
+                        564.0
+                    ],
+                    [
+                        27.0,
+                        564.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.9091599583625793,
+                "coordinate": [
+                    43,
+                    566,
+                    583,
+                    585
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        43.0,
+                        566.0
+                    ],
+                    [
+                        582.0,
+                        566.0
+                    ],
+                    [
+                        582.0,
+                        584.0
+                    ],
+                    [
+                        43.0,
+                        584.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.9086092114448547,
+                "coordinate": [
+                    82,
+                    587,
+                    458,
+                    606
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        587.0
+                    ],
+                    [
+                        457.0,
+                        587.0
+                    ],
+                    [
+                        457.0,
+                        605.0
+                    ],
+                    [
+                        82.0,
+                        605.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.9215329885482788,
+                "coordinate": [
+                    82,
+                    607,
+                    647,
+                    626
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        606.9999389648438
+                    ],
+                    [
+                        645.9998779296875,
+                        606.9999389648438
+                    ],
+                    [
+                        645.9998779296875,
+                        624.9999389648438
+                    ],
+                    [
+                        82.0,
+                        624.9999389648438
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.9170204997062683,
+                "coordinate": [
+                    82,
+                    629,
+                    876,
+                    689
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        629.0
+                    ],
+                    [
+                        876.0,
+                        629.0
+                    ],
+                    [
+                        876.0,
+                        689.0
+                    ],
+                    [
+                        82.0,
+                        689.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.9072845578193665,
+                "coordinate": [
+                    111,
+                    691,
+                    875,
+                    731
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        111.0,
+                        691.0
+                    ],
+                    [
+                        875.0,
+                        691.0
+                    ],
+                    [
+                        875.0,
+                        731.0
+                    ],
+                    [
+                        111.0,
+                        731.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.9363294243812561,
+                "coordinate": [
+                    82,
+                    733,
+                    875,
+                    773
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        733.0
+                    ],
+                    [
+                        875.0,
+                        733.0
+                    ],
+                    [
+                        875.0,
+                        773.0
+                    ],
+                    [
+                        82.0,
+                        773.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.918097198009491,
+                "coordinate": [
+                    82,
+                    775,
+                    876,
+                    836
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        775.0
+                    ],
+                    [
+                        876.0,
+                        775.0
+                    ],
+                    [
+                        876.0,
+                        836.0
+                    ],
+                    [
+                        82.0,
+                        836.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.8840478658676147,
+                "coordinate": [
+                    82,
+                    839,
+                    693,
+                    858
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        839.0
+                    ],
+                    [
+                        692.0,
+                        839.0
+                    ],
+                    [
+                        692.0,
+                        857.0
+                    ],
+                    [
+                        82.0,
+                        857.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.8806084394454956,
+                "coordinate": [
+                    82,
+                    860,
+                    646,
+                    880
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        82.0,
+                        860.0
+                    ],
+                    [
+                        645.0,
+                        860.0
+                    ],
+                    [
+                        645.0,
+                        879.0
+                    ],
+                    [
+                        82.0,
+                        879.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

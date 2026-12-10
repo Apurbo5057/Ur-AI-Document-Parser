@@ -1,0 +1,4 @@
+年 月 末 明治 15年12月 16年12月 17年12月 18年12月
+(管 库)
+
+<fcel>年 月 末<fcel>明治\n15年12月<fcel>16年12月<fcel>17年12月<fcel>18年12月<nl><fcel>(資 座)<ecel><ecel><ecel><ecel><nl><fcel>1. 地 金<fcel>—<fcel>—<fcel>—<fcel>35<nl><fcel>金 地 金<fcel>—<fcel>—<fcel>—<fcel>—<nl><fcel>2. 現 金<fcel>① 715<fcel>2,265<fcel>3,279<fcel>9,041<nl><fcel>3. 国庫金·官金<fcel>—<fcel>3,997<fcel>—<fcel>11,404<nl><fcel>(1)国庫貸付金<fcel>—<fcel>② 3,997<fcel>—<fcel>⑥ 11,404<nl><fcel>(2)地金銀正貨買上基預金<fcel>—<fcel>—<fcel>—<fcel>—<nl><fcel>(3)朝鮮政府貸渡金<fcel>—<fcel>—<fcel>—<fcel>—<nl><fcel>(4)寄託預け金<fcel>—<fcel>—<fcel>—<fcel>—<nl><fcel>4. 政府貸出<fcel>—<fcel>1,020<fcel>—<fcel>1,000<nl><fcel>(1)政府貸付金<fcel>—<fcel>③ 1,000<fcel>—<fcel>⑦ 1,000<nl><fcel>(2)政府法定貸上金<fcel>—<fcel>④ 20<fcel>—<fcel>—<nl><fcel>5. 民間貸出<fcel>477<fcel>1,248<fcel>3,404<fcel>3,933<nl><fcel>(1)定 期 貸<fcel>477<fcel>692<fcel>1,021<fcel>2,586<nl><fcel>(2)当 座 貸<fcel>—<fcel>—<fcel>③ 392<fcel>32<nl><fcel>(3)割 引 手 形<fcel>—<fcel>556<fcel>1,991<fcel>1,315<nl>

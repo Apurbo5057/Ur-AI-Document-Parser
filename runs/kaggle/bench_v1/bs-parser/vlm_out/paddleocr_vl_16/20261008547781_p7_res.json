@@ -1,0 +1,278 @@
+{
+    "input_path": "vlm_in/20261008547781_p7.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1654,
+    "height": 2340,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "株式会社 吉野家ホールディングス（9861）2027年2月期 第2四半期（中間期）決算短信",
+            "block_bbox": [
+                447,
+                70,
+                1457,
+                103
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    447.0,
+                    70.0
+                ],
+                [
+                    1457.0,
+                    70.0
+                ],
+                [
+                    1457.0,
+                    103.0
+                ],
+                [
+                    447.0,
+                    103.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "（单位：百万円）",
+            "block_bbox": [
+                1276,
+                158,
+                1454,
+                189
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    1276.0,
+                    158.0
+                ],
+                [
+                    1454.0,
+                    158.0
+                ],
+                [
+                    1454.0,
+                    189.0
+                ],
+                [
+                    1276.0,
+                    189.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>前連結会計年度\\n(2026年2月28日)</td><td>当中間連結会計期間\\n(2026年8月31日)</td></tr><tr><td>負債の部</td><td></td><td></td></tr><tr><td>流動負債</td><td></td><td></td></tr><tr><td>支払手形及び買掛金</td><td>6,331</td><td>7,946</td></tr><tr><td>短期借入金</td><td>7,050</td><td>10,050</td></tr><tr><td>1年内返済予定の長期借入金</td><td>3,313</td><td>3,320</td></tr><tr><td>リース債務</td><td>2,623</td><td>2,784</td></tr><tr><td>未払法人税等</td><td>1,813</td><td>2,946</td></tr><tr><td>賞与引当金</td><td>1,236</td><td>1,375</td></tr><tr><td>役員賞与引当金</td><td>4</td><td>-</td></tr><tr><td>株主優待引当金</td><td>309</td><td>310</td></tr><tr><td>資産除去債務</td><td>92</td><td>58</td></tr><tr><td>その他</td><td>13,204</td><td>14,381</td></tr><tr><td>流動負債合計</td><td>35,979</td><td>43,172</td></tr><tr><td>固定負債</td><td></td><td></td></tr><tr><td>長期借入金</td><td>6,790</td><td>6,792</td></tr><tr><td>リース債務</td><td>9,042</td><td>9,157</td></tr><tr><td>退職給付に係る負債</td><td>-</td><td>5</td></tr><tr><td>資産除去債務</td><td>3,352</td><td>3,379</td></tr><tr><td>関係会社事業損失引当金</td><td>70</td><td>66</td></tr><tr><td>その他</td><td>876</td><td>923</td></tr><tr><td>固定負債合計</td><td>20,132</td><td>20,326</td></tr><tr><td>負債合計</td><td>56,112</td><td>63,498</td></tr><tr><td>純資産の部</td><td></td><td></td></tr><tr><td>株主資本</td><td></td><td></td></tr><tr><td>資本金</td><td>10,265</td><td>10,265</td></tr><tr><td>資本剰余金</td><td>11,419</td><td>11,442</td></tr><tr><td>利益剰余金</td><td>46,444</td><td>49,544</td></tr><tr><td>自己株式</td><td>△499</td><td>△2,986</td></tr><tr><td>株主資本合計</td><td>67,628</td><td>68,266</td></tr><tr><td>その他の包括利益累計額</td><td></td><td></td></tr><tr><td>その他有価証券評価差額金</td><td>28</td><td>26</td></tr><tr><td>為替換算調整勘定</td><td>375</td><td>901</td></tr><tr><td>退職給付に係る調整累計額</td><td>△40</td><td>△41</td></tr><tr><td>その他の包括利益累計額合計</td><td>363</td><td>886</td></tr><tr><td>非支配株主持分</td><td>720</td><td>751</td></tr><tr><td>純資産合計</td><td>68,712</td><td>69,904</td></tr><tr><td>負債純資産合計</td><td>124,824</td><td>133,403</td></tr></table>",
+            "block_bbox": [
+                150,
+                178,
+                1470,
+                1670
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    150.0,
+                    178.0
+                ],
+                [
+                    1470.0,
+                    178.0
+                ],
+                [
+                    1470.0,
+                    1670.0
+                ],
+                [
+                    150.0,
+                    1670.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "5",
+            "block_bbox": [
+                818,
+                2240,
+                837,
+                2266
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    818.0,
+                    2240.0
+                ],
+                [
+                    836.0,
+                    2240.0
+                ],
+                [
+                    836.0,
+                    2265.0
+                ],
+                [
+                    818.0,
+                    2265.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.7991211414337158,
+                "coordinate": [
+                    447,
+                    70,
+                    1457,
+                    103
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        447.0,
+                        70.0
+                    ],
+                    [
+                        1457.0,
+                        70.0
+                    ],
+                    [
+                        1457.0,
+                        103.0
+                    ],
+                    [
+                        447.0,
+                        103.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.40809857845306396,
+                "coordinate": [
+                    1276,
+                    158,
+                    1454,
+                    189
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1276.0,
+                        158.0
+                    ],
+                    [
+                        1454.0,
+                        158.0
+                    ],
+                    [
+                        1454.0,
+                        189.0
+                    ],
+                    [
+                        1276.0,
+                        189.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9717474579811096,
+                "coordinate": [
+                    150,
+                    178,
+                    1470,
+                    1670
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        150.0,
+                        178.0
+                    ],
+                    [
+                        1470.0,
+                        178.0
+                    ],
+                    [
+                        1470.0,
+                        1670.0
+                    ],
+                    [
+                        150.0,
+                        1670.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6609145402908325,
+                "coordinate": [
+                    818,
+                    2240,
+                    837,
+                    2266
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        818.0,
+                        2240.0
+                    ],
+                    [
+                        836.0,
+                        2240.0
+                    ],
+                    [
+                        836.0,
+                        2265.0
+                    ],
+                    [
+                        818.0,
+                        2265.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

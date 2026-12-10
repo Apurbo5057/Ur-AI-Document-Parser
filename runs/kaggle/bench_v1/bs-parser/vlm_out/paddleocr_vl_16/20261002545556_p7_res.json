@@ -1,0 +1,400 @@
+{
+    "input_path": "vlm_in/20261002545556_p7.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1654,
+    "height": 2339,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "霞ヶ関キャピタル株式会社（3498）2026年8月期決算短信",
+            "block_bbox": [
+                937,
+                84,
+                1571,
+                117
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    937.0,
+                    84.0
+                ],
+                [
+                    1571.0,
+                    84.0
+                ],
+                [
+                    1571.0,
+                    117.0
+                ],
+                [
+                    937.0,
+                    117.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "3. 連結財務諸表及び主な注記",
+            "block_bbox": [
+                144,
+                171,
+                550,
+                206
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    144.0,
+                    171.0
+                ],
+                [
+                    550.0,
+                    171.0
+                ],
+                [
+                    550.0,
+                    206.0
+                ],
+                [
+                    144.0,
+                    206.0
+                ]
+            ]
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "（1）連結貸借対照表",
+            "block_bbox": [
+                186,
+                212,
+                420,
+                244
+            ],
+            "block_id": 2,
+            "block_order": 2,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    195.0,
+                    212.0
+                ],
+                [
+                    419.0,
+                    212.0
+                ],
+                [
+                    419.0,
+                    243.0
+                ],
+                [
+                    195.0,
+                    243.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "（单位：百万円）",
+            "block_bbox": [
+                1264,
+                248,
+                1440,
+                280
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    1264.0,
+                    248.0
+                ],
+                [
+                    1440.0,
+                    248.0
+                ],
+                [
+                    1440.0,
+                    280.0
+                ],
+                [
+                    1264.0,
+                    280.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>前連結会計年度\\n(2025年8月31日)</td><td>当連結会計年度\\n(2026年8月31日)</td></tr><tr><td>資産の部</td><td></td><td></td></tr><tr><td>流動資産</td><td></td><td></td></tr><tr><td>現金及び預金</td><td>24,016</td><td>41,791</td></tr><tr><td>売掛金</td><td>1,417</td><td>4,095</td></tr><tr><td>契約資産</td><td>844</td><td>674</td></tr><tr><td>開発事業等支出金</td><td>16,940</td><td>6,325</td></tr><tr><td>販売用不動産</td><td>36,381</td><td>64,888</td></tr><tr><td>前払金</td><td>3,199</td><td>5,189</td></tr><tr><td>その他</td><td>4,566</td><td>22,574</td></tr><tr><td>貸倒引当金</td><td>△26</td><td>△41</td></tr><tr><td>流動資産合計</td><td>87,339</td><td>145,498</td></tr><tr><td>固定資産</td><td></td><td></td></tr><tr><td>有形固定資産</td><td></td><td></td></tr><tr><td>建物及び構築物</td><td>7,111</td><td>31,224</td></tr><tr><td>減価償却累計額</td><td>△745</td><td>△2,952</td></tr><tr><td>建物及び構築物（純額）</td><td>6,365</td><td>28,271</td></tr><tr><td>機械装置及び運搬具</td><td>2,451</td><td>3,151</td></tr><tr><td>減価償却累計額</td><td>△760</td><td>△1,298</td></tr><tr><td>機械装置及び運搬具（純額）</td><td>1,690</td><td>1,852</td></tr><tr><td>工具、器具及び備品</td><td>1,287</td><td>2,303</td></tr><tr><td>減価償却累計額</td><td>△304</td><td>△739</td></tr><tr><td>工具、器具及び備品（純額）</td><td>983</td><td>1,564</td></tr><tr><td>土地</td><td>607</td><td>6,630</td></tr><tr><td>リース資産</td><td>3,328</td><td>3,325</td></tr><tr><td>減価償却累計額</td><td>△425</td><td>△524</td></tr><tr><td>リース資産（純額）</td><td>2,902</td><td>2,801</td></tr><tr><td>建設仮勘定</td><td>363</td><td>4,992</td></tr><tr><td>有形固定資産合計</td><td>12,914</td><td>46,112</td></tr><tr><td>無形固定資産</td><td>798</td><td>1,925</td></tr><tr><td>投資その他の資産</td><td></td><td></td></tr><tr><td>投資有価証券</td><td>10,658</td><td>16,151</td></tr><tr><td>繰延税金資産</td><td>1,430</td><td>1,618</td></tr><tr><td>その他</td><td>8,439</td><td>10,642</td></tr><tr><td>投資その他の資産合計</td><td>20,528</td><td>28,412</td></tr><tr><td>固定資産合計</td><td>34,241</td><td>76,450</td></tr><tr><td>繰延資産</td><td></td><td></td></tr><tr><td>社債発行費</td><td>106</td><td>182</td></tr><tr><td>繰延資産合計</td><td>106</td><td>182</td></tr><tr><td>資産合計</td><td>121,688</td><td>222,132</td></tr></table>",
+            "block_bbox": [
+                144,
+                273,
+                1460,
+                1700
+            ],
+            "block_id": 4,
+            "block_order": null,
+            "group_id": 4,
+            "block_polygon_points": [
+                [
+                    144.0,
+                    273.0
+                ],
+                [
+                    1460.0,
+                    273.0
+                ],
+                [
+                    1460.0,
+                    1700.0
+                ],
+                [
+                    144.0,
+                    1700.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "5",
+            "block_bbox": [
+                812,
+                2236,
+                842,
+                2262
+            ],
+            "block_id": 5,
+            "block_order": null,
+            "group_id": 5,
+            "block_polygon_points": [
+                [
+                    812.0,
+                    2236.0
+                ],
+                [
+                    841.0,
+                    2236.0
+                ],
+                [
+                    841.0,
+                    2261.0
+                ],
+                [
+                    812.0,
+                    2261.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8498930931091309,
+                "coordinate": [
+                    937,
+                    84,
+                    1571,
+                    117
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        937.0,
+                        84.0
+                    ],
+                    [
+                        1571.0,
+                        84.0
+                    ],
+                    [
+                        1571.0,
+                        117.0
+                    ],
+                    [
+                        937.0,
+                        117.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8232026100158691,
+                "coordinate": [
+                    144,
+                    171,
+                    550,
+                    206
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        144.0,
+                        171.0
+                    ],
+                    [
+                        550.0,
+                        171.0
+                    ],
+                    [
+                        550.0,
+                        206.0
+                    ],
+                    [
+                        144.0,
+                        206.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6151517629623413,
+                "coordinate": [
+                    186,
+                    212,
+                    420,
+                    244
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        195.0,
+                        212.0
+                    ],
+                    [
+                        419.0,
+                        212.0
+                    ],
+                    [
+                        419.0,
+                        243.0
+                    ],
+                    [
+                        195.0,
+                        243.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.7382116317749023,
+                "coordinate": [
+                    1264,
+                    248,
+                    1440,
+                    280
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1264.0,
+                        248.0
+                    ],
+                    [
+                        1440.0,
+                        248.0
+                    ],
+                    [
+                        1440.0,
+                        280.0
+                    ],
+                    [
+                        1264.0,
+                        280.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9751424193382263,
+                "coordinate": [
+                    144,
+                    273,
+                    1460,
+                    1700
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        144.0,
+                        273.0
+                    ],
+                    [
+                        1460.0,
+                        273.0
+                    ],
+                    [
+                        1460.0,
+                        1700.0
+                    ],
+                    [
+                        144.0,
+                        1700.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.671566367149353,
+                "coordinate": [
+                    812,
+                    2236,
+                    842,
+                    2262
+                ],
+                "order": 3,
+                "polygon_points": [
+                    [
+                        812.0,
+                        2236.0
+                    ],
+                    [
+                        841.0,
+                        2236.0
+                    ],
+                    [
+                        841.0,
+                        2261.0
+                    ],
+                    [
+                        812.0,
+                        2261.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

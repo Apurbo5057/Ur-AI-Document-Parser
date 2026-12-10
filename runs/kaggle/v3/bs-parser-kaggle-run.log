@@ -1,0 +1,684 @@
+[{"stream_name":"stderr","time":7.886977869,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.8870362499999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.887043388,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.887047709,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.498288159,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.498330788,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.498337815,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.498341404,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.036549847,"data":"repo: /kaggle/input/datasets/mosharafapurbo/bs-parser-code -\u003e /kaggle/working/bs-parser\n"}
+,{"stream_name":"stdout","time":16.036581302,"data":"$ /usr/bin/python3 -m pip install -q pdfplumber apted pytest\n"}
+,{"stream_name":"stdout","time":22.005713474,"data":"[exit 0 after 6.0 s]\n"}
+,{"stream_name":"stdout","time":22.006627383,"data":"$ nvidia-smi\n"}
+,{"stream_name":"stdout","time":22.037470625,"data":"Thu Oct 22 03:11:29 2026       \n"}
+,{"stream_name":"stdout","time":22.038491312,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":22.039461219,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":22.040470267,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":22.041396102,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":22.042235543,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":22.042936147,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":22.043690298,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":22.069204458,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":22.070307275,"data":"| N/A   44C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":22.071241346,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":22.072268777,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":22.073315563,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":22.074343808,"data":"| N/A   41C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":22.075341478,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":22.076471674,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":22.077584676,"data":"\n"}
+,{"stream_name":"stdout","time":22.078696152,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":22.079761065,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":22.080564202,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":22.08125354,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":22.081985729,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":22.08277788,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":22.083550184,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":22.402832539,"data":"[exit 0 after 0.4 s]\n"}
+,{"stream_name":"stdout","time":22.455600152,"data":"{'python': '3.13.15', 'platform': 'Linux-6.18.48+-x86_64-with-glibc2.39', 'cpus': 4, 'gpu': ['Tesla T4, 15360 MiB, 580.178.04', 'Tesla T4, 15360 MiB, 580.178.04'], 'packages': {'pdfplumber': '0.11.10', 'pypdfium2': '5.14.0', 'pillow': '12.3.0', 'apted': '1.0.3', 'pytest': '8.4.2', 'numpy': '2.1.3', 'torch': '2.11.0+cu128', 'transformers': '5.16.1'}}\n"}
+,{"stream_name":"stdout","time":22.474889733,"data":"Writing /kaggle/working/run_scripts/gpu_peak.py\n"}
+,{"stream_name":"stdout","time":22.490207712,"data":"Writing /kaggle/working/run_scripts/cpu_checks.py\n"}
+,{"stream_name":"stdout","time":22.50540911,"data":"Writing /kaggle/working/run_scripts/reader_tf32.py\n"}
+,{"stream_name":"stdout","time":22.519510753,"data":"Writing /kaggle/working/run_scripts/reader_paddle.py\n"}
+,{"stream_name":"stdout","time":22.532883551,"data":"Writing /kaggle/working/run_scripts/reader_gemini.py\n"}
+,{"stream_name":"stdout","time":22.547015522,"data":"Writing /kaggle/working/run_scripts/score_readers.py\n"}
+,{"stream_name":"stdout","time":22.559349655,"data":"$ /usr/bin/python3 /kaggle/working/run_scripts/cpu_checks.py results/kaggle_run tests reader_a speed overlays\n"}
+,{"stream_name":"stdout","time":24.96288853,"data":"tests (2.3 s): {\"exit_code\": 0, \"seconds\": 2.3, \"result\": \"16 passed in 0.53s\"}\n"}
+,{"stream_name":"stdout","time":25.297442988,"data":"reader_a (0.3 s): {\"exit_code\": 0, \"seconds_incl_python_startup\": 0.3, \"cli_summary\": \"verdict=verified  arithmetic pass=20 fail=0 skip=0  rounding=truncate  coverage=72/72\", \"rows\": 43, \"indent_levels\": 5, \"numbers\": 72, \"nil_cells\": 2, \"header\": {\"statement\": \"consolidated_balance_sheet\", \"unit\": \"千円\", \"amendment\": \"after_correction\", \"periods\": [\"2025-03-31\", \"2026-03-31\"]}, \"underlined\": [{\"label\": \"投資有価証券\", \"column\": \"c2\", \"text\": \"218,836\"}, {\"label\": \"関係会社株式\", \"column\": \"c2\", \"text\": \"1,123\"}], \"verdict\": \"verified\", \"summary\": {\"arithmetic\": {\"pass\": 20}, \"sign\": {\"pass\": 72}, \"header\": {\"pass\": 4}, \"structure\": {}}, \"rounding\": {\"mode_used\": \"truncate\", \"inferred\": \"truncate\", \"log_likelihood\": {\"exact\": -230.6, \"truncate\": -20.11, \"round\": -57.18}}, \"coverage\": {\"value_cells\": 72, \"in_some_check\": 72}, \"matches_answer_key\": true}\n"}
+,{"stream_name":"stdout","time":28.270472139,"data":"speed (3.0 s): {\"repeats\": 20, \"read_page_seconds_median\": 0.142, \"verify_ms_median\": 0.75, \"cpu\": \"x86_64\", \"cores_available\": 4}\n"}
+,{"stream_name":"stdout","time":28.793336036,"data":"overlays (0.5 s): {\"clean_verdict\": \"verified\", \"misread_verdict\": \"flagged\", \"misread_suspects\": [\"土地 [c2] 705,408\", \"建設仮勘定 [c2] 4,553\"], \"files\": [\"overlay_clean.png\", \"overlay_misread.png\"]}\n"}
+,{"stream_name":"stdout","time":28.872810364,"data":"[exit 0 after 6.3 s]\n"}
+,{"stream_name":"stdout","time":28.874507895,"data":"{\n"}
+,{"stream_name":"stdout","time":28.874528841,"data":" \"tests\": {\n"}
+,{"stream_name":"stdout","time":28.87453306,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":28.874536449,"data":"  \"seconds\": 2.3,\n"}
+,{"stream_name":"stdout","time":28.874540034,"data":"  \"result\": \"16 passed in 0.53s\"\n"}
+,{"stream_name":"stdout","time":28.874543824,"data":" },\n"}
+,{"stream_name":"stdout","time":28.874547048,"data":" \"reader_a\": {\n"}
+,{"stream_name":"stdout","time":28.874550264,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":28.874554041,"data":"  \"seconds_incl_python_startup\": 0.3,\n"}
+,{"stream_name":"stdout","time":28.8745574,"data":"  \"cli_summary\": \"verdict=verified  arithmetic pass=20 fail=0 skip=0  rounding=truncate  coverage=72/72\",\n"}
+,{"stream_name":"stdout","time":28.874561263,"data":"  \"rows\": 43,\n"}
+,{"stream_name":"stdout","time":28.874564687,"data":"  \"indent_levels\": 5,\n"}
+,{"stream_name":"stdout","time":28.874567946,"data":"  \"numbers\": 72,\n"}
+,{"stream_name":"stdout","time":28.874571424,"data":"  \"nil_cells\": 2,\n"}
+,{"stream_name":"stdout","time":28.874574618,"data":"  \"header\": {\n"}
+,{"stream_name":"stdout","time":28.874577878,"data":"   \"statement\": \"consolidated_balance_sheet\",\n"}
+,{"stream_name":"stdout","time":28.874582288,"data":"   \"unit\": \"千円\",\n"}
+,{"stream_name":"stdout","time":28.874586498,"data":"   \"amendment\": \"after_correction\",\n"}
+,{"stream_name":"stdout","time":28.87459009,"data":"   \"periods\": [\n"}
+,{"stream_name":"stdout","time":28.874593284,"data":"    \"2025-03-31\",\n"}
+,{"stream_name":"stdout","time":28.874596449,"data":"    \"2026-03-31\"\n"}
+,{"stream_name":"stdout","time":28.874599641,"data":"   ]\n"}
+,{"stream_name":"stdout","time":28.874602873,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.874605971,"data":"  \"underlined\": [\n"}
+,{"stream_name":"stdout","time":28.8746091,"data":"   {\n"}
+,{"stream_name":"stdout","time":28.874612184,"data":"    \"label\": \"投資有価証券\",\n"}
+,{"stream_name":"stdout","time":28.874615509,"data":"    \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":28.874619141,"data":"    \"text\": \"218,836\"\n"}
+,{"stream_name":"stdout","time":28.874622728,"data":"   },\n"}
+,{"stream_name":"stdout","time":28.874626041,"data":"   {\n"}
+,{"stream_name":"stdout","time":28.874629331,"data":"    \"label\": \"関係会社株式\",\n"}
+,{"stream_name":"stdout","time":28.874632531,"data":"    \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":28.874635843,"data":"    \"text\": \"1,123\"\n"}
+,{"stream_name":"stdout","time":28.874639057,"data":"   }\n"}
+,{"stream_name":"stdout","time":28.874641976,"data":"  ],\n"}
+,{"stream_name":"stdout","time":28.874644904,"data":"  \"verdict\": \"verified\",\n"}
+,{"stream_name":"stdout","time":28.874648322,"data":"  \"summary\": {\n"}
+,{"stream_name":"stdout","time":28.874651159,"data":"   \"arithmetic\": {\n"}
+,{"stream_name":"stdout","time":28.874654316,"data":"    \"pass\": 20\n"}
+,{"stream_name":"stdout","time":28.874657548,"data":"   },\n"}
+,{"stream_name":"stdout","time":28.874660961,"data":"   \"sign\": {\n"}
+,{"stream_name":"stdout","time":28.87467471,"data":"    \"pass\": 72\n"}
+,{"stream_name":"stdout","time":28.874677976,"data":"   },\n"}
+,{"stream_name":"stdout","time":28.874681358,"data":"   \"header\": {\n"}
+,{"stream_name":"stdout","time":28.87468482,"data":"    \"pass\": 4\n"}
+,{"stream_name":"stdout","time":28.874688018,"data":"   },\n"}
+,{"stream_name":"stdout","time":28.874691222,"data":"   \"structure\": {}\n"}
+,{"stream_name":"stdout","time":28.874694531,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.874698244,"data":"  \"rounding\": {\n"}
+,{"stream_name":"stdout","time":28.874701713,"data":"   \"mode_used\": \"truncate\",\n"}
+,{"stream_name":"stdout","time":28.874705814,"data":"   \"inferred\": \"truncate\",\n"}
+,{"stream_name":"stdout","time":28.874709354,"data":"   \"log_likelihood\": {\n"}
+,{"stream_name":"stdout","time":28.874713221,"data":"    \"exact\": -230.6,\n"}
+,{"stream_name":"stdout","time":28.87471658,"data":"    \"truncate\": -20.11,\n"}
+,{"stream_name":"stdout","time":28.874719723,"data":"    \"round\": -57.18\n"}
+,{"stream_name":"stdout","time":28.87472308,"data":"   }\n"}
+,{"stream_name":"stdout","time":28.874726529,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.874729731,"data":"  \"coverage\": {\n"}
+,{"stream_name":"stdout","time":28.874733138,"data":"   \"value_cells\": 72,\n"}
+,{"stream_name":"stdout","time":28.874736774,"data":"   \"in_some_check\": 72\n"}
+,{"stream_name":"stdout","time":28.874740666,"data":"  },\n"}
+,{"stream_name":"stdout","time":28.874744181,"data":"  \"matches_answer_key\": true\n"}
+,{"stream_name":"stdout","time":28.874748507,"data":" },\n"}
+,{"stream_name":"stdout","time":28.874751793,"data":" \"speed\": {\n"}
+,{"stream_name":"stdout","time":28.874755193,"data":"  \"repeats\": 20,\n"}
+,{"stream_name":"stdout","time":28.874758759,"data":"  \"read_page_seconds_median\": 0.142,\n"}
+,{"stream_name":"stdout","time":28.874762611,"data":"  \"verify_ms_median\": 0.75,\n"}
+,{"stream_name":"stdout","time":28.874766286,"data":"  \"cpu\": \"x86_64\",\n"}
+,{"stream_name":"stdout","time":28.874769644,"data":"  \"cores_available\": 4\n"}
+,{"stream_name":"stdout","time":28.874772926,"data":" },\n"}
+,{"stream_name":"stdout","time":28.87477611,"data":" \"overlays\": {\n"}
+,{"stream_name":"stdout","time":28.874779339,"data":"  \"clean_verdict\": \"verified\",\n"}
+,{"stream_name":"stdout","time":28.874782866,"data":"  \"misread_verdict\": \"flagged\",\n"}
+,{"stream_name":"stdout","time":28.874786172,"data":"  \"misread_suspects\": [\n"}
+,{"stream_name":"stdout","time":28.874789545,"data":"   \"土地 [c2] 705,408\",\n"}
+,{"stream_name":"stdout","time":28.87479303,"data":"   \"建設仮勘定 [c2] 4,553\"\n"}
+,{"stream_name":"stdout","time":28.874796459,"data":"  ],\n"}
+,{"stream_name":"stdout","time":28.874799541,"data":"  \"files\": [\n"}
+,{"stream_name":"stdout","time":28.874802838,"data":"   \"overlay_clean.png\",\n"}
+,{"stream_name":"stdout","time":28.874806069,"data":"   \"overlay_misread.png\"\n"}
+,{"stream_name":"stdout","time":28.874809306,"data":"  ]\n"}
+,{"stream_name":"stdout","time":28.874812468000002,"data":" }\n"}
+,{"stream_name":"stdout","time":28.874827474,"data":"}\n"}
+,{"stream_name":"stdout","time":29.180128602,"data":"['p1.png']\n"}
+,{"stream_name":"stdout","time":29.194135495,"data":"$ /usr/bin/python3 -m pip install -q 'transformers\u003e=5.0.0'\n"}
+,{"stream_name":"stdout","time":32.404587726,"data":"[exit 0 after 3.2 s]\n"}
+,{"stream_name":"stdout","time":32.405404187,"data":"$ /usr/bin/python3 /kaggle/working/run_scripts/reader_tf32.py results/kaggle_run/runs/paddleocr_vl_16_tf32.run.json\n"}
+,{"stream_name":"stdout","time":64.834768234,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":64.926069756,"data":"[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}\n"}
+,{"stream_name":"stdout","time":77.953347381,"data":"\n"}
+,{"stream_name":"stdout","time":78.869360542,"data":"[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.\n"}
+,{"stream_name":"stdout","time":81.166375747,"data":"[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.\n"}
+,{"stream_name":"stdout","time":81.512541426,"data":"[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}\n"}
+,{"stream_name":"stdout","time":83.875459243,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":90.56216366,"data":"OCR: {'prompt': 'OCR:', 'input_tokens': 839, 'new_tokens': 80, 'max_new_tokens': 512, 'seconds': 6.6, 'ended_with_eos': True, 'image_grid_thw': [[1, 28, 118]]}\n"}
+,{"stream_name":"stdout","time":90.563366685,"data":"[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`\n"}
+,{"stream_name":"stdout","time":99.439372827,"data":"  256 new tokens, 29.0 tokens/s\n"}
+,{"stream_name":"stdout","time":105.690735786,"data":"  512 new tokens, 34.0 tokens/s\n"}
+,{"stream_name":"stdout","time":111.929830317,"data":"  768 new tokens, 36.0 tokens/s\n"}
+,{"stream_name":"stdout","time":118.19119131,"data":"  1024 new tokens, 37.1 tokens/s\n"}
+,{"stream_name":"stdout","time":123.054247666,"data":"Table Recognition: {'prompt': 'Table Recognition:', 'input_tokens': 1273, 'new_tokens': 1223, 'max_new_tokens': 4096, 'seconds': 32.4, 'ended_with_eos': True, 'image_grid_thw': [[1, 84, 60]]}\n"}
+,{"stream_name":"stdout","time":123.287996731,"data":"{\"seconds_total\": 39.2, \"seconds_per_page\": 39.22, \"peak_gpu_mib\": 680, \"peak_used_mib\": 4550, \"used_at_start_mib\": 3870, \"idle_before_reader_mib\": 0, \"gpu\": \"Tesla T4, Tesla T4\", \"model\": \"PaddlePaddle/PaddleOCR-VL-1.6\", \"dtype\": \"torch.float32\", \"load_seconds\": 19.1, \"generations\": [{\"prompt\": \"OCR:\", \"input_tokens\": 839, \"new_tokens\": 80, \"max_new_tokens\": 512, \"seconds\": 6.6, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 28, 118]]}, {\"prompt\": \"Table Recognition:\", \"input_tokens\": 1273, \"new_tokens\": 1223, \"max_new_tokens\": 4096, \"seconds\": 32.4, \"ended_with_eos\": true, \"image_grid_thw\": [[1, 84, 60]]}], \"min_pixels\": 112896, \"max_pixels\": 1003520, \"max_seconds_per_call\": 900, \"checkpoint_generation_use_cache\": false, \"torch_max_allocated_mib\": 3818, \"torch\": \"2.11.0+cu128\", \"transformers\": \"5.16.1\"}\n"}
+,{"stream_name":"stdout","time":127.98621391,"data":"[exit 0 after 95.6 s]\n"}
+,{"stream_name":"stdout","time":127.98752544,"data":"{\n"}
+,{"stream_name":"stdout","time":127.987550744,"data":" \"seconds_total\": 39.2,\n"}
+,{"stream_name":"stdout","time":127.987557916,"data":" \"seconds_per_page\": 39.22,\n"}
+,{"stream_name":"stdout","time":127.98756387,"data":" \"peak_gpu_mib\": 680,\n"}
+,{"stream_name":"stdout","time":127.987578767,"data":" \"peak_used_mib\": 4550,\n"}
+,{"stream_name":"stdout","time":127.987583239,"data":" \"used_at_start_mib\": 3870,\n"}
+,{"stream_name":"stdout","time":127.987587438,"data":" \"idle_before_reader_mib\": 0,\n"}
+,{"stream_name":"stdout","time":127.987590948,"data":" \"gpu\": \"Tesla T4, Tesla T4\",\n"}
+,{"stream_name":"stdout","time":127.987594595,"data":" \"model\": \"PaddlePaddle/PaddleOCR-VL-1.6\",\n"}
+,{"stream_name":"stdout","time":127.987598293,"data":" \"dtype\": \"torch.float32\",\n"}
+,{"stream_name":"stdout","time":127.9876021,"data":" \"load_seconds\": 19.1,\n"}
+,{"stream_name":"stdout","time":127.9876057,"data":" \"generations\": [\n"}
+,{"stream_name":"stdout","time":127.987609444,"data":"  {\n"}
+,{"stream_name":"stdout","time":127.98761298,"data":"   \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":127.987616908,"data":"   \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":127.987620589,"data":"   \"new_tokens\": 80,\n"}
+,{"stream_name":"stdout","time":127.987624171,"data":"   \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":127.987628468,"data":"   \"seconds\": 6.6,\n"}
+,{"stream_name":"stdout","time":127.987632575,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":127.987636763,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":127.987641251,"data":"    [\n"}
+,{"stream_name":"stdout","time":127.987644843,"data":"     1,\n"}
+,{"stream_name":"stdout","time":127.98764959,"data":"     28,\n"}
+,{"stream_name":"stdout","time":127.987653761,"data":"     118\n"}
+,{"stream_name":"stdout","time":127.987658213,"data":"    ]\n"}
+,{"stream_name":"stdout","time":127.987662265,"data":"   ]\n"}
+,{"stream_name":"stdout","time":127.98766617,"data":"  },\n"}
+,{"stream_name":"stdout","time":127.987669851,"data":"  {\n"}
+,{"stream_name":"stdout","time":127.987673871,"data":"   \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":127.987678556,"data":"   \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":127.98768233,"data":"   \"new_tokens\": 1223,\n"}
+,{"stream_name":"stdout","time":127.98768625,"data":"   \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":127.987690123,"data":"   \"seconds\": 32.4,\n"}
+,{"stream_name":"stdout","time":127.9876939,"data":"   \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":127.987697576,"data":"   \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":127.987701251,"data":"    [\n"}
+,{"stream_name":"stdout","time":127.987704584,"data":"     1,\n"}
+,{"stream_name":"stdout","time":127.987708132,"data":"     84,\n"}
+,{"stream_name":"stdout","time":127.987711704,"data":"     60\n"}
+,{"stream_name":"stdout","time":127.98771533,"data":"    ]\n"}
+,{"stream_name":"stdout","time":127.987718868,"data":"   ]\n"}
+,{"stream_name":"stdout","time":127.987722648,"data":"  }\n"}
+,{"stream_name":"stdout","time":127.987726323,"data":" ],\n"}
+,{"stream_name":"stdout","time":127.987730023,"data":" \"min_pixels\": 112896,\n"}
+,{"stream_name":"stdout","time":127.98773377,"data":" \"max_pixels\": 1003520,\n"}
+,{"stream_name":"stdout","time":127.987737768,"data":" \"max_seconds_per_call\": 900,\n"}
+,{"stream_name":"stdout","time":127.987742536,"data":" \"checkpoint_generation_use_cache\": false,\n"}
+,{"stream_name":"stdout","time":127.987746531,"data":" \"torch_max_allocated_mib\": 3818,\n"}
+,{"stream_name":"stdout","time":127.987750495,"data":" \"torch\": \"2.11.0+cu128\",\n"}
+,{"stream_name":"stdout","time":127.987754445,"data":" \"transformers\": \"5.16.1\"\n"}
+,{"stream_name":"stdout","time":127.987764739,"data":"}\n"}
+,{"stream_name":"stdout","time":129.796158356,"data":"$ /usr/bin/python3 -m pip install -q paddlepaddle-gpu==3.2.1 -i https://www.paddlepaddle.org.cn/packages/stable/cu126/\n"}
+,{"stream_name":"stdout","time":584.59417828,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":584.595422489,"data":"torch 2.11.0+cu128 requires nvidia-cudnn-cu12==9.19.0.56; platform_system == \"Linux\", but you have nvidia-cudnn-cu12 9.5.1.17 which is incompatible.\n"}
+,{"stream_name":"stdout","time":584.596458483,"data":"torch 2.11.0+cu128 requires nvidia-cusparselt-cu12==0.7.1; platform_system == \"Linux\", but you have nvidia-cusparselt-cu12 0.6.3 which is incompatible.\n"}
+,{"stream_name":"stdout","time":584.597483342,"data":"torch 2.11.0+cu128 requires nvidia-nccl-cu12==2.28.9; platform_system == \"Linux\", but you have nvidia-nccl-cu12 2.25.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":585.048595661,"data":"[exit 0 after 455.3 s]\n"}
+,{"stream_name":"stdout","time":585.050270384,"data":"$ /usr/bin/python3 -m pip install -q -U 'paddleocr[doc-parser]\u003e=3.6.0'\n"}
+,{"stream_name":"stdout","time":605.698801883,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stdout","time":605.700280247,"data":"ydata-profiling 4.18.4 requires PyYAML\u003c6.1,\u003e=6.0.3, but you have pyyaml 6.0.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":605.701232085,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stdout","time":605.841808961,"data":"[exit 0 after 20.8 s]\n"}
+,{"stream_name":"stdout","time":607.578035481,"data":"restoring torch's CUDA libraries: {'nvidia-cublas-cu12': '12.8.4.1', 'nvidia-cuda-cccl-cu12': '12.9.27', 'nvidia-cuda-cupti-cu12': '12.8.90', 'nvidia-cuda-nvrtc-cu12': '12.8.93', 'nvidia-cuda-runtime-cu12': '12.8.90', 'nvidia-cudnn-cu12': '9.19.0.56', 'nvidia-cufft-cu12': '11.3.3.83', 'nvidia-cufile-cu12': '1.13.1.3', 'nvidia-curand-cu12': '10.3.9.90', 'nvidia-cusolver-cu12': '11.7.3.90', 'nvidia-cusparse-cu12': '12.5.8.93', 'nvidia-cusparselt-cu12': '0.7.1', 'nvidia-nccl-cu12': '2.28.9', 'nvidia-nvjitlink-cu12': '12.8.93', 'nvidia-nvtx-cu12': '12.8.90'}\n"}
+,{"stream_name":"stdout","time":607.578074704,"data":"$ /usr/bin/python3 -m pip install -q --no-deps nvidia-cublas-cu12==12.8.4.1 nvidia-cuda-cccl-cu12==12.9.27 nvidia-cuda-cupti-cu12==12.8.90 nvidia-cuda-nvrtc-cu12==12.8.93 nvidia-cuda-runtime-cu12==12.8.90 nvidia-cudnn-cu12==9.19.0.56 nvidia-cufft-cu12==11.3.3.83 nvidia-cufile-cu12==1.13.1.3 nvidia-curand-cu12==10.3.9.90 nvidia-cusolver-cu12==11.7.3.90 nvidia-cusparse-cu12==12.5.8.93 nvidia-cusparselt-cu12==0.7.1 nvidia-nccl-cu12==2.28.9 nvidia-nvjitlink-cu12==12.8.93 nvidia-nvtx-cu12==12.8.90\n"}
+,{"stream_name":"stdout","time":775.749669009,"data":"[exit 0 after 168.2 s]\n"}
+,{"stream_name":"stdout","time":775.750548739,"data":"$ /usr/bin/python3 /kaggle/working/run_scripts/reader_paddle.py results/kaggle_run/runs/paddleocr_vl_16.run.json\n"}
+,{"stream_name":"stdout","time":786.098705343,"data":"/usr/local/lib/python3.13/dist-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md\n"}
+,{"stream_name":"stdout","time":786.099539646,"data":"  warnings.warn(warning_message)\n"}
+,{"stream_name":"stdout","time":810.730462358,"data":"\u001b[32mCreating model: ('PP-DocLayoutV3', None, None)\u001b[0m\n"}
+,{"stream_name":"stdout","time":810.731284597,"data":"\u001b[33mConnectivity check to the model hoster has been skipped because `PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK` is enabled.\u001b[0m\n"}
+,{"stream_name":"stdout","time":810.732042709,"data":"\u001b[32mUsing official model (PP-DocLayoutV3), the model files will be automatically downloaded and saved in `/root/.paddlex/official_models/PP-DocLayoutV3`.\u001b[0m\n"}
+,{"stream_name":"stdout","time":810.92942136,"data":"\n"}
+,{"stream_name":"stdout","time":815.344450504,"data":"\u001b[32mCreating model: ('PaddleOCR-VL-1.6-0.9B', None, None)\u001b[0m\n"}
+,{"stream_name":"stdout","time":815.345321836,"data":"\u001b[32mUsing official model (PaddleOCR-VL-1.6), the model files will be automatically downloaded and saved in `/root/.paddlex/official_models/PaddleOCR-VL-1.6`.\u001b[0m\n"}
+,{"stream_name":"stdout","time":815.445003843,"data":"\n"}
+,{"stream_name":"stdout","time":816.669377479,"data":"\u001b[33mBucketed engine_config has no entry for resolved engine 'paddle_dynamic'; using an empty config for that engine.\u001b[0m\n"}
+,{"stream_name":"stdout","time":816.838851295,"data":"\u001b[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/config.json\u001b[0m\n"}
+,{"stream_name":"stdout","time":816.839763841,"data":"\u001b[32mLoading weights file /root/.paddlex/official_models/PaddleOCR-VL-1.6/model.safetensors\u001b[0m\n"}
+,{"stream_name":"stdout","time":816.996632115,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":816.999838295,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.002999432,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.006122284,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.009278818,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.01298815,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.018356873,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.021852069,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.025985618,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.03014846,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.034793004,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.038355354,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.042389894,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.045814373,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.049121482,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.052655124,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.055584707,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.059108304,"data":"\u001b[32muse GQA - num_heads: 16- num_key_value_heads: 2\u001b[0m\n"}
+,{"stream_name":"stdout","time":817.067893791,"data":"/usr/local/lib/python3.13/dist-packages/paddle/utils/decorator_utils.py:420: Warning: \n"}
+,{"stream_name":"stdout","time":817.068415953,"data":"Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.\n"}
+,{"stream_name":"stdout","time":817.069159812,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":821.34836912,"data":"\u001b[32mLoaded weights file from disk, setting weights to model.\u001b[0m\n"}
+,{"stream_name":"stdout","time":821.560504088,"data":"\u001b[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.\n"}
+,{"stream_name":"stdout","time":821.560772818,"data":"\u001b[0m\n"}
+,{"stream_name":"stdout","time":821.561492801,"data":"\u001b[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /root/.paddlex/official_models/PaddleOCR-VL-1.6.\n"}
+,{"stream_name":"stdout","time":821.562194658,"data":"If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.\u001b[0m\n"}
+,{"stream_name":"stdout","time":821.564337728,"data":"\u001b[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/generation_config.json\u001b[0m\n"}
+,{"stream_name":"stdout","time":823.289798535,"data":"/usr/local/lib/python3.13/dist-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).\n"}
+,{"stream_name":"stdout","time":823.290801368,"data":"  return tensor(\n"}
+,{"stream_name":"stdout","time":823.927238209,"data":"/usr/local/lib/python3.13/dist-packages/paddle/utils/decorator_utils.py:420: Warning: \n"}
+,{"stream_name":"stdout","time":823.928631764,"data":"Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.\n"}
+,{"stream_name":"stdout","time":823.929550287,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":905.280187856,"data":"{\"seconds_total\": 40.6, \"seconds_per_page\": 40.56, \"peak_gpu_mib\": 0, \"peak_used_mib\": 12982, \"used_at_start_mib\": 12982, \"idle_before_reader_mib\": 0, \"gpu\": \"Tesla T4, Tesla T4\", \"pipeline_version\": \"v1.6\", \"setup_seconds_incl_download_and_warmup\": 53.8, \"device\": \"gpu:0\", \"paddle\": \"3.2.1\", \"paddleocr\": \"3.7.0\", \"paddle_cuda\": \"12.6\", \"paddle_max_allocated_mib\": 8121}\n"}
+,{"stream_name":"stdout","time":910.128416273,"data":"[exit 0 after 134.4 s]\n"}
+,{"stream_name":"stdout","time":910.130375571,"data":"{\n"}
+,{"stream_name":"stdout","time":910.1304039,"data":" \"seconds_total\": 40.6,\n"}
+,{"stream_name":"stdout","time":910.13041089,"data":" \"seconds_per_page\": 40.56,\n"}
+,{"stream_name":"stdout","time":910.130415571,"data":" \"peak_gpu_mib\": 0,\n"}
+,{"stream_name":"stdout","time":910.130420167,"data":" \"peak_used_mib\": 12982,\n"}
+,{"stream_name":"stdout","time":910.130424998,"data":" \"used_at_start_mib\": 12982,\n"}
+,{"stream_name":"stdout","time":910.130430058,"data":" \"idle_before_reader_mib\": 0,\n"}
+,{"stream_name":"stdout","time":910.130434848,"data":" \"gpu\": \"Tesla T4, Tesla T4\",\n"}
+,{"stream_name":"stdout","time":910.130440075,"data":" \"pipeline_version\": \"v1.6\",\n"}
+,{"stream_name":"stdout","time":910.13044564,"data":" \"setup_seconds_incl_download_and_warmup\": 53.8,\n"}
+,{"stream_name":"stdout","time":910.130451146,"data":" \"device\": \"gpu:0\",\n"}
+,{"stream_name":"stdout","time":910.130466271,"data":" \"paddle\": \"3.2.1\",\n"}
+,{"stream_name":"stdout","time":910.130470125,"data":" \"paddleocr\": \"3.7.0\",\n"}
+,{"stream_name":"stdout","time":910.130473727,"data":" \"paddle_cuda\": \"12.6\",\n"}
+,{"stream_name":"stdout","time":910.130477321,"data":" \"paddle_max_allocated_mib\": 8121\n"}
+,{"stream_name":"stdout","time":910.130480921,"data":"}\n"}
+,{"stream_name":"stdout","time":910.130484316,"data":"$ find vlm_out -maxdepth 3 | head -50\n"}
+,{"stream_name":"stdout","time":910.145075717,"data":"vlm_out\n"}
+,{"stream_name":"stdout","time":910.145519574,"data":"vlm_out/paddleocr_vl_16_tf32\n"}
+,{"stream_name":"stdout","time":910.146603944,"data":"vlm_out/paddleocr_vl_16_tf32/p1.md\n"}
+,{"stream_name":"stdout","time":910.147562368,"data":"vlm_out/paddleocr_vl_16\n"}
+,{"stream_name":"stdout","time":910.1483874,"data":"vlm_out/paddleocr_vl_16/p1_res.json\n"}
+,{"stream_name":"stdout","time":910.149358434,"data":"vlm_out/paddleocr_vl_16/p1.md\n"}
+,{"stream_name":"stdout","time":910.150725842,"data":"[exit 0 after 0.0 s]\n"}
+,{"stream_name":"stdout","time":910.262743911,"data":"3C skipped: no GEMINI_API_KEY secret attached (ConnectionError)\n"}
+,{"stream_name":"stdout","time":910.281102116,"data":"$ /usr/bin/python3 /kaggle/working/run_scripts/score_readers.py results/kaggle_run/runs results/summary.json\n"}
+,{"stream_name":"stdout","time":910.743441846,"data":"wrote results/textlayer/balance_sheet_after_correction_p1.json\n"}
+,{"stream_name":"stdout","time":910.743470208,"data":"wrote results/textlayer/balance_sheet_after_correction_p1.md\n"}
+,{"stream_name":"stdout","time":910.744262869,"data":"wrote results/textlayer/balance_sheet_after_correction_p1.csv\n"}
+,{"stream_name":"stdout","time":910.745316886,"data":"wrote results/textlayer/balance_sheet_after_correction_p1.checks.json\n"}
+,{"stream_name":"stdout","time":910.745976916,"data":"wrote results/textlayer/balance_sheet_after_correction_p1.checks.md\n"}
+,{"stream_name":"stdout","time":910.746692225,"data":"verdict=verified  arithmetic pass=20 fail=0 skip=0  rounding=truncate  coverage=72/72\n"}
+,{"stream_name":"stdout","time":910.747375354,"data":" \n"}
+,{"stream_name":"stdout","time":910.858620588,"data":"wrote results/paddleocr_vl_16/paddleocr_vl_16.json\n"}
+,{"stream_name":"stdout","time":910.85963219,"data":"wrote results/paddleocr_vl_16/paddleocr_vl_16.md\n"}
+,{"stream_name":"stdout","time":910.860554469,"data":"wrote results/paddleocr_vl_16/paddleocr_vl_16.csv\n"}
+,{"stream_name":"stdout","time":910.861626537,"data":"wrote results/paddleocr_vl_16/paddleocr_vl_16.checks.json\n"}
+,{"stream_name":"stdout","time":910.862317006,"data":"wrote results/paddleocr_vl_16/paddleocr_vl_16.checks.md\n"}
+,{"stream_name":"stdout","time":910.86295946,"data":"structure from labels; verdict=flagged  arithmetic pass=20 fail=0 skip=0  rounding=truncate  coverage=72/72\n"}
+,{"stream_name":"stdout","time":910.8636842,"data":" \n"}
+,{"stream_name":"stdout","time":912.308358974,"data":"{\"agreed_cells\": 74, \"final_verdict\": \"flagged\", \"needs_human\": []}\n"}
+,{"stream_name":"stdout","time":912.309074155,"data":" \n"}
+,{"stream_name":"stdout","time":912.309870049,"data":"paddleocr_vl_16 {\"source_file\": \"vlm_out/paddleocr_vl_16/p1.md\", \"page_exact_match\": false, \"cell_accuracy\": 1.0, \"label_accuracy\": 1.0, \"parent_accuracy\": 1.0, \"header\": {\"unit\": false, \"statement\": false, \"periods\": true}, \"rows\": {\"gold\": 43, \"pred\": 43, \"aligned\": 43}, \"cells\": {\"gold\": 74, \"correct\": 74, \"extra_in_pred\": 0}, \"cell_errors\": [], \"structure_from\": \"labels\", \"verifier\": {\"verdict\": \"flagged\", \"arithmetic\": {\"pass\": 20}, \"rounding\": \"truncate\", \"coverage\": 1.0, \"suspects\": []}, \"silent_error\": false, \"teds_vs_gold\": 0.9876, \"arbitration_with_textlayer\": {\"agreed_cells\": 74, \"decisions\": {}, \"final_verdict\": \"flagged\", \"needs_human\": 0, \"merged_page_exact_match\": false, \"merged_cell_accuracy\": 1.0}}\n"}
+,{"stream_name":"stdout","time":912.411888883,"data":"wrote results/paddleocr_vl_16_tf32/paddleocr_vl_16_tf32.json\n"}
+,{"stream_name":"stdout","time":912.412873196,"data":"wrote results/paddleocr_vl_16_tf32/paddleocr_vl_16_tf32.md\n"}
+,{"stream_name":"stdout","time":912.414184158,"data":"wrote results/paddleocr_vl_16_tf32/paddleocr_vl_16_tf32.csv\n"}
+,{"stream_name":"stdout","time":912.415137532,"data":"wrote results/paddleocr_vl_16_tf32/paddleocr_vl_16_tf32.checks.json\n"}
+,{"stream_name":"stdout","time":912.415969299,"data":"wrote results/paddleocr_vl_16_tf32/paddleocr_vl_16_tf32.checks.md\n"}
+,{"stream_name":"stdout","time":912.416772398,"data":"structure from labels; verdict=flagged  arithmetic pass=3 fail=10 skip=1  rounding=truncate  coverage=46/50\n"}
+,{"stream_name":"stdout","time":912.417552866,"data":" \n"}
+,{"stream_name":"stdout","time":913.570741316,"data":"{\"agreed_cells\": 21, \"final_verdict\": \"flagged\", \"needs_human\": [{\"row_a\": \"r07\", \"row_b\": \"r18\", \"label\": \"建物及び構築物（純額）\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"4, 024, 922\", \"b\": \"197,775\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r08\", \"row_b\": \"r19\", \"label\": \"機械装置及び運搬具\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"△3, 634, 165\", \"b\": \"4,024,922\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r09\", \"row_b\": \"r20\", \"label\": \"減価償却票計額\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"390, 757\", \"b\": \"△3,634,165\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r10\", \"row_b\": \"r21\", \"label\": \"機械装置及び運搬具（純額）\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"768, 976\", \"b\": \"390,757\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r11\", \"row_b\": \"r22\", \"label\": \"土地\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"210, 746\", \"b\": \"768,976\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r12\", \"row_b\": \"r23\", \"label\": \"リース資産\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"△147, 599\", \"b\": \"210,746\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r13\", \"row_b\": \"r24\", \"label\": \"減価償却票計額\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"63, 146\", \"b\": \"△147,599\", \"decision\": \"unresolved\", \"why\": \"too many linked disagreements\"}, {\"row_a\": \"r14\", \"row_b\": \"r25\", \"label\": \"リース資産（純額）\", \"col_a\": \"c1\", \"col_b\": \"c1\", \"a\": \"-\", \"b\": \"63,146\", \"decision\": \"unresolved\",  \n"}
+,{"stream_name":"stdout","time":913.571987552,"data":"paddleocr_vl_16_tf32 {\"source_file\": \"vlm_out/paddleocr_vl_16_tf32/p1.md\", \"page_exact_match\": false, \"cell_accuracy\": 0.2838, \"label_accuracy\": 0.5116, \"parent_accuracy\": 0.3488, \"header\": {\"unit\": true, \"statement\": true, \"periods\": true}, \"rows\": {\"gold\": 43, \"pred\": 32, \"aligned\": 26}, \"cells\": {\"gold\": 74, \"correct\": 21, \"extra_in_pred\": 6}, \"cell_errors\": [{\"label\": \"現金及び預金\", \"path\": \"資産の部/流動資産/現金及び預金\", \"column\": \"c1\", \"gold\": \"2,002,429\", \"pred\": null}, {\"label\": \"現金及び預金\", \"path\": \"資産の部/流動資産/現金及び預金\", \"column\": \"c2\", \"gold\": \"608,281\", \"pred\": null}, {\"label\": \"受取手形\", \"path\": \"資産の部/流動資産/受取手形\", \"column\": \"c1\", \"gold\": \"20,659\", \"pred\": null}, {\"label\": \"受取手形\", \"path\": \"資産の部/流動資産/受取手形\", \"column\": \"c2\", \"gold\": \"26,333\", \"pred\": null}, {\"label\": \"売掛金\", \"path\": \"資産の部/流動資産/売掛金\", \"column\": \"c1\", \"gold\": \"2,019,476\", \"pred\": null}, {\"label\": \"売掛金\", \"path\": \"資産の部/流動資産/売掛金\", \"column\": \"c2\", \"gold\": \"884,339\", \"pred\": null}, {\"label\": \"電子記録債権\", \"path\": \"資産の部/流動資産/電子記録債権\", \"column\": \"c1\", \"gold\": \"564,667\", \"pred\": null}, {\"label\": \"電子記録債権\", \"path\": \"資産の部/流動資産/電子記録債権\", \"column\": \"c2\", \"gold\": \"370,468\", \"pred\": null}, {\"label\": \"商品及び製品\", \"path\": \"資産の部/流動資産/商品及び製品\", \"column\": \"c1\", \"gold\": \"589,488\", \"pred\": null}, {\"label\": \"商品及び製品\", \"path\": \"資産の部/流動資産/商品及び製品\", \"column\": \"c2\", \"gold\": \"1,019,663\", \"pred\": null}, {\"label\": \"仕掛品\", \"path\": \"資産の部/流動資産/仕掛品\", \"column\": \"c1\", \"gold\": \"186,748\", \"pred\": null}, {\"label\": \"仕掛品\", \"path\": \"資産の部/流動資産/仕掛品\", \"column\": \"c2\", \"gold\": \"55,344\", \"pred\": null}, {\"label\":\n"}
+,{"stream_name":"stdout","time":913.588046969,"data":"[exit 0 after 3.3 s]\n"}
+,{"stream_name":"stdout","time":913.589662454,"data":"{\n"}
+,{"stream_name":"stdout","time":913.589680912,"data":" \"runs\": {\n"}
+,{"stream_name":"stdout","time":913.589685527,"data":"  \"paddleocr_vl_16\": {\n"}
+,{"stream_name":"stdout","time":913.58968925,"data":"   \"seconds_total\": 40.6,\n"}
+,{"stream_name":"stdout","time":913.589692962,"data":"   \"seconds_per_page\": 40.56,\n"}
+,{"stream_name":"stdout","time":913.589696601,"data":"   \"peak_gpu_mib\": 0,\n"}
+,{"stream_name":"stdout","time":913.589700108,"data":"   \"peak_used_mib\": 12982,\n"}
+,{"stream_name":"stdout","time":913.589703653,"data":"   \"used_at_start_mib\": 12982,\n"}
+,{"stream_name":"stdout","time":913.589707288,"data":"   \"idle_before_reader_mib\": 0,\n"}
+,{"stream_name":"stdout","time":913.589710643,"data":"   \"gpu\": \"Tesla T4, Tesla T4\",\n"}
+,{"stream_name":"stdout","time":913.589719558,"data":"   \"pipeline_version\": \"v1.6\",\n"}
+,{"stream_name":"stdout","time":913.589722408,"data":"   \"setup_seconds_incl_download_and_warmup\": 53.8,\n"}
+,{"stream_name":"stdout","time":913.589724874,"data":"   \"device\": \"gpu:0\",\n"}
+,{"stream_name":"stdout","time":913.589727298,"data":"   \"paddle\": \"3.2.1\",\n"}
+,{"stream_name":"stdout","time":913.589729706,"data":"   \"paddleocr\": \"3.7.0\",\n"}
+,{"stream_name":"stdout","time":913.589732332,"data":"   \"paddle_cuda\": \"12.6\",\n"}
+,{"stream_name":"stdout","time":913.58973498,"data":"   \"paddle_max_allocated_mib\": 8121\n"}
+,{"stream_name":"stdout","time":913.589737322,"data":"  },\n"}
+,{"stream_name":"stdout","time":913.589739525,"data":"  \"paddleocr_vl_16_tf32\": {\n"}
+,{"stream_name":"stdout","time":913.589742743,"data":"   \"seconds_total\": 39.2,\n"}
+,{"stream_name":"stdout","time":913.589758728,"data":"   \"seconds_per_page\": 39.22,\n"}
+,{"stream_name":"stdout","time":913.589762851,"data":"   \"peak_gpu_mib\": 680,\n"}
+,{"stream_name":"stdout","time":913.589766954,"data":"   \"peak_used_mib\": 4550,\n"}
+,{"stream_name":"stdout","time":913.589771124,"data":"   \"used_at_start_mib\": 3870,\n"}
+,{"stream_name":"stdout","time":913.589775452,"data":"   \"idle_before_reader_mib\": 0,\n"}
+,{"stream_name":"stdout","time":913.589779754,"data":"   \"gpu\": \"Tesla T4, Tesla T4\",\n"}
+,{"stream_name":"stdout","time":913.589792089,"data":"   \"model\": \"PaddlePaddle/PaddleOCR-VL-1.6\",\n"}
+,{"stream_name":"stdout","time":913.589795808,"data":"   \"dtype\": \"torch.float32\",\n"}
+,{"stream_name":"stdout","time":913.589799414,"data":"   \"load_seconds\": 19.1,\n"}
+,{"stream_name":"stdout","time":913.589802863,"data":"   \"generations\": [\n"}
+,{"stream_name":"stdout","time":913.589806327,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.589809689,"data":"     \"prompt\": \"OCR:\",\n"}
+,{"stream_name":"stdout","time":913.589813494,"data":"     \"input_tokens\": 839,\n"}
+,{"stream_name":"stdout","time":913.589816964,"data":"     \"new_tokens\": 80,\n"}
+,{"stream_name":"stdout","time":913.589820483,"data":"     \"max_new_tokens\": 512,\n"}
+,{"stream_name":"stdout","time":913.589824089,"data":"     \"seconds\": 6.6,\n"}
+,{"stream_name":"stdout","time":913.589831576,"data":"     \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":913.589834172,"data":"     \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":913.589836536,"data":"      [\n"}
+,{"stream_name":"stdout","time":913.589838758,"data":"       1,\n"}
+,{"stream_name":"stdout","time":913.589841001,"data":"       28,\n"}
+,{"stream_name":"stdout","time":913.58984366,"data":"       118\n"}
+,{"stream_name":"stdout","time":913.589865145,"data":"      ]\n"}
+,{"stream_name":"stdout","time":913.589869534,"data":"     ]\n"}
+,{"stream_name":"stdout","time":913.589873401,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.589876968,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.589880998,"data":"     \"prompt\": \"Table Recognition:\",\n"}
+,{"stream_name":"stdout","time":913.589885078,"data":"     \"input_tokens\": 1273,\n"}
+,{"stream_name":"stdout","time":913.589888608,"data":"     \"new_tokens\": 1223,\n"}
+,{"stream_name":"stdout","time":913.589892055,"data":"     \"max_new_tokens\": 4096,\n"}
+,{"stream_name":"stdout","time":913.589901491,"data":"     \"seconds\": 32.4,\n"}
+,{"stream_name":"stdout","time":913.589904931,"data":"     \"ended_with_eos\": true,\n"}
+,{"stream_name":"stdout","time":913.589908376,"data":"     \"image_grid_thw\": [\n"}
+,{"stream_name":"stdout","time":913.589911818,"data":"      [\n"}
+,{"stream_name":"stdout","time":913.589915098,"data":"       1,\n"}
+,{"stream_name":"stdout","time":913.589918412,"data":"       84,\n"}
+,{"stream_name":"stdout","time":913.589921693,"data":"       60\n"}
+,{"stream_name":"stdout","time":913.589925034,"data":"      ]\n"}
+,{"stream_name":"stdout","time":913.589928439,"data":"     ]\n"}
+,{"stream_name":"stdout","time":913.589931774,"data":"    }\n"}
+,{"stream_name":"stdout","time":913.589935062,"data":"   ],\n"}
+,{"stream_name":"stdout","time":913.589938476,"data":"   \"min_pixels\": 112896,\n"}
+,{"stream_name":"stdout","time":913.589945587,"data":"   \"max_pixels\": 1003520,\n"}
+,{"stream_name":"stdout","time":913.589948482,"data":"   \"max_seconds_per_call\": 900,\n"}
+,{"stream_name":"stdout","time":913.589960548,"data":"   \"checkpoint_generation_use_cache\": false,\n"}
+,{"stream_name":"stdout","time":913.58996503,"data":"   \"torch_max_allocated_mib\": 3818,\n"}
+,{"stream_name":"stdout","time":913.589969546,"data":"   \"torch\": \"2.11.0+cu128\",\n"}
+,{"stream_name":"stdout","time":913.589973845,"data":"   \"transformers\": \"5.16.1\"\n"}
+,{"stream_name":"stdout","time":913.589978,"data":"  }\n"}
+,{"stream_name":"stdout","time":913.589981324,"data":" },\n"}
+,{"stream_name":"stdout","time":913.589984631,"data":" \"readers\": {\n"}
+,{"stream_name":"stdout","time":913.589991863,"data":"  \"paddleocr_vl_16\": {\n"}
+,{"stream_name":"stdout","time":913.589995503,"data":"   \"source_file\": \"vlm_out/paddleocr_vl_16/p1.md\",\n"}
+,{"stream_name":"stdout","time":913.589999114,"data":"   \"page_exact_match\": false,\n"}
+,{"stream_name":"stdout","time":913.590002707,"data":"   \"cell_accuracy\": 1.0,\n"}
+,{"stream_name":"stdout","time":913.590006221,"data":"   \"label_accuracy\": 1.0,\n"}
+,{"stream_name":"stdout","time":913.590009688,"data":"   \"parent_accuracy\": 1.0,\n"}
+,{"stream_name":"stdout","time":913.590013162,"data":"   \"header\": {\n"}
+,{"stream_name":"stdout","time":913.590016606,"data":"    \"unit\": false,\n"}
+,{"stream_name":"stdout","time":913.590020226,"data":"    \"statement\": false,\n"}
+,{"stream_name":"stdout","time":913.590024054,"data":"    \"periods\": true\n"}
+,{"stream_name":"stdout","time":913.590027499,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590030885,"data":"   \"rows\": {\n"}
+,{"stream_name":"stdout","time":913.590038042,"data":"    \"gold\": 43,\n"}
+,{"stream_name":"stdout","time":913.590041026,"data":"    \"pred\": 43,\n"}
+,{"stream_name":"stdout","time":913.590052664,"data":"    \"aligned\": 43\n"}
+,{"stream_name":"stdout","time":913.590056852,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590060771,"data":"   \"cells\": {\n"}
+,{"stream_name":"stdout","time":913.590064823,"data":"    \"gold\": 74,\n"}
+,{"stream_name":"stdout","time":913.590069078,"data":"    \"correct\": 74,\n"}
+,{"stream_name":"stdout","time":913.59007306,"data":"    \"extra_in_pred\": 0\n"}
+,{"stream_name":"stdout","time":913.590076525,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590079853,"data":"   \"cell_errors\": [],\n"}
+,{"stream_name":"stdout","time":913.590083294,"data":"   \"structure_from\": \"labels\",\n"}
+,{"stream_name":"stdout","time":913.590086854,"data":"   \"verifier\": {\n"}
+,{"stream_name":"stdout","time":913.590091777,"data":"    \"verdict\": \"flagged\",\n"}
+,{"stream_name":"stdout","time":913.590095335,"data":"    \"arithmetic\": {\n"}
+,{"stream_name":"stdout","time":913.590098766,"data":"     \"pass\": 20\n"}
+,{"stream_name":"stdout","time":913.590102182,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.59010548,"data":"    \"rounding\": \"truncate\",\n"}
+,{"stream_name":"stdout","time":913.590109011,"data":"    \"coverage\": 1.0,\n"}
+,{"stream_name":"stdout","time":913.590112578,"data":"    \"suspects\": []\n"}
+,{"stream_name":"stdout","time":913.590116,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590119389,"data":"   \"silent_error\": false,\n"}
+,{"stream_name":"stdout","time":913.590122845,"data":"   \"teds_vs_gold\": 0.9876,\n"}
+,{"stream_name":"stdout","time":913.59012641,"data":"   \"arbitration_with_textlayer\": {\n"}
+,{"stream_name":"stdout","time":913.590133587,"data":"    \"agreed_cells\": 74,\n"}
+,{"stream_name":"stdout","time":913.590136398,"data":"    \"decisions\": {},\n"}
+,{"stream_name":"stdout","time":913.590147725,"data":"    \"final_verdict\": \"flagged\",\n"}
+,{"stream_name":"stdout","time":913.59015228,"data":"    \"needs_human\": 0,\n"}
+,{"stream_name":"stdout","time":913.59015636,"data":"    \"merged_page_exact_match\": false,\n"}
+,{"stream_name":"stdout","time":913.590160758,"data":"    \"merged_cell_accuracy\": 1.0\n"}
+,{"stream_name":"stdout","time":913.590164942,"data":"   }\n"}
+,{"stream_name":"stdout","time":913.590168313,"data":"  },\n"}
+,{"stream_name":"stdout","time":913.590171634,"data":"  \"paddleocr_vl_16_tf32\": {\n"}
+,{"stream_name":"stdout","time":913.590175114,"data":"   \"source_file\": \"vlm_out/paddleocr_vl_16_tf32/p1.md\",\n"}
+,{"stream_name":"stdout","time":913.590182348,"data":"   \"page_exact_match\": false,\n"}
+,{"stream_name":"stdout","time":913.590185864,"data":"   \"cell_accuracy\": 0.2838,\n"}
+,{"stream_name":"stdout","time":913.590189348,"data":"   \"label_accuracy\": 0.5116,\n"}
+,{"stream_name":"stdout","time":913.590192771,"data":"   \"parent_accuracy\": 0.3488,\n"}
+,{"stream_name":"stdout","time":913.590196249,"data":"   \"header\": {\n"}
+,{"stream_name":"stdout","time":913.590199675,"data":"    \"unit\": true,\n"}
+,{"stream_name":"stdout","time":913.590203159,"data":"    \"statement\": true,\n"}
+,{"stream_name":"stdout","time":913.590206626,"data":"    \"periods\": true\n"}
+,{"stream_name":"stdout","time":913.590210128,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590213425,"data":"   \"rows\": {\n"}
+,{"stream_name":"stdout","time":913.590216838,"data":"    \"gold\": 43,\n"}
+,{"stream_name":"stdout","time":913.590220444,"data":"    \"pred\": 32,\n"}
+,{"stream_name":"stdout","time":913.590227032,"data":"    \"aligned\": 26\n"}
+,{"stream_name":"stdout","time":913.590229732,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.59024236,"data":"   \"cells\": {\n"}
+,{"stream_name":"stdout","time":913.590246869,"data":"    \"gold\": 74,\n"}
+,{"stream_name":"stdout","time":913.59025084,"data":"    \"correct\": 21,\n"}
+,{"stream_name":"stdout","time":913.590254785,"data":"    \"extra_in_pred\": 6\n"}
+,{"stream_name":"stdout","time":913.590264062,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590267385,"data":"   \"cell_errors\": [\n"}
+,{"stream_name":"stdout","time":913.590270752,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590274142,"data":"     \"label\": \"現金及び預金\",\n"}
+,{"stream_name":"stdout","time":913.590278175,"data":"     \"path\": \"資産の部/流動資産/現金及び預金\",\n"}
+,{"stream_name":"stdout","time":913.590281938,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590288497,"data":"     \"gold\": \"2,002,429\",\n"}
+,{"stream_name":"stdout","time":913.5902921,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.59029556,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.59029891,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.59030228,"data":"     \"label\": \"現金及び預金\",\n"}
+,{"stream_name":"stdout","time":913.590325638,"data":"     \"path\": \"資産の部/流動資産/現金及び預金\",\n"}
+,{"stream_name":"stdout","time":913.590333898,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590337676,"data":"     \"gold\": \"608,281\",\n"}
+,{"stream_name":"stdout","time":913.590341235,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.5903553,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590358471,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590361616,"data":"     \"label\": \"受取手形\",\n"}
+,{"stream_name":"stdout","time":913.590365063,"data":"     \"path\": \"資産の部/流動資産/受取手形\",\n"}
+,{"stream_name":"stdout","time":913.59036862,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590371975,"data":"     \"gold\": \"20,659\",\n"}
+,{"stream_name":"stdout","time":913.590375376,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590378582,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590381726,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590401394,"data":"     \"label\": \"受取手形\",\n"}
+,{"stream_name":"stdout","time":913.590408982,"data":"     \"path\": \"資産の部/流動資産/受取手形\",\n"}
+,{"stream_name":"stdout","time":913.590412887,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590417094,"data":"     \"gold\": \"26,333\",\n"}
+,{"stream_name":"stdout","time":913.590421332,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590425333,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590429806,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590433133,"data":"     \"label\": \"売掛金\",\n"}
+,{"stream_name":"stdout","time":913.590436857,"data":"     \"path\": \"資産の部/流動資産/売掛金\",\n"}
+,{"stream_name":"stdout","time":913.590440529,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590443962,"data":"     \"gold\": \"2,019,476\",\n"}
+,{"stream_name":"stdout","time":913.590447511,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590450967,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590454384,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590458017,"data":"     \"label\": \"売掛金\",\n"}
+,{"stream_name":"stdout","time":913.590461639,"data":"     \"path\": \"資産の部/流動資産/売掛金\",\n"}
+,{"stream_name":"stdout","time":913.590465276,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590468702,"data":"     \"gold\": \"884,339\",\n"}
+,{"stream_name":"stdout","time":913.590472145,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590475582,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590478966,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590482348,"data":"     \"label\": \"電子記録債権\",\n"}
+,{"stream_name":"stdout","time":913.590490123,"data":"     \"path\": \"資産の部/流動資産/電子記録債権\",\n"}
+,{"stream_name":"stdout","time":913.59049299,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590495705,"data":"     \"gold\": \"564,667\",\n"}
+,{"stream_name":"stdout","time":913.590507628,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.59051202,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590515922,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590520117,"data":"     \"label\": \"電子記録債権\",\n"}
+,{"stream_name":"stdout","time":913.590525044,"data":"     \"path\": \"資産の部/流動資産/電子記録債権\",\n"}
+,{"stream_name":"stdout","time":913.590528801,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590532326,"data":"     \"gold\": \"370,468\",\n"}
+,{"stream_name":"stdout","time":913.590535756,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590539173,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590542569,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.59054589,"data":"     \"label\": \"商品及び製品\",\n"}
+,{"stream_name":"stdout","time":913.590549648,"data":"     \"path\": \"資産の部/流動資産/商品及び製品\",\n"}
+,{"stream_name":"stdout","time":913.590553566,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590557587,"data":"     \"gold\": \"589,488\",\n"}
+,{"stream_name":"stdout","time":913.590561632,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590565894,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590569622,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.59057427,"data":"     \"label\": \"商品及び製品\",\n"}
+,{"stream_name":"stdout","time":913.59057829,"data":"     \"path\": \"資産の部/流動資産/商品及び製品\",\n"}
+,{"stream_name":"stdout","time":913.590586084,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590590255,"data":"     \"gold\": \"1,019,663\",\n"}
+,{"stream_name":"stdout","time":913.590594124,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590598592,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590602427,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590606192,"data":"     \"label\": \"仕掛品\",\n"}
+,{"stream_name":"stdout","time":913.590610258,"data":"     \"path\": \"資産の部/流動資産/仕掛品\",\n"}
+,{"stream_name":"stdout","time":913.590614266,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590618194,"data":"     \"gold\": \"186,748\",\n"}
+,{"stream_name":"stdout","time":913.590622056,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590626226,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590630157,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590634434,"data":"     \"label\": \"仕掛品\",\n"}
+,{"stream_name":"stdout","time":913.590638883,"data":"     \"path\": \"資産の部/流動資産/仕掛品\",\n"}
+,{"stream_name":"stdout","time":913.590643462,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590647573,"data":"     \"gold\": \"55,344\",\n"}
+,{"stream_name":"stdout","time":913.590651442,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590654916,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590658355,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590662386,"data":"     \"label\": \"原材料及び貯蔵品\",\n"}
+,{"stream_name":"stdout","time":913.59066687,"data":"     \"path\": \"資産の部/流動資産/原材料及び貯蔵品\",\n"}
+,{"stream_name":"stdout","time":913.590671181,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590674312,"data":"     \"gold\": \"370,403\",\n"}
+,{"stream_name":"stdout","time":913.590677547,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590680695,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590684329,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590687727,"data":"     \"label\": \"原材料及び貯蔵品\",\n"}
+,{"stream_name":"stdout","time":913.590691294,"data":"     \"path\": \"資産の部/流動資産/原材料及び貯蔵品\",\n"}
+,{"stream_name":"stdout","time":913.590694794,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590697981,"data":"     \"gold\": \"136,082\",\n"}
+,{"stream_name":"stdout","time":913.590701381,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590704671,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590708416,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590713051,"data":"     \"label\": \"短期貸付金\",\n"}
+,{"stream_name":"stdout","time":913.590717272,"data":"     \"path\": \"資産の部/流動資産/短期貸付金\",\n"}
+,{"stream_name":"stdout","time":913.590721065,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590724541,"data":"     \"gold\": \"7,530\",\n"}
+,{"stream_name":"stdout","time":913.590728237,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590732041,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590736198,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590739813,"data":"     \"label\": \"短期貸付金\",\n"}
+,{"stream_name":"stdout","time":913.590743537,"data":"     \"path\": \"資産の部/流動資産/短期貸付金\",\n"}
+,{"stream_name":"stdout","time":913.590752457,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590756399,"data":"     \"gold\": \"30,000\",\n"}
+,{"stream_name":"stdout","time":913.590759782,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590763295,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590766815,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590770451,"data":"     \"label\": \"その他\",\n"}
+,{"stream_name":"stdout","time":913.590774093,"data":"     \"path\": \"資産の部/流動資産/その他\",\n"}
+,{"stream_name":"stdout","time":913.590778176,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590781692,"data":"     \"gold\": \"105,260\",\n"}
+,{"stream_name":"stdout","time":913.59078516,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590788668,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590792049,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590798112,"data":"     \"label\": \"その他\",\n"}
+,{"stream_name":"stdout","time":913.590802784,"data":"     \"path\": \"資産の部/流動資産/その他\",\n"}
+,{"stream_name":"stdout","time":913.590806388,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590810069,"data":"     \"gold\": \"246,895\",\n"}
+,{"stream_name":"stdout","time":913.590813979,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590817554,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590820973,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590824398,"data":"     \"label\": \"貸倒引当金\",\n"}
+,{"stream_name":"stdout","time":913.590828188,"data":"     \"path\": \"資産の部/流動資産/貸倒引当金\",\n"}
+,{"stream_name":"stdout","time":913.590832536,"data":"     \"column\": \"c1\",\n"}
+,{"stream_name":"stdout","time":913.590836173,"data":"     \"gold\": \"△2,979\",\n"}
+,{"stream_name":"stdout","time":913.590839594,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590843035,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590846426,"data":"    {\n"}
+,{"stream_name":"stdout","time":913.590850012,"data":"     \"label\": \"貸倒引当金\",\n"}
+,{"stream_name":"stdout","time":913.590855343,"data":"     \"path\": \"資産の部/流動資産/貸倒引当金\",\n"}
+,{"stream_name":"stdout","time":913.590859445,"data":"     \"column\": \"c2\",\n"}
+,{"stream_name":"stdout","time":913.590862948,"data":"     \"gold\": \"△0\",\n"}
+,{"stream_name":"stdout","time":913.590866549,"data":"     \"pred\": null\n"}
+,{"stream_name":"stdout","time":913.590870775,"data":"    }\n"}
+,{"stream_name":"stdout","time":913.590874543,"data":"   ],\n"}
+,{"stream_name":"stdout","time":913.590878067,"data":"   \"structure_from\": \"labels\",\n"}
+,{"stream_name":"stdout","time":913.590882585,"data":"   \"verifier\": {\n"}
+,{"stream_name":"stdout","time":913.590886357,"data":"    \"verdict\": \"flagged\",\n"}
+,{"stream_name":"stdout","time":913.590890063,"data":"    \"arithmetic\": {\n"}
+,{"stream_name":"stdout","time":913.590902581,"data":"     \"pass\": 3,\n"}
+,{"stream_name":"stdout","time":913.590906423,"data":"     \"fail\": 10,\n"}
+,{"stream_name":"stdout","time":913.590910188,"data":"     \"skip\": 1\n"}
+,{"stream_name":"stdout","time":913.590913865,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.590917443,"data":"    \"rounding\": \"truncate\",\n"}
+,{"stream_name":"stdout","time":913.590921225,"data":"    \"coverage\": 0.92,\n"}
+,{"stream_name":"stdout","time":913.590924894,"data":"    \"suspects\": [\n"}
+,{"stream_name":"stdout","time":913.590933159,"data":"     \"土地 [c1] 2, 121, 360\",\n"}
+,{"stream_name":"stdout","time":913.590937016,"data":"     \"土地 [c2] 1, 880, 082\",\n"}
+,{"stream_name":"stdout","time":913.590940661,"data":"     \"リース資産 [c1] △1, 923, 585\",\n"}
+,{"stream_name":"stdout","time":913.590944392,"data":"     \"リース資産 [c2] △1, 640, 253\",\n"}
+,{"stream_name":"stdout","time":913.590948091,"data":"     \"減価償却票計額 [c1] 197, 775\",\n"}
+,{"stream_name":"stdout","time":913.590951612,"data":"     \"減価償却票計額 [c2] 239, 828\",\n"}
+,{"stream_name":"stdout","time":913.590955415,"data":"     \"建物及び構築物（純額） [c1] 4, 024, 922\",\n"}
+,{"stream_name":"stdout","time":913.590958968,"data":"     \"建物及び構築物（純額） [c2] 2, 250, 799\",\n"}
+,{"stream_name":"stdout","time":913.590962545,"data":"     \"機械装置及び運搬具 [c1] △3, 634, 165\",\n"}
+,{"stream_name":"stdout","time":913.590966284,"data":"     \"機械装置及び運搬具 [c2] △1, 914, 091\"\n"}
+,{"stream_name":"stdout","time":913.590969877,"data":"    ]\n"}
+,{"stream_name":"stdout","time":913.590973219,"data":"   },\n"}
+,{"stream_name":"stdout","time":913.590976885,"data":"   \"silent_error\": false,\n"}
+,{"stream_name":"stdout","time":913.590980503,"data":"   \"teds_vs_gold\": 0.5987,\n"}
+,{"stream_name":"stdout","time":913.590984222,"data":"   \"arbitration_with_textlayer\": {\n"}
+,{"stream_name":"stdout","time":913.590987675,"data":"    \"agreed_cells\": 21,\n"}
+,{"stream_name":"stdout","time":913.590991323,"data":"    \"decisions\": {\n"}
+,{"stream_name":"stdout","time":913.590994879,"data":"     \"unresolved\": 26,\n"}
+,{"stream_name":"stdout","time":913.590998531,"data":"     \"take_b\": 1\n"}
+,{"stream_name":"stdout","time":913.591002325,"data":"    },\n"}
+,{"stream_name":"stdout","time":913.591005866,"data":"    \"final_verdict\": \"flagged\",\n"}
+,{"stream_name":"stdout","time":913.591009489,"data":"    \"needs_human\": 26,\n"}
+,{"stream_name":"stdout","time":913.591013172,"data":"    \"merged_page_exact_match\": false,\n"}
+,{"stream_name":"stdout","time":913.591016982,"data":"    \"merged_cell_accuracy\": 0.2973\n"}
+,{"stream_name":"stdout","time":913.59102054,"data":"   }\n"}
+,{"stream_name":"stdout","time":913.591024005,"data":"  }\n"}
+,{"stream_name":"stdout","time":913.591027311,"data":" }\n"}
+,{"stream_name":"stdout","time":913.591030694,"data":"}\n"}
+,{"stream_name":"stdout","time":913.638879634,"data":"{\n"}
+,{"stream_name":"stdout","time":913.63889885,"data":" \"pip_cpu\": {\n"}
+,{"stream_name":"stdout","time":913.63890326,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638906786,"data":"  \"seconds\": 6.0\n"}
+,{"stream_name":"stdout","time":913.638910138,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638913336,"data":" \"cpu_checks\": {\n"}
+,{"stream_name":"stdout","time":913.638916641,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638923559,"data":"  \"seconds\": 6.3\n"}
+,{"stream_name":"stdout","time":913.638926012,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638928131,"data":" \"pip_transformers\": {\n"}
+,{"stream_name":"stdout","time":913.638930384,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638932503,"data":"  \"seconds\": 3.2\n"}
+,{"stream_name":"stdout","time":913.638934823,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638937011,"data":" \"reader_tf32\": {\n"}
+,{"stream_name":"stdout","time":913.638939238,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638948027,"data":"  \"seconds\": 95.6\n"}
+,{"stream_name":"stdout","time":913.638950265,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638952308,"data":" \"pip_paddle\": {\n"}
+,{"stream_name":"stdout","time":913.638954497,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638956612,"data":"  \"seconds\": 455.3\n"}
+,{"stream_name":"stdout","time":913.638958755,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638960881,"data":" \"pip_paddleocr\": {\n"}
+,{"stream_name":"stdout","time":913.638963008,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638965218,"data":"  \"seconds\": 20.8\n"}
+,{"stream_name":"stdout","time":913.638967311,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638969465,"data":" \"pip_restore_cuda_libs\": {\n"}
+,{"stream_name":"stdout","time":913.638971681,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.63897378,"data":"  \"seconds\": 168.2\n"}
+,{"stream_name":"stdout","time":913.638975886,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638978009,"data":" \"reader_paddle\": {\n"}
+,{"stream_name":"stdout","time":913.638980117,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.638982229,"data":"  \"seconds\": 134.4\n"}
+,{"stream_name":"stdout","time":913.638984331,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638986341,"data":" \"reader_gemini\": {\n"}
+,{"stream_name":"stdout","time":913.638988526,"data":"  \"skipped\": \"no GEMINI_API_KEY secret attached (ConnectionError)\"\n"}
+,{"stream_name":"stdout","time":913.638991323,"data":" },\n"}
+,{"stream_name":"stdout","time":913.638993408,"data":" \"score_readers\": {\n"}
+,{"stream_name":"stdout","time":913.6389957,"data":"  \"exit_code\": 0,\n"}
+,{"stream_name":"stdout","time":913.63900954,"data":"  \"seconds\": 3.3\n"}
+,{"stream_name":"stdout","time":913.639013473,"data":" }\n"}
+,{"stream_name":"stdout","time":913.639016924,"data":"}\n"}
+,{"stream_name":"stderr","time":916.195858319,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":916.195885128,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":916.40606851,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":916.40609706,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":917.24701147,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":917.348987922,"data":"[NbConvertApp] Writing 92159 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":919.867374835,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":920.697236335,"data":"[NbConvertApp] Writing 490328 bytes to __results__.html\n"}
+]

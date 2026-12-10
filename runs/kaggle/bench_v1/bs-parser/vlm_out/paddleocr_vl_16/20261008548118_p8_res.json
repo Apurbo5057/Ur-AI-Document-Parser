@@ -1,0 +1,278 @@
+{
+    "input_path": "vlm_in/20261008548118_p8.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1654,
+    "height": 2340,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "ククレブ・アドバイザーズ株式会社(276A) 2026年8月期 決算短信",
+            "block_bbox": [
+                697,
+                71,
+                1458,
+                102
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    697.0,
+                    71.0
+                ],
+                [
+                    1458.0,
+                    71.0
+                ],
+                [
+                    1458.0,
+                    102.0
+                ],
+                [
+                    697.0,
+                    102.0
+                ]
+            ]
+        },
+        {
+            "block_label": "text",
+            "block_content": "（单位：千円）",
+            "block_bbox": [
+                1301,
+                159,
+                1454,
+                189
+            ],
+            "block_id": 1,
+            "block_order": 1,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    1301.0,
+                    159.0
+                ],
+                [
+                    1454.0,
+                    159.0
+                ],
+                [
+                    1454.0,
+                    189.0
+                ],
+                [
+                    1301.0,
+                    189.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>前連結会計年度\\n(2025年 8 月31日)</td><td>当連結会計年度\\n(2026年 8 月31日)</td></tr><tr><td>負債の部</td><td></td><td></td></tr><tr><td>流動負債</td><td></td><td></td></tr><tr><td>買掛金</td><td>3,056</td><td>36,952</td></tr><tr><td>短期借入金</td><td>1,450,000</td><td>610,000</td></tr><tr><td>1 年内返済予定の長期借入金</td><td>—</td><td>38,100</td></tr><tr><td>未払金</td><td>42,426</td><td>23,265</td></tr><tr><td>未払法人税等</td><td>111,859</td><td>285,785</td></tr><tr><td>契約負債</td><td>18,530</td><td>52,309</td></tr><tr><td>賞与引当金</td><td>9,700</td><td>25,700</td></tr><tr><td>その他</td><td>14,697</td><td>16,177</td></tr><tr><td>流動負債合計</td><td>1,650,270</td><td>1,088,289</td></tr><tr><td>固定負債</td><td></td><td></td></tr><tr><td>長期借入金</td><td>—</td><td>733,325</td></tr><tr><td>その他</td><td>45,936</td><td>145,883</td></tr><tr><td>固定負債合計</td><td>45,936</td><td>879,208</td></tr><tr><td>負債合計</td><td>1,696,207</td><td>1,967,497</td></tr><tr><td>純資産の部</td><td></td><td></td></tr><tr><td>株主資本</td><td></td><td></td></tr><tr><td>資本金</td><td>567,710</td><td>1,847,027</td></tr><tr><td>資本剰余金</td><td>569,310</td><td>1,848,627</td></tr><tr><td>利益剰余金</td><td>979,300</td><td>1,628,490</td></tr><tr><td>自己株式</td><td>△22,350</td><td>△22,350</td></tr><tr><td>株主資本合計</td><td>2,093,970</td><td>5,301,796</td></tr><tr><td>新株予約権</td><td>1,575</td><td>883</td></tr><tr><td>純資産合計</td><td>2,095,545</td><td>5,302,679</td></tr><tr><td>負債純資産合計</td><td>3,791,752</td><td>7,270,177</td></tr></table>",
+            "block_bbox": [
+                151,
+                180,
+                1470,
+                1260
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    151.0,
+                    180.0
+                ],
+                [
+                    1470.0,
+                    180.0
+                ],
+                [
+                    1470.0,
+                    1260.0
+                ],
+                [
+                    151.0,
+                    1260.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "6",
+            "block_bbox": [
+                812,
+                2240,
+                843,
+                2266
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    812.0,
+                    2240.0
+                ],
+                [
+                    842.0,
+                    2240.0
+                ],
+                [
+                    842.0,
+                    2265.0
+                ],
+                [
+                    812.0,
+                    2265.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8211162090301514,
+                "coordinate": [
+                    697,
+                    71,
+                    1458,
+                    102
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        697.0,
+                        71.0
+                    ],
+                    [
+                        1458.0,
+                        71.0
+                    ],
+                    [
+                        1458.0,
+                        102.0
+                    ],
+                    [
+                        697.0,
+                        102.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.3963339924812317,
+                "coordinate": [
+                    1301,
+                    159,
+                    1454,
+                    189
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        1301.0,
+                        159.0
+                    ],
+                    [
+                        1454.0,
+                        159.0
+                    ],
+                    [
+                        1454.0,
+                        189.0
+                    ],
+                    [
+                        1301.0,
+                        189.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9639888405799866,
+                "coordinate": [
+                    151,
+                    180,
+                    1470,
+                    1260
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        151.0,
+                        180.0
+                    ],
+                    [
+                        1470.0,
+                        180.0
+                    ],
+                    [
+                        1470.0,
+                        1260.0
+                    ],
+                    [
+                        151.0,
+                        1260.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6592903733253479,
+                "coordinate": [
+                    812,
+                    2240,
+                    843,
+                    2266
+                ],
+                "order": 2,
+                "polygon_points": [
+                    [
+                        812.0,
+                        2240.0
+                    ],
+                    [
+                        842.0,
+                        2240.0
+                    ],
+                    [
+                        842.0,
+                        2265.0
+                    ],
+                    [
+                        812.0,
+                        2265.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

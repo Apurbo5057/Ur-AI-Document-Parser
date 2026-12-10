@@ -1,0 +1,278 @@
+{
+    "input_path": "vlm_in/20261005546285_p8.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 1654,
+    "height": 2339,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "（株）サーラコーポレーション（2734） 2026年11月期 第3四半期決算短信",
+            "block_bbox": [
+                760,
+                74,
+                1500,
+                105
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    760.0,
+                    74.0
+                ],
+                [
+                    1500.0,
+                    74.0
+                ],
+                [
+                    1500.0,
+                    105.0
+                ],
+                [
+                    760.0,
+                    105.0
+                ]
+            ]
+        },
+        {
+            "block_label": "vision_footnote",
+            "block_content": "（单位：百万円）",
+            "block_bbox": [
+                1265,
+                202,
+                1440,
+                235
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1,
+            "block_polygon_points": [
+                [
+                    1265.0,
+                    202.0
+                ],
+                [
+                    1440.0,
+                    202.0
+                ],
+                [
+                    1440.0,
+                    235.0
+                ],
+                [
+                    1265.0,
+                    235.0
+                ]
+            ]
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td></td><td>前連結会計年度\\n(2025年11月30日)</td><td>当第3四半期連結会計期間\\n(2026年8月31日)</td></tr><tr><td>負債の部</td><td></td><td></td></tr><tr><td>流動負債</td><td></td><td></td></tr><tr><td>支払手形及び買掛金</td><td>22, 799</td><td>21, 042</td></tr><tr><td>電子記録債務</td><td>5, 898</td><td>4, 869</td></tr><tr><td>短期借入金</td><td>4, 356</td><td>5, 959</td></tr><tr><td>1年内返済予定の長期借入金</td><td>8, 972</td><td>10, 107</td></tr><tr><td>未払法人税等</td><td>2, 324</td><td>615</td></tr><tr><td>賞与引当金</td><td>3, 132</td><td>3, 081</td></tr><tr><td>役員賞与引当金</td><td>5</td><td>4</td></tr><tr><td>完成工事補償引当金</td><td>88</td><td>90</td></tr><tr><td>工事損失引当金</td><td>85</td><td>300</td></tr><tr><td>ポイント引当金</td><td>241</td><td>239</td></tr><tr><td>その他</td><td>17, 545</td><td>10, 901</td></tr><tr><td>流動負債合計</td><td>65, 449</td><td>57, 213</td></tr><tr><td>固定負債</td><td></td><td></td></tr><tr><td>長期借入金</td><td>46, 949</td><td>53, 903</td></tr><tr><td>繰延税金負債</td><td>312</td><td>1, 045</td></tr><tr><td>役員退職慰労引当金</td><td>167</td><td>29</td></tr><tr><td>株式報酬引当金</td><td>768</td><td>676</td></tr><tr><td>修繕引当金</td><td>87</td><td>76</td></tr><tr><td>退職給付に係る負債</td><td>7, 991</td><td>8, 018</td></tr><tr><td>その他</td><td>3, 051</td><td>2, 985</td></tr><tr><td>固定負債合計</td><td>59, 328</td><td>66, 734</td></tr><tr><td>負債合計</td><td>124, 777</td><td>123, 948</td></tr><tr><td>純資産の部</td><td></td><td></td></tr><tr><td>株主資本</td><td></td><td></td></tr><tr><td>資本金</td><td>8, 025</td><td>8, 025</td></tr><tr><td>資本剰余金</td><td>25, 322</td><td>25, 369</td></tr><tr><td>利益剰余金</td><td>49, 488</td><td>53, 682</td></tr><tr><td>自己株式</td><td>△1, 206</td><td>△2, 120</td></tr><tr><td>株主資本合計</td><td>81, 630</td><td>84, 956</td></tr><tr><td>その他の包括利益累計額</td><td></td><td></td></tr><tr><td>その他有価証券評価差額金</td><td>2, 417</td><td>3, 756</td></tr><tr><td>繰延ヘッジ損益</td><td>543</td><td>185</td></tr><tr><td>退職給付に係る調整累計額</td><td>7, 124</td><td>6, 596</td></tr><tr><td>その他の包括利益累計額合計</td><td>10, 085</td><td>10, 539</td></tr><tr><td>非支配株主持分</td><td>1, 852</td><td>2, 010</td></tr><tr><td>純資産合計</td><td>93, 567</td><td>97, 506</td></tr><tr><td>負債純資産合計</td><td>218, 345</td><td>221, 454</td></tr></table>",
+            "block_bbox": [
+                149,
+                227,
+                1460,
+                1636
+            ],
+            "block_id": 2,
+            "block_order": null,
+            "group_id": 2,
+            "block_polygon_points": [
+                [
+                    149.0,
+                    227.0
+                ],
+                [
+                    1460.0,
+                    227.0
+                ],
+                [
+                    1460.0,
+                    1636.0
+                ],
+                [
+                    149.0,
+                    1636.0
+                ]
+            ]
+        },
+        {
+            "block_label": "number",
+            "block_content": "6",
+            "block_bbox": [
+                812,
+                2235,
+                841,
+                2262
+            ],
+            "block_id": 3,
+            "block_order": null,
+            "group_id": 3,
+            "block_polygon_points": [
+                [
+                    812.0,
+                    2235.0
+                ],
+                [
+                    840.0,
+                    2235.0
+                ],
+                [
+                    840.0,
+                    2261.0
+                ],
+                [
+                    812.0,
+                    2261.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.8319385051727295,
+                "coordinate": [
+                    760,
+                    74,
+                    1500,
+                    105
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        760.0,
+                        74.0
+                    ],
+                    [
+                        1500.0,
+                        74.0
+                    ],
+                    [
+                        1500.0,
+                        105.0
+                    ],
+                    [
+                        760.0,
+                        105.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.5589669942855835,
+                "coordinate": [
+                    1265,
+                    202,
+                    1440,
+                    235
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        1265.0,
+                        202.0
+                    ],
+                    [
+                        1440.0,
+                        202.0
+                    ],
+                    [
+                        1440.0,
+                        235.0
+                    ],
+                    [
+                        1265.0,
+                        235.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9703823328018188,
+                "coordinate": [
+                    149,
+                    227,
+                    1460,
+                    1636
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        149.0,
+                        227.0
+                    ],
+                    [
+                        1460.0,
+                        227.0
+                    ],
+                    [
+                        1460.0,
+                        1636.0
+                    ],
+                    [
+                        149.0,
+                        1636.0
+                    ]
+                ]
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.6850659847259521,
+                "coordinate": [
+                    812,
+                    2235,
+                    841,
+                    2262
+                ],
+                "order": 1,
+                "polygon_points": [
+                    [
+                        812.0,
+                        2235.0
+                    ],
+                    [
+                        840.0,
+                        2235.0
+                    ],
+                    [
+                        840.0,
+                        2261.0
+                    ],
+                    [
+                        812.0,
+                        2261.0
+                    ]
+                ]
+            }
+        ]
+    }
+}
