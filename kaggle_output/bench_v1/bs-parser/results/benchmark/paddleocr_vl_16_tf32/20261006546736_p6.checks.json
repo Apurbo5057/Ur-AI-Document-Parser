@@ -1,0 +1,348 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2
+  },
+  "sign": {
+   "pass": 10
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 56,
+  "in_some_check": 6,
+  "ratio": 0.107,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産 現金及び預金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "資産の部 流動資産 現金及び預金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "売掛金及び契約資産"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "売掛金及び契約資産"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "仕掛品"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "仕掛品"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "貯蔵品"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "貯蔵品"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "前払費用"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "前払費用"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "未収還付法人税等"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "その他"
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": "その他"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "貸倒引当金"
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": "貸倒引当金"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "流動資産合計"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "流動資産合計"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "固定資産 有形固定資産 建物"
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": "固定資産 有形固定資産 建物"
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": "減儀償却累計額"
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": "減儀償却累計額"
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": "建物（純額）"
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": "建物（純額）"
+   },
+   {
+    "row": "r16",
+    "column": "c1",
+    "label": "有形固定資産合計"
+   },
+   {
+    "row": "r16",
+    "column": "c2",
+    "label": "有形固定資産合計"
+   },
+   {
+    "row": "r17",
+    "column": "c1",
+    "label": "無形固定資産 商標権"
+   },
+   {
+    "row": "r17",
+    "column": "c2",
+    "label": "無形固定資産 商標権"
+   },
+   {
+    "row": "r18",
+    "column": "c1",
+    "label": "ソフトウェア"
+   },
+   {
+    "row": "r18",
+    "column": "c2",
+    "label": "ソフトウェア"
+   },
+   {
+    "row": "r19",
+    "column": "c2",
+    "label": "ソフトウェア仮勘定"
+   }
+  ]
+ },
+ "verdict": "checks_pass_partial_coverage",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "net:r15:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r15",
+   "terms": [
+    "r13",
+    "r14"
+   ],
+   "explain": "工具、器具及び備品（純額） = 工具、器具及び備品 + 減儀償却累計額",
+   "cells": [
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ]
+   ],
+   "printed": 65,
+   "sum": 66,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r15:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r15",
+   "terms": [
+    "r13",
+    "r14"
+   ],
+   "explain": "工具、器具及び備品（純額） = 工具、器具及び備品 + 減儀償却累計額",
+   "cells": [
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ]
+   ],
+   "printed": 82,
+   "sum": 83,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c1",
+   "type": "sign",
+   "target": "r08",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c2",
+   "type": "sign",
+   "target": "r08",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c1",
+   "type": "sign",
+   "target": "r11",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c2",
+   "type": "sign",
+   "target": "r11",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c1",
+   "type": "sign",
+   "target": "r14",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c2",
+   "type": "sign",
+   "target": "r14",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r29:c1",
+   "type": "sign",
+   "target": "r29",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r29:c2",
+   "type": "sign",
+   "target": "r29",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = quarterly_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-11-30', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  }
+ ]
+}

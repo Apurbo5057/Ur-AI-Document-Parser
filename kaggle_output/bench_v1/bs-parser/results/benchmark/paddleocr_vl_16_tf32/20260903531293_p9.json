@@ -1,0 +1,636 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 (2026年3月31日)",
+   "header_path": [
+    "前連結会計年度 (2026年3月31日)"
+   ],
+   "period_end": "2026-03-31",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "(単位：百万円)",
+   "header_path": [
+    "(単位：百万円)"
+   ],
+   "period_end": null,
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "負債",
+   "cells": {
+    "c1": {
+     "text": "380,590",
+     "value": 380590,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "330,010",
+     "value": 330010,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r01",
+   "kind": "item",
+   "parent": null,
+   "path": "負債",
+   "label_en": null
+  },
+  {
+   "label": "流動負債",
+   "cells": {
+    "c1": {
+     "text": "105,596",
+     "value": 105596,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "113,253",
+     "value": 113253,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r02",
+   "kind": "item",
+   "parent": null,
+   "path": "流動負債",
+   "label_en": "Current liabilities"
+  },
+  {
+   "label": "業務及び借入金",
+   "cells": {
+    "c1": {
+     "text": "158,447",
+     "value": 158447,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "146,578",
+     "value": 146578,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": null,
+   "path": "業務及び借入金",
+   "label_en": null
+  },
+  {
+   "label": "資本",
+   "cells": {
+    "c1": {
+     "text": "16,840",
+     "value": 16840,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "17,281",
+     "value": 17281,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": null,
+   "path": "資本",
+   "label_en": null
+  },
+  {
+   "label": "非流動負債",
+   "cells": {
+    "c1": {
+     "text": "18,310",
+     "value": 18310,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,631",
+     "value": 3631,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": null,
+   "path": "非流動負債",
+   "label_en": null
+  },
+  {
+   "label": "資本",
+   "cells": {
+    "c1": {
+     "text": "4,814",
+     "value": 4814,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5,615",
+     "value": 5615,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": null,
+   "path": "資本",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "10,469",
+     "value": 10469,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "10,135",
+     "value": 10135,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "43,904",
+     "value": 43904,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "48,733",
+     "value": 48733,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "738,974",
+     "value": 738974,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "675,239",
+     "value": 675239,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "非流動負債",
+   "cells": {
+    "c1": {
+     "text": "414,860",
+     "value": 414860,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "423,048",
+     "value": 423048,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": null,
+   "path": "非流動負債",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "22,819",
+     "value": 22819,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "23,856",
+     "value": 23856,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "71,634",
+     "value": 71634,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "71,955",
+     "value": 71955,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "27,428",
+     "value": 27428,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "27,453",
+     "value": 27453,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "36,906",
+     "value": 36906,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "37,068",
+     "value": 37068,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "64,248",
+     "value": 64248,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "94,305",
+     "value": 94305,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "998",
+     "value": 998,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "933",
+     "value": 933,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "638,896",
+     "value": 638896,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "678,621",
+     "value": 678621,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "1,377,870",
+     "value": 1377870,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,353,860",
+     "value": 1353860,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資本",
+   "cells": {
+    "c1": {
+     "text": "20,000",
+     "value": 20000,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "20,000",
+     "value": 20000,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "item",
+   "parent": null,
+   "path": "資本",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "216,791",
+     "value": 216791,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "217,567",
+     "value": 217567,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "21,795",
+     "value": 21795,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "21,408",
+     "value": 21408,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "349,155",
+     "value": 349155,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "401,191",
+     "value": 401191,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "46,449",
+     "value": 46449,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "41,468",
+     "value": 41468,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "610,601",
+     "value": 610601,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "658,819",
+     "value": 658819,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r24",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "34,628",
+     "value": 34628,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "28,432",
+     "value": 28432,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r25",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "資金",
+   "cells": {
+    "c1": {
+     "text": "645,230",
+     "value": 645230,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "687,252",
+     "value": 687252,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r26",
+   "kind": "item",
+   "parent": null,
+   "path": "資金",
+   "label_en": null
+  },
+  {
+   "label": "負債及び資本合計",
+   "cells": {
+    "c1": {
+     "text": "2,023,100",
+     "value": 2023100,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,041,113",
+     "value": 2041113,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r27",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "負債及び資本合計",
+   "label_en": null
+  }
+ ],
+ "warnings": [],
+ "structure_from": "labels"
+}

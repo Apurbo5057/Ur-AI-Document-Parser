@@ -1,0 +1,551 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -70.99,
+   "truncate": -4.32,
+   "round": -9.05
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 8
+  },
+  "sign": {
+   "fail": 2
+  },
+  "header": {
+   "pass": 4,
+   "fail": 1
+  },
+  "structure": {
+   "fail": 17,
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 36,
+  "in_some_check": 18,
+  "ratio": 0.5,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "負債の部 流動負債 買掛金 未払法人税等 賞与引当金 その他 流動負債合計 固定負債 資産除去債務 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計 評価・換算差額等 その他有価証券評価差額金 評価・換算差額等合計"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "負債の部 流動負債 買掛金 未払法人税等 賞与引当金 その他 流動負債合計 固定負債 資産除去債務 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計 評価・換算差額等 その他有価証券評価差額金 評価・換算差額等合計"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r18",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r18",
+    "column": "c2",
+    "label": ""
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r01",
+   "column": "c1",
+   "label": "負債の部 流動負債 買掛金 未払法人税等 賞与引当金 その他 流動負債合計 固定負債 資産除去債務 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計 評価・換算差額等 その他有価証券評価差額金 評価・換算差額等合計",
+   "text": "1,587,676"
+  },
+  {
+   "row": "r01",
+   "column": "c2",
+   "label": "負債の部 流動負債 買掛金 未払法人税等 賞与引当金 その他 流動負債合計 固定負債 資産除去債務 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計 評価・換算差額等 その他有価証券評価差額金 評価・換算差額等合計",
+   "text": "1,787,272"
+  }
+ ],
+ "checks": [
+  {
+   "id": "discovered:r15:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r15",
+   "terms": [
+    "r16"
+   ],
+   "explain": " = ",
+   "cells": [
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ]
+   ],
+   "printed": 148636,
+   "sum": 148636,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r15:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r15",
+   "terms": [
+    "r16"
+   ],
+   "explain": " = ",
+   "cells": [
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ]
+   ],
+   "printed": 186604,
+   "sum": 186604,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r17:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r17",
+   "terms": [
+    "r14",
+    "r15"
+   ],
+   "explain": " =  + ",
+   "cells": [
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ]
+   ],
+   "printed": 24872849,
+   "sum": 24872849,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r17:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r17",
+   "terms": [
+    "r14",
+    "r15"
+   ],
+   "explain": " =  + ",
+   "cells": [
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ]
+   ],
+   "printed": 26647468,
+   "sum": 26647467,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r08:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r08",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": " =  + ",
+   "cells": [
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ]
+   ],
+   "printed": 2044402,
+   "sum": 2044401,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r08:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r08",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": " =  + ",
+   "cells": [
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ]
+   ],
+   "printed": 2141633,
+   "sum": 2141632,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r09:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r09",
+   "terms": [
+    "r05",
+    "r08"
+   ],
+   "explain": " =  + ",
+   "cells": [
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ]
+   ],
+   "printed": 9316175,
+   "sum": 9316175,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r09:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r09",
+   "terms": [
+    "r05",
+    "r08"
+   ],
+   "explain": " =  + ",
+   "cells": [
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ]
+   ],
+   "printed": 9811021,
+   "sum": 9811020,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:label:r02",
+   "status": "fail",
+   "target": "r02",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r03",
+   "status": "fail",
+   "target": "r03",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r06",
+   "status": "fail",
+   "target": "r06",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r07",
+   "status": "fail",
+   "target": "r07",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r08",
+   "status": "fail",
+   "target": "r08",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r09",
+   "status": "fail",
+   "target": "r09",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r10",
+   "status": "fail",
+   "target": "r10",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r11",
+   "status": "fail",
+   "target": "r11",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r12",
+   "status": "fail",
+   "target": "r12",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r13",
+   "status": "fail",
+   "target": "r13",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r14",
+   "status": "fail",
+   "target": "r14",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r15",
+   "status": "fail",
+   "target": "r15",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r16",
+   "status": "fail",
+   "target": "r16",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r17",
+   "status": "fail",
+   "target": "r17",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r18",
+   "status": "fail",
+   "target": "r18",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:hierarchy",
+   "status": "warn",
+   "explain": "1 totals are printed above their parts, but the reader kept no indentation: the row hierarchy is not checked"
+  }
+ ]
+}

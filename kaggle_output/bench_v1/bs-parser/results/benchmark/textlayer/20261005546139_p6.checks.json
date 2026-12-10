@@ -1,0 +1,1281 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -248.27,
+   "truncate": -15.44,
+   "round": -51.17
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 18
+  },
+  "sign": {
+   "pass": 62
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 62,
+  "in_some_check": 62,
+  "ratio": 1.0,
+  "uncovered": []
+ },
+ "verdict": "verified",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sum:r37:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r37",
+   "terms": [
+    "r11",
+    "r36"
+   ],
+   "explain": "資産合計 = sum of 資産の部 lines",
+   "cells": [
+    [
+     "r37",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r36",
+     "c1"
+    ]
+   ],
+   "printed": 480531,
+   "sum": 480531,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r37:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r37",
+   "terms": [
+    "r11",
+    "r36"
+   ],
+   "explain": "資産合計 = sum of 資産の部 lines",
+   "cells": [
+    [
+     "r37",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r36",
+     "c2"
+    ]
+   ],
+   "printed": 482807,
+   "sum": 482807,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r11:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r11",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10"
+   ],
+   "explain": "流動資産合計 = sum of 流動資産 lines",
+   "cells": [
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ]
+   ],
+   "printed": 203365,
+   "sum": 203363,
+   "gap": 2,
+   "p": 0.3874,
+   "allowed": [
+    -1,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r11:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r11",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10"
+   ],
+   "explain": "流動資産合計 = sum of 流動資産 lines",
+   "cells": [
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ]
+   ],
+   "printed": 200430,
+   "sum": 200429,
+   "gap": 1,
+   "p": 0.1065,
+   "allowed": [
+    -1,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r36:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r36",
+   "terms": [
+    "r25",
+    "r29",
+    "r35"
+   ],
+   "explain": "固定資産合計 = sum of 固定資産 lines",
+   "cells": [
+    [
+     "r36",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ],
+    [
+     "r29",
+     "c1"
+    ],
+    [
+     "r35",
+     "c1"
+    ]
+   ],
+   "printed": 277166,
+   "sum": 277164,
+   "gap": 2,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r36:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r36",
+   "terms": [
+    "r25",
+    "r29",
+    "r35"
+   ],
+   "explain": "固定資産合計 = sum of 固定資産 lines",
+   "cells": [
+    [
+     "r36",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ],
+    [
+     "r29",
+     "c2"
+    ],
+    [
+     "r35",
+     "c2"
+    ]
+   ],
+   "printed": 282377,
+   "sum": 282376,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r25:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r25",
+   "terms": [
+    "r16",
+    "r19",
+    "r20",
+    "r21",
+    "r24"
+   ],
+   "explain": "有形固定資産合計 = sum of 有形固定資産 lines",
+   "cells": [
+    [
+     "r25",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ]
+   ],
+   "printed": 147954,
+   "sum": 147952,
+   "gap": 2,
+   "p": 0.55,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r25:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r25",
+   "terms": [
+    "r16",
+    "r19",
+    "r20",
+    "r21",
+    "r24"
+   ],
+   "explain": "有形固定資産合計 = sum of 有形固定資産 lines",
+   "cells": [
+    [
+     "r25",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ]
+   ],
+   "printed": 150133,
+   "sum": 150131,
+   "gap": 2,
+   "p": 0.55,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r29:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r29",
+   "terms": [
+    "r27",
+    "r28"
+   ],
+   "explain": "無形固定資産合計 = sum of 無形固定資産 lines",
+   "cells": [
+    [
+     "r29",
+     "c1"
+    ],
+    [
+     "r27",
+     "c1"
+    ],
+    [
+     "r28",
+     "c1"
+    ]
+   ],
+   "printed": 17672,
+   "sum": 17671,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r29:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r29",
+   "terms": [
+    "r27",
+    "r28"
+   ],
+   "explain": "無形固定資産合計 = sum of 無形固定資産 lines",
+   "cells": [
+    [
+     "r29",
+     "c2"
+    ],
+    [
+     "r27",
+     "c2"
+    ],
+    [
+     "r28",
+     "c2"
+    ]
+   ],
+   "printed": 16190,
+   "sum": 16189,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r35:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r35",
+   "terms": [
+    "r31",
+    "r32",
+    "r33",
+    "r34"
+   ],
+   "explain": "投資その他の資産合計 = sum of 投資その他の資産 lines",
+   "cells": [
+    [
+     "r35",
+     "c1"
+    ],
+    [
+     "r31",
+     "c1"
+    ],
+    [
+     "r32",
+     "c1"
+    ],
+    [
+     "r33",
+     "c1"
+    ],
+    [
+     "r34",
+     "c1"
+    ]
+   ],
+   "printed": 111538,
+   "sum": 111537,
+   "gap": 1,
+   "p": 0.4583,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r35:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r35",
+   "terms": [
+    "r31",
+    "r32",
+    "r33",
+    "r34"
+   ],
+   "explain": "投資その他の資産合計 = sum of 投資その他の資産 lines",
+   "cells": [
+    [
+     "r35",
+     "c2"
+    ],
+    [
+     "r31",
+     "c2"
+    ],
+    [
+     "r32",
+     "c2"
+    ],
+    [
+     "r33",
+     "c2"
+    ],
+    [
+     "r34",
+     "c2"
+    ]
+   ],
+   "printed": 116053,
+   "sum": 116052,
+   "gap": 1,
+   "p": 0.4583,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r16:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r16",
+   "terms": [
+    "r14",
+    "r15"
+   ],
+   "explain": "建物及び構築物（純額） = 建物及び構築物 + 減価償却累計額",
+   "cells": [
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ]
+   ],
+   "printed": 66259,
+   "sum": 66259,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r16:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r16",
+   "terms": [
+    "r14",
+    "r15"
+   ],
+   "explain": "建物及び構築物（純額） = 建物及び構築物 + 減価償却累計額",
+   "cells": [
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ]
+   ],
+   "printed": 65619,
+   "sum": 65620,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r19:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r19",
+   "terms": [
+    "r17",
+    "r18"
+   ],
+   "explain": "機械装置及び運搬具（純額） = 機械装置及び運搬具 + 減価償却累計額",
+   "cells": [
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ]
+   ],
+   "printed": 40779,
+   "sum": 40780,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r19:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r19",
+   "terms": [
+    "r17",
+    "r18"
+   ],
+   "explain": "機械装置及び運搬具（純額） = 機械装置及び運搬具 + 減価償却累計額",
+   "cells": [
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r18",
+     "c2"
+    ]
+   ],
+   "printed": 41120,
+   "sum": 41121,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r24:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r24",
+   "terms": [
+    "r22",
+    "r23"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却累計額",
+   "cells": [
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ]
+   ],
+   "printed": 6513,
+   "sum": 6514,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r24:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r24",
+   "terms": [
+    "r22",
+    "r23"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却累計額",
+   "cells": [
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ]
+   ],
+   "printed": 7268,
+   "sum": 7268,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r03:c1",
+   "type": "sign",
+   "target": "r03",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r03:c2",
+   "type": "sign",
+   "target": "r03",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c1",
+   "type": "sign",
+   "target": "r04",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c2",
+   "type": "sign",
+   "target": "r04",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c1",
+   "type": "sign",
+   "target": "r05",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c2",
+   "type": "sign",
+   "target": "r05",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c1",
+   "type": "sign",
+   "target": "r06",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c2",
+   "type": "sign",
+   "target": "r06",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c1",
+   "type": "sign",
+   "target": "r07",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c2",
+   "type": "sign",
+   "target": "r07",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c1",
+   "type": "sign",
+   "target": "r08",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c2",
+   "type": "sign",
+   "target": "r08",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r09:c1",
+   "type": "sign",
+   "target": "r09",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r09:c2",
+   "type": "sign",
+   "target": "r09",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r10:c1",
+   "type": "sign",
+   "target": "r10",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r10:c2",
+   "type": "sign",
+   "target": "r10",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c1",
+   "type": "sign",
+   "target": "r11",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c2",
+   "type": "sign",
+   "target": "r11",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c1",
+   "type": "sign",
+   "target": "r14",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c2",
+   "type": "sign",
+   "target": "r14",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r15:c1",
+   "type": "sign",
+   "target": "r15",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r15:c2",
+   "type": "sign",
+   "target": "r15",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r16:c1",
+   "type": "sign",
+   "target": "r16",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r16:c2",
+   "type": "sign",
+   "target": "r16",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r17:c1",
+   "type": "sign",
+   "target": "r17",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r17:c2",
+   "type": "sign",
+   "target": "r17",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c1",
+   "type": "sign",
+   "target": "r18",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c2",
+   "type": "sign",
+   "target": "r18",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r19:c1",
+   "type": "sign",
+   "target": "r19",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r19:c2",
+   "type": "sign",
+   "target": "r19",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r20:c1",
+   "type": "sign",
+   "target": "r20",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r20:c2",
+   "type": "sign",
+   "target": "r20",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c1",
+   "type": "sign",
+   "target": "r21",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c2",
+   "type": "sign",
+   "target": "r21",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r22:c1",
+   "type": "sign",
+   "target": "r22",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r22:c2",
+   "type": "sign",
+   "target": "r22",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r23:c1",
+   "type": "sign",
+   "target": "r23",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r23:c2",
+   "type": "sign",
+   "target": "r23",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r24:c1",
+   "type": "sign",
+   "target": "r24",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r24:c2",
+   "type": "sign",
+   "target": "r24",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r25:c1",
+   "type": "sign",
+   "target": "r25",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r25:c2",
+   "type": "sign",
+   "target": "r25",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r27:c1",
+   "type": "sign",
+   "target": "r27",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r27:c2",
+   "type": "sign",
+   "target": "r27",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r28:c1",
+   "type": "sign",
+   "target": "r28",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r28:c2",
+   "type": "sign",
+   "target": "r28",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r29:c1",
+   "type": "sign",
+   "target": "r29",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r29:c2",
+   "type": "sign",
+   "target": "r29",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r31:c1",
+   "type": "sign",
+   "target": "r31",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r31:c2",
+   "type": "sign",
+   "target": "r31",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r32:c1",
+   "type": "sign",
+   "target": "r32",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r32:c2",
+   "type": "sign",
+   "target": "r32",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r33:c1",
+   "type": "sign",
+   "target": "r33",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r33:c2",
+   "type": "sign",
+   "target": "r33",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r34:c1",
+   "type": "sign",
+   "target": "r34",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r34:c2",
+   "type": "sign",
+   "target": "r34",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r35:c1",
+   "type": "sign",
+   "target": "r35",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r35:c2",
+   "type": "sign",
+   "target": "r35",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r36:c1",
+   "type": "sign",
+   "target": "r36",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r36:c2",
+   "type": "sign",
+   "target": "r36",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r37:c1",
+   "type": "sign",
+   "target": "r37",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r37:c2",
+   "type": "sign",
+   "target": "r37",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = quarterly_consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-11-30', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  }
+ ]
+}

@@ -1,0 +1,1134 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "file": "20261015551610",
+  "xbrl_file": "0101010-scbs15-tse-scedjpfr-61820-2026-08-31-01-2026-10-15-ixbrl.htm",
+  "reader": "filer inline XBRL",
+  "pdf_page": 8
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "２．中間連結財務諸表及び主な注記   （１）中間連結貸借対照表             &#160;      &#160;     （単位：千円）       &#160;     前連結会計年度  (2026年２月28日)    当中間連結会計期間  (2026年８月31日)      資産の部     &#160;      &#160;       流動資産     &#160;      &#160;       現金及び預金     2,904,477      3,085,656       受取手形、売掛金及び契約資産     528,303      390,383       棚卸資産     29,340      31,776       その他     142,974      197,441       貸倒引当金    △ 12,330     △ 9,188       流動資産合計     3,592,764      3,696,069       固定資産     &#160;      &#160;       有形固定資産     127,799      124,231       無形固定資産     &#160;      &#160;       のれん     376,596      360,684       ソフトウエア     208,900      288,782       ソフトウエア仮勘定     117,387      37,453       その他     2,956      3,069       無形固定資産合計     705,842      689,989       投資その他の資産     &#160;      &#160;       投資有価証券     57,887      58,468       その他     227,787      249,515       貸倒引当金    △ 35,953     △ 46,869       投資その他の資産合計     249,721      261,114       固定資産合計     1,083,364      1,075,335       資産合計     4,676,128      4,771,404       負債の部     &#160;      &#160;       流動負債     &#160;      &#160;       支払手形及び買掛金     98,543      73,654       １年内返済予定の長期借入金     380,765      415,185       １年内償還予定の社債     150,000      135,000       未払法人税等     40,651      11,847       賞与引当金     31,565      24,279       前受金     676,103      740,551       受注損失引当金     250      －      その他     311,901      245,898       流動負債合計     1,689,780      1,646,418       固定負債     &#160;      &#160;       社債     150,000      90,000       長期借入金     828,378      1,128,373       資産除去債務     －     14,422       固定負債合計     978,378      1,232,795       負債合計     2,668,159      2,879,213       純資産の部     &#160;      &#160;       株主資本     &#160;      &#160;       資本金     802,289      802,289       資本剰余金     1,776,235      1,323,291       利益剰余金    △ 571,460     △ 234,691       自己株式    △ 986     △ 986       株主資本合計     2,006,078      1,889,902       その他の包括利益累計額     &#160;      &#160;       その他有価証券評価差額金     1,889      2,286       その他の包括利益累計額合計     1,889      2,286       新株予約権     1      1       純資産合計     2,007,969      1,892,191       負債純資産合計     4,676,128      4,771,404         &#160;       E31901   61820  株式会社メタリアル  MetaReal Corporation     四半期第５号参考様式　[日本基準]（連結）（一般２Ｑ）  Japan GAAP  true  CTE   2026-03-01  2026-08-31  HY  2027-02-28  2025-03-01  2025-08-31  2026-02-28    1  false   false  false         61820    2026-08-31      61820    2026-03-01  2026-08-31      61820    2025-08-31      61820    2025-03-01  2025-08-31      61820    2026-02-28      61820    2025-02-28      61820    2026-10-15      61820    2026-03-01  2026-08-31    jpcrp_cor:ReportableSegmentsMember      61820    2026-03-01  2026-08-31    tse-scedjpfr-61820:AIBusinessReportableSegmentsMember      61820    2026-03-01  2026-08-31    tse-scedjpfr-61820:HTBusinessReportableSegmentsMember      61820    2026-03-01  2026-08-31    tse-scedjpfr-61820:MetaviseBusinessReportableSegmentsMember      61820    2026-03-01  2026-08-31    jpcrp_cor:ReconcilingItemsMember      61820    2025-03-01  2025-08-31    jpcrp_cor:ReportableSegmentsMember      61820    2025-03-01  2025-08-31    tse-scedjpfr-61820:AIBusinessReportableSegmentsMember      61820    2025-03-01  2025-08-31    tse-scedjpfr-61820:HTBusinessReportableSegmentsMember      61820    2025-03-01  2025-08-31    tse-scedjpfr-61820:MetaviseBusinessReportableSegmentsMember      61820    2025-03-01  2025-08-31    jpcrp_cor:ReconcilingItemsMember      61820    2026-03-01  2026-08-31    tse-scedjpfr-61820:AIMVMarketingBusinessReportableSegmentMember      61820    2025-03-01  2025-08-31    tse-scedjpfr-61820:AIMVMarketingBusinessReportableSegmentMember     iso4217:JPY    xbrli:pure",
+  "statement": "interim_consolidated_balance_sheet",
+  "unit_raw": "千円",
+  "unit_scale": 1000,
+  "currency": "JPY"
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "context": "Prior1YearInstant",
+   "period_end": "2026-02-28",
+   "header_raw": "前連結会計年度(2026年２月28日)",
+   "role": null
+  },
+  {
+   "id": "c2",
+   "context": "InterimInstant",
+   "period_end": "2026-08-31",
+   "header_raw": "当中間連結会計期間(2026年８月31日)",
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産の部",
+   "cells": {},
+   "level": 0,
+   "id": "r01",
+   "parent": null,
+   "kind": "section",
+   "path": "資産の部",
+   "label_en": "Assets"
+  },
+  {
+   "label": "流動資産",
+   "cells": {},
+   "level": 1,
+   "id": "r02",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産の部/流動資産",
+   "label_en": "Current assets"
+  },
+  {
+   "label": "現金及び預金",
+   "cells": {
+    "c1": {
+     "text": "2,904,477",
+     "value": 2904477,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,085,656",
+     "value": 3085656,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r03",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/現金及び預金",
+   "label_en": "Cash and deposits"
+  },
+  {
+   "label": "受取手形、売掛金及び契約資産",
+   "cells": {
+    "c1": {
+     "text": "528,303",
+     "value": 528303,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "390,383",
+     "value": 390383,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r04",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+   "label_en": null
+  },
+  {
+   "label": "棚卸資産",
+   "cells": {
+    "c1": {
+     "text": "29,340",
+     "value": 29340,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "31,776",
+     "value": 31776,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r05",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/棚卸資産",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "142,974",
+     "value": 142974,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "197,441",
+     "value": 197441,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r06",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "貸倒引当金",
+   "cells": {
+    "c1": {
+     "text": "△12,330",
+     "value": -12330,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△9,188",
+     "value": -9188,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "level": 2,
+   "id": "r07",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/貸倒引当金",
+   "label_en": "Allowance for doubtful accounts"
+  },
+  {
+   "label": "流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "3,592,764",
+     "value": 3592764,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,696,069",
+     "value": 3696069,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r08",
+   "parent": "r02",
+   "kind": "total",
+   "total_of": "r02",
+   "path": "資産の部/流動資産/流動資産合計",
+   "label_en": "Total current assets"
+  },
+  {
+   "label": "固定資産",
+   "cells": {},
+   "level": 1,
+   "id": "r09",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産の部/固定資産",
+   "label_en": "Non-current assets"
+  },
+  {
+   "label": "有形固定資産",
+   "cells": {
+    "c1": {
+     "text": "127,799",
+     "value": 127799,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "124,231",
+     "value": 124231,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r10",
+   "parent": "r09",
+   "kind": "item",
+   "path": "資産の部/固定資産/有形固定資産",
+   "label_en": "Property, plant and equipment"
+  },
+  {
+   "label": "無形固定資産",
+   "cells": {},
+   "level": 2,
+   "id": "r11",
+   "parent": "r09",
+   "kind": "section",
+   "path": "資産の部/固定資産/無形固定資産",
+   "label_en": "Intangible assets"
+  },
+  {
+   "label": "のれん",
+   "cells": {
+    "c1": {
+     "text": "376,596",
+     "value": 376596,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "360,684",
+     "value": 360684,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r12",
+   "parent": "r11",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/のれん",
+   "label_en": "Goodwill"
+  },
+  {
+   "label": "ソフトウエア",
+   "cells": {
+    "c1": {
+     "text": "208,900",
+     "value": 208900,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "288,782",
+     "value": 288782,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r13",
+   "parent": "r11",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/ソフトウエア",
+   "label_en": "Software"
+  },
+  {
+   "label": "ソフトウエア仮勘定",
+   "cells": {
+    "c1": {
+     "text": "117,387",
+     "value": 117387,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "37,453",
+     "value": 37453,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r14",
+   "parent": "r11",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/ソフトウエア仮勘定",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "2,956",
+     "value": 2956,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,069",
+     "value": 3069,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r15",
+   "parent": "r11",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "無形固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "705,842",
+     "value": 705842,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "689,989",
+     "value": 689989,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r16",
+   "parent": "r11",
+   "kind": "total",
+   "total_of": "r11",
+   "path": "資産の部/固定資産/無形固定資産/無形固定資産合計",
+   "label_en": "Total intangible assets"
+  },
+  {
+   "label": "投資その他の資産",
+   "cells": {},
+   "level": 2,
+   "id": "r17",
+   "parent": "r09",
+   "kind": "section",
+   "path": "資産の部/固定資産/投資その他の資産",
+   "label_en": "Investments and other assets"
+  },
+  {
+   "label": "投資有価証券",
+   "cells": {
+    "c1": {
+     "text": "57,887",
+     "value": 57887,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "58,468",
+     "value": 58468,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r18",
+   "parent": "r17",
+   "kind": "item",
+   "path": "資産の部/固定資産/投資その他の資産/投資有価証券",
+   "label_en": "Investment securities"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "227,787",
+     "value": 227787,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "249,515",
+     "value": 249515,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r19",
+   "parent": "r17",
+   "kind": "item",
+   "path": "資産の部/固定資産/投資その他の資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "貸倒引当金",
+   "cells": {
+    "c1": {
+     "text": "△35,953",
+     "value": -35953,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△46,869",
+     "value": -46869,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "level": 3,
+   "id": "r20",
+   "parent": "r17",
+   "kind": "item",
+   "path": "資産の部/固定資産/投資その他の資産/貸倒引当金",
+   "label_en": "Allowance for doubtful accounts"
+  },
+  {
+   "label": "投資その他の資産合計",
+   "cells": {
+    "c1": {
+     "text": "249,721",
+     "value": 249721,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "261,114",
+     "value": 261114,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r21",
+   "parent": "r17",
+   "kind": "total",
+   "total_of": "r17",
+   "path": "資産の部/固定資産/投資その他の資産/投資その他の資産合計",
+   "label_en": "Total investments and other assets"
+  },
+  {
+   "label": "固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "1,083,364",
+     "value": 1083364,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,075,335",
+     "value": 1075335,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r22",
+   "parent": "r09",
+   "kind": "total",
+   "total_of": "r09",
+   "path": "資産の部/固定資産/固定資産合計",
+   "label_en": "Total non-current assets"
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "4,676,128",
+     "value": 4676128,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,771,404",
+     "value": 4771404,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r23",
+   "parent": "r01",
+   "kind": "total",
+   "total_of": "r01",
+   "path": "資産の部/資産合計",
+   "label_en": "Total assets"
+  },
+  {
+   "label": "負債の部",
+   "cells": {},
+   "level": 0,
+   "id": "r24",
+   "parent": null,
+   "kind": "section",
+   "path": "負債の部",
+   "label_en": "Liabilities"
+  },
+  {
+   "label": "流動負債",
+   "cells": {},
+   "level": 1,
+   "id": "r25",
+   "parent": "r24",
+   "kind": "section",
+   "path": "負債の部/流動負債",
+   "label_en": "Current liabilities"
+  },
+  {
+   "label": "支払手形及び買掛金",
+   "cells": {
+    "c1": {
+     "text": "98,543",
+     "value": 98543,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "73,654",
+     "value": 73654,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r26",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/支払手形及び買掛金",
+   "label_en": "Notes and accounts payable - trade"
+  },
+  {
+   "label": "１年内返済予定の長期借入金",
+   "cells": {
+    "c1": {
+     "text": "380,765",
+     "value": 380765,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "415,185",
+     "value": 415185,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r27",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+   "label_en": "Current portion of long-term borrowings"
+  },
+  {
+   "label": "１年内償還予定の社債",
+   "cells": {
+    "c1": {
+     "text": "150,000",
+     "value": 150000,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "135,000",
+     "value": 135000,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r28",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/1年内償還予定の社債",
+   "label_en": null
+  },
+  {
+   "label": "未払法人税等",
+   "cells": {
+    "c1": {
+     "text": "40,651",
+     "value": 40651,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "11,847",
+     "value": 11847,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r29",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/未払法人税等",
+   "label_en": "Income taxes payable"
+  },
+  {
+   "label": "賞与引当金",
+   "cells": {
+    "c1": {
+     "text": "31,565",
+     "value": 31565,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "24,279",
+     "value": 24279,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r30",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/賞与引当金",
+   "label_en": "Provision for bonuses"
+  },
+  {
+   "label": "前受金",
+   "cells": {
+    "c1": {
+     "text": "676,103",
+     "value": 676103,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "740,551",
+     "value": 740551,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r31",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/前受金",
+   "label_en": null
+  },
+  {
+   "label": "受注損失引当金",
+   "cells": {
+    "c1": {
+     "text": "250",
+     "value": 250,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "－",
+     "value": null,
+     "nil": true,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r32",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/受注損失引当金",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "311,901",
+     "value": 311901,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "245,898",
+     "value": 245898,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r33",
+   "parent": "r25",
+   "kind": "item",
+   "path": "負債の部/流動負債/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "流動負債合計",
+   "cells": {
+    "c1": {
+     "text": "1,689,780",
+     "value": 1689780,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,646,418",
+     "value": 1646418,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r34",
+   "parent": "r25",
+   "kind": "total",
+   "total_of": "r25",
+   "path": "負債の部/流動負債/流動負債合計",
+   "label_en": "Total current liabilities"
+  },
+  {
+   "label": "固定負債",
+   "cells": {},
+   "level": 1,
+   "id": "r35",
+   "parent": "r24",
+   "kind": "section",
+   "path": "負債の部/固定負債",
+   "label_en": "Non-current liabilities"
+  },
+  {
+   "label": "社債",
+   "cells": {
+    "c1": {
+     "text": "150,000",
+     "value": 150000,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "90,000",
+     "value": 90000,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r36",
+   "parent": "r35",
+   "kind": "item",
+   "path": "負債の部/固定負債/社債",
+   "label_en": null
+  },
+  {
+   "label": "長期借入金",
+   "cells": {
+    "c1": {
+     "text": "828,378",
+     "value": 828378,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,128,373",
+     "value": 1128373,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r37",
+   "parent": "r35",
+   "kind": "item",
+   "path": "負債の部/固定負債/長期借入金",
+   "label_en": "Long-term borrowings"
+  },
+  {
+   "label": "資産除去債務",
+   "cells": {
+    "c1": {
+     "text": "－",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "14,422",
+     "value": 14422,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r38",
+   "parent": "r35",
+   "kind": "item",
+   "path": "負債の部/固定負債/資産除去債務",
+   "label_en": "Asset retirement obligations"
+  },
+  {
+   "label": "固定負債合計",
+   "cells": {
+    "c1": {
+     "text": "978,378",
+     "value": 978378,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,232,795",
+     "value": 1232795,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r39",
+   "parent": "r35",
+   "kind": "total",
+   "total_of": "r35",
+   "path": "負債の部/固定負債/固定負債合計",
+   "label_en": "Total non-current liabilities"
+  },
+  {
+   "label": "負債合計",
+   "cells": {
+    "c1": {
+     "text": "2,668,159",
+     "value": 2668159,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,879,213",
+     "value": 2879213,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r40",
+   "parent": "r24",
+   "kind": "total",
+   "total_of": "r24",
+   "path": "負債の部/負債合計",
+   "label_en": "Total liabilities"
+  },
+  {
+   "label": "純資産の部",
+   "cells": {},
+   "level": 0,
+   "id": "r41",
+   "parent": null,
+   "kind": "section",
+   "path": "純資産の部",
+   "label_en": "Net assets"
+  },
+  {
+   "label": "株主資本",
+   "cells": {},
+   "level": 1,
+   "id": "r42",
+   "parent": "r41",
+   "kind": "section",
+   "path": "純資産の部/株主資本",
+   "label_en": "Shareholders' equity"
+  },
+  {
+   "label": "資本金",
+   "cells": {
+    "c1": {
+     "text": "802,289",
+     "value": 802289,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "802,289",
+     "value": 802289,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r43",
+   "parent": "r42",
+   "kind": "item",
+   "path": "純資産の部/株主資本/資本金",
+   "label_en": "Share capital"
+  },
+  {
+   "label": "資本剰余金",
+   "cells": {
+    "c1": {
+     "text": "1,776,235",
+     "value": 1776235,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,323,291",
+     "value": 1323291,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r44",
+   "parent": "r42",
+   "kind": "item",
+   "path": "純資産の部/株主資本/資本剰余金",
+   "label_en": "Capital surplus"
+  },
+  {
+   "label": "利益剰余金",
+   "cells": {
+    "c1": {
+     "text": "△571,460",
+     "value": -571460,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△234,691",
+     "value": -234691,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "level": 2,
+   "id": "r45",
+   "parent": "r42",
+   "kind": "item",
+   "path": "純資産の部/株主資本/利益剰余金",
+   "label_en": "Retained earnings"
+  },
+  {
+   "label": "自己株式",
+   "cells": {
+    "c1": {
+     "text": "△986",
+     "value": -986,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△986",
+     "value": -986,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "level": 2,
+   "id": "r46",
+   "parent": "r42",
+   "kind": "item",
+   "path": "純資産の部/株主資本/自己株式",
+   "label_en": "Treasury shares"
+  },
+  {
+   "label": "株主資本合計",
+   "cells": {
+    "c1": {
+     "text": "2,006,078",
+     "value": 2006078,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,889,902",
+     "value": 1889902,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r47",
+   "parent": "r42",
+   "kind": "total",
+   "total_of": "r42",
+   "path": "純資産の部/株主資本/株主資本合計",
+   "label_en": "Total shareholders' equity"
+  },
+  {
+   "label": "その他の包括利益累計額",
+   "cells": {},
+   "level": 1,
+   "id": "r48",
+   "parent": "r41",
+   "kind": "section",
+   "path": "純資産の部/その他の包括利益累計額",
+   "label_en": "Accumulated other comprehensive income"
+  },
+  {
+   "label": "その他有価証券評価差額金",
+   "cells": {
+    "c1": {
+     "text": "1,889",
+     "value": 1889,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,286",
+     "value": 2286,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r49",
+   "parent": "r48",
+   "kind": "item",
+   "path": "純資産の部/その他の包括利益累計額/その他有価証券評価差額金",
+   "label_en": "Valuation difference on available-for-sale securities"
+  },
+  {
+   "label": "その他の包括利益累計額合計",
+   "cells": {
+    "c1": {
+     "text": "1,889",
+     "value": 1889,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,286",
+     "value": 2286,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r50",
+   "parent": "r48",
+   "kind": "total",
+   "total_of": "r48",
+   "path": "純資産の部/その他の包括利益累計額/その他の包括利益累計額合計",
+   "label_en": "Total accumulated other comprehensive income"
+  },
+  {
+   "label": "新株予約権",
+   "cells": {
+    "c1": {
+     "text": "1",
+     "value": 1,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1",
+     "value": 1,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r51",
+   "parent": "r41",
+   "kind": "item",
+   "path": "純資産の部/新株予約権",
+   "label_en": null
+  },
+  {
+   "label": "純資産合計",
+   "cells": {
+    "c1": {
+     "text": "2,007,969",
+     "value": 2007969,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,892,191",
+     "value": 1892191,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r52",
+   "parent": "r41",
+   "kind": "total",
+   "total_of": "r41",
+   "path": "純資産の部/純資産合計",
+   "label_en": "Total net assets"
+  },
+  {
+   "label": "負債純資産合計",
+   "cells": {
+    "c1": {
+     "text": "4,676,128",
+     "value": 4676128,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,771,404",
+     "value": 4771404,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 0,
+   "id": "r53",
+   "parent": null,
+   "kind": "grand_total",
+   "sum_of": [
+    "r40",
+    "r52"
+   ],
+   "path": "負債純資産合計",
+   "label_en": "Total liabilities and net assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "indentation",
+ "provenance": {
+  "status": "answer key for TDnet document 20261015551610, PDF page 8",
+  "method": "values, signs and columns from the filer's inline XBRL (benchmark/xbrl_key.py); the PDF text only locates the page that prints each row",
+  "independence": "made by no reader and by no model"
+ }
+}

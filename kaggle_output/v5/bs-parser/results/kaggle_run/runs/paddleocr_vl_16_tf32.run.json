@@ -1,0 +1,111 @@
+{
+ "seconds_total": 90.1,
+ "seconds_per_page": 30.04,
+ "peak_gpu_mib": 714,
+ "peak_used_mib": 4584,
+ "used_at_start_mib": 3870,
+ "idle_before_reader_mib": 0,
+ "gpu": "Tesla T4, Tesla T4",
+ "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+ "dtype": "torch.float32",
+ "load_seconds": 23.0,
+ "generations": [
+  {
+   "prompt": "OCR:",
+   "input_tokens": 193,
+   "new_tokens": 41,
+   "max_new_tokens": 512,
+   "seconds": 3.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     10,
+     72
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 481,
+   "new_tokens": 418,
+   "max_new_tokens": 4096,
+   "seconds": 11.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     36,
+     52
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 80,
+   "max_new_tokens": 512,
+   "seconds": 3.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1223,
+   "max_new_tokens": 4096,
+   "seconds": 32.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 178,
+   "new_tokens": 137,
+   "max_new_tokens": 512,
+   "seconds": 3.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     10,
+     66
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1069,
+   "new_tokens": 1392,
+   "max_new_tokens": 4096,
+   "seconds": 36.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     64,
+     66
+    ]
+   ]
+  }
+ ],
+ "min_pixels": 112896,
+ "max_pixels": 1003520,
+ "max_seconds_per_call": 900,
+ "checkpoint_generation_use_cache": false,
+ "torch_max_allocated_mib": 3819,
+ "torch": "2.11.0+cu128",
+ "transformers": "5.16.1"
+}

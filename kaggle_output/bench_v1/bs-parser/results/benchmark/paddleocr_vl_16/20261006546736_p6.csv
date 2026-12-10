@@ -1,0 +1,36 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-11-30,value_2026-08-31
+r01,,section,,資産の部,資産の部,Assets,百万円,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,百万円,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,百万円,1591,982
+r04,,item,r02,資産の部/流動資産/売掛金及び契約資産,売掛金及び契約資産,,百万円,620,668
+r05,,item,r02,資産の部/流動資産/仕掛品,仕掛品,Work in process,百万円,110,14
+r06,,item,r02,資産の部/流動資産/貯蔵品,貯蔵品,,百万円,1,0
+r07,,item,r02,資産の部/流動資産/前払費用,前払費用,Prepaid expenses,百万円,68,111
+r08,,item,r02,資産の部/流動資産/未収還付法人税等,未収還付法人税等,,百万円,3,
+r09,,item,r02,資産の部/流動資産/その他,その他,Other,百万円,0,0
+r10,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-4,-4
+r11,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,百万円,2391,1773
+r12,,section,r01,資産の部/固定資産,固定資産,Non-current assets,百万円,,
+r13,,section,r12,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",百万円,,
+r14,,item,r13,資産の部/固定資産/有形固定資産/建物,建物,,百万円,196,196
+r15,,adjustment,r14,資産の部/固定資産/有形固定資産/建物/減価償却累計額,減価償却累計額,Accumulated depreciation,百万円,-157,-163
+r16,,net,r14,資産の部/固定資産/有形固定資産/建物/建物(純額),建物（純額）,,百万円,38,33
+r17,,item,r13,資産の部/固定資産/有形固定資産/工具、器具及び備品,工具、器具及び備品,"Tools, furniture and fixtures",百万円,285,309
+r18,,adjustment,r17,資産の部/固定資産/有形固定資産/工具、器具及び備品/減価償却累計額,減価償却累計額,Accumulated depreciation,百万円,-219,-226
+r19,,net,r17,資産の部/固定資産/有形固定資産/工具、器具及び備品/工具、器具及び備品(純額),工具、器具及び備品（純額）,"Tools, furniture and fixtures, net",百万円,65,82
+r20,,total,r13,資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",百万円,104,115
+r21,,section,r12,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,百万円,,
+r22,,item,r21,資産の部/固定資産/無形固定資産/商標権,商標権,,百万円,4,3
+r23,,item,r21,資産の部/固定資産/無形固定資産/ソフトウェア,ソフトウェア,Software,百万円,47,33
+r24,,item,r21,資産の部/固定資産/無形固定資産/ソフトウェア仮勘定,ソフトウェア仮勘定,,百万円,,9
+r25,,item,r21,資産の部/固定資産/無形固定資産/その他,その他,Other,百万円,0,0
+r26,,total,r21,資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,百万円,52,47
+r27,,section,r12,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,百万円,,
+r28,,item,r27,資産の部/固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,百万円,69,78
+r29,,item,r27,資産の部/固定資産/投資その他の資産/関係会社株式,関係会社株式,Shares of subsidiaries and associates,百万円,4,4
+r30,,item,r27,資産の部/固定資産/投資その他の資産/敷金,敷金,,百万円,84,103
+r31,,item,r27,資産の部/固定資産/投資その他の資産/繰延税金資産,繰延税金資産,Deferred tax assets,百万円,79,24
+r32,,item,r27,資産の部/固定資産/投資その他の資産/その他,その他,Other,百万円,15,13
+r33,,total,r27,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,254,224
+r34,,total,r12,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,百万円,411,387
+r35,,total,r01,資産の部/資産合計,資産合計,Total assets,百万円,2802,2161

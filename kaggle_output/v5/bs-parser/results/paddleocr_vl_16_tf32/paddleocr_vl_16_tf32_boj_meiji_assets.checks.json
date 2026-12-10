@@ -1,0 +1,499 @@
+{
+ "rounding": {
+  "mode_used": "exact",
+  "inferred": "exact",
+  "log_likelihood": {
+   "exact": -0.24,
+   "truncate": -5.21,
+   "round": -1.63
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 12
+  },
+  "sign": {},
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 27,
+  "in_some_check": 22,
+  "ratio": 0.815,
+  "uncovered": [
+   {
+    "row": "r02",
+    "column": "c4",
+    "label": "1. 地 金"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "2. 現 金"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "2. 現 金"
+   },
+   {
+    "row": "r04",
+    "column": "c3",
+    "label": "2. 現 金"
+   },
+   {
+    "row": "r04",
+    "column": "c4",
+    "label": "2. 現 金"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered:r05:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r05",
+   "terms": [
+    "r06"
+   ],
+   "explain": "3. 国庫金·官金 = (1)国庫貸付金",
+   "cells": [
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ]
+   ],
+   "printed": 0,
+   "sum": 0,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r05:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r05",
+   "terms": [
+    "r06"
+   ],
+   "explain": "3. 国庫金·官金 = (1)国庫貸付金",
+   "cells": [
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ]
+   ],
+   "printed": 3997,
+   "sum": 3997,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r05:c3",
+   "type": "discovered",
+   "column": "c3",
+   "target": "r05",
+   "terms": [
+    "r06"
+   ],
+   "explain": "3. 国庫金·官金 = (1)国庫貸付金",
+   "cells": [
+    [
+     "r05",
+     "c3"
+    ],
+    [
+     "r06",
+     "c3"
+    ]
+   ],
+   "printed": 0,
+   "sum": 0,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r05:c4",
+   "type": "discovered",
+   "column": "c4",
+   "target": "r05",
+   "terms": [
+    "r06"
+   ],
+   "explain": "3. 国庫金·官金 = (1)国庫貸付金",
+   "cells": [
+    [
+     "r05",
+     "c4"
+    ],
+    [
+     "r06",
+     "c4"
+    ]
+   ],
+   "printed": 11404,
+   "sum": 11404,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r10:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r10",
+   "terms": [
+    "r11",
+    "r12"
+   ],
+   "explain": "4. 政府貸出 = (1)政府貸付金 + (2)政府法定貸上金",
+   "cells": [
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ]
+   ],
+   "printed": 0,
+   "sum": 0,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r10:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r10",
+   "terms": [
+    "r11",
+    "r12"
+   ],
+   "explain": "4. 政府貸出 = (1)政府貸付金 + (2)政府法定貸上金",
+   "cells": [
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ]
+   ],
+   "printed": 1020,
+   "sum": 1020,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r10:c3",
+   "type": "discovered",
+   "column": "c3",
+   "target": "r10",
+   "terms": [
+    "r11",
+    "r12"
+   ],
+   "explain": "4. 政府貸出 = (1)政府貸付金 + (2)政府法定貸上金",
+   "cells": [
+    [
+     "r10",
+     "c3"
+    ],
+    [
+     "r11",
+     "c3"
+    ],
+    [
+     "r12",
+     "c3"
+    ]
+   ],
+   "printed": 0,
+   "sum": 0,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r10:c4",
+   "type": "discovered",
+   "column": "c4",
+   "target": "r10",
+   "terms": [
+    "r11",
+    "r12"
+   ],
+   "explain": "4. 政府貸出 = (1)政府貸付金 + (2)政府法定貸上金",
+   "cells": [
+    [
+     "r10",
+     "c4"
+    ],
+    [
+     "r11",
+     "c4"
+    ],
+    [
+     "r12",
+     "c4"
+    ]
+   ],
+   "printed": 1000,
+   "sum": 1000,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r13:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r13",
+   "terms": [
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "5. 民間貸出 = (1)定 期 貸 + (2)当 座 貸 + (3)割 引 手 形",
+   "cells": [
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ]
+   ],
+   "printed": 477,
+   "sum": 477,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r13:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r13",
+   "terms": [
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "5. 民間貸出 = (1)定 期 貸 + (2)当 座 貸 + (3)割 引 手 形",
+   "cells": [
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ]
+   ],
+   "printed": 1248,
+   "sum": 1248,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r13:c3",
+   "type": "discovered",
+   "column": "c3",
+   "target": "r13",
+   "terms": [
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "5. 民間貸出 = (1)定 期 貸 + (2)当 座 貸 + (3)割 引 手 形",
+   "cells": [
+    [
+     "r13",
+     "c3"
+    ],
+    [
+     "r14",
+     "c3"
+    ],
+    [
+     "r15",
+     "c3"
+    ],
+    [
+     "r16",
+     "c3"
+    ]
+   ],
+   "printed": 3404,
+   "sum": 3404,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r13:c4",
+   "type": "discovered",
+   "column": "c4",
+   "target": "r13",
+   "terms": [
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "5. 民間貸出 = (1)定 期 貸 + (2)当 座 貸 + (3)割 引 手 形",
+   "cells": [
+    [
+     "r13",
+     "c4"
+    ],
+    [
+     "r14",
+     "c4"
+    ],
+    [
+     "r15",
+     "c4"
+    ],
+    [
+     "r16",
+     "c4"
+    ]
+   ],
+   "printed": 3933,
+   "sum": 3933,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "fail",
+   "explain": "unit = None"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['1882-12-31', '1883-12-31', '1884-12-31', '1885-12-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section (資 座) has no total on this page"
+  }
+ ]
+}

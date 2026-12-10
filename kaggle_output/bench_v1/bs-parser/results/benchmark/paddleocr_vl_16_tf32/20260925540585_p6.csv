@@ -1,0 +1,22 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28
+r01,,item,,資産の部流動資産,資産の部 流動資産,,百万円,23467
+r02,,item,,現金及び預金,現金及び預金,Cash and deposits,百万円,276797
+r03,,item,,受取手形、売掛金及び契約資産,受取手形、売掛金及び契約資産,,百万円,65902
+r04,,item,,電子記録償権,電子記録償権,,百万円,112036
+r05,,item,,商品及び製品,商品及び製品,Merchandise and finished goods,百万円,9235
+r06,,item,,仕掛品,仕掛品,Work in process,百万円,7860
+r07,,item,,原材料及び貯蔵品,原材料及び貯蔵品,Raw materials and supplies,百万円,27731
+r08,,item,,その他,その他,Other,百万円,-1091
+r09,,item,,貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,521939
+r10,,grand_total,,流動資産合計,流動資産合計,Total current assets,百万円,541656
+r11,,section,,固定資産,固定資産,Non-current assets,百万円,
+r12,,item,r11,固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",百万円,80598
+r13,,item,r11,固定資産/無形固定資産,無形固定資産,Intangible assets,百万円,7093
+r14,,section,r11,固定資産/投資その他の資産,投資その他の資産,Investments and other assets,百万円,
+r15,,item,r14,固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,百万円,321926
+r16,,item,r14,固定資産/投資その他の資産/その他,その他,Other,百万円,69971
+r17,,item,r14,固定資産/投資その他の資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-364
+r18,,total,r14,固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,391533
+r19,,total,r11,固定資産/固定資産合計,固定資産合計,Total non-current assets,百万円,479224
+r20,,grand_total,,資産合計,資産合計,Total assets,百万円,1001164
+r21,,item,,,,,百万円,1008223

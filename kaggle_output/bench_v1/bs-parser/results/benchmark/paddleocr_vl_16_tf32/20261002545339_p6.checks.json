@@ -1,0 +1,255 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 4
+  },
+  "sign": {
+   "pass": 2
+  },
+  "header": {
+   "pass": 4,
+   "fail": 1
+  },
+  "structure": {
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 18,
+  "in_some_check": 8,
+  "ratio": 0.444,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "純資産の部 株主資本 資本金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "純資産の部 株主資本 資本金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "資本剰余金"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "資本剰余金"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "利益剰余金"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "利益剰余金"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "自己株式"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "自己株式"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "負債純資産合計"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "負債純資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered:r06:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r06",
+   "terms": [
+    "r07"
+   ],
+   "explain": "評価・換算差額等 その他有価証券評価差額金 = 評価・換算差額等合計",
+   "cells": [
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ]
+   ],
+   "printed": 127,
+   "sum": 127,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r06:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r06",
+   "terms": [
+    "r07"
+   ],
+   "explain": "評価・換算差額等 その他有価証券評価差額金 = 評価・換算差額等合計",
+   "cells": [
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ]
+   ],
+   "printed": 152,
+   "sum": 152,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r08:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r08",
+   "terms": [
+    "r05",
+    "r06"
+   ],
+   "explain": "純資産合計 = 株主資本合計 + 評価・換算差額等 その他有価証券評価差額金",
+   "cells": [
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ]
+   ],
+   "printed": 14058,
+   "sum": 14058,
+   "gap": 0,
+   "p": 0.75,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r08:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r08",
+   "terms": [
+    "r05",
+    "r06"
+   ],
+   "explain": "純資産合計 = 株主資本合計 + 評価・換算差額等 その他有価証券評価差額金",
+   "cells": [
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ]
+   ],
+   "printed": 14237,
+   "sum": 14237,
+   "gap": 0,
+   "p": 0.75,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c1",
+   "type": "sign",
+   "target": "r04",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c2",
+   "type": "sign",
+   "target": "r04",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-20', '2026-11-30']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:hierarchy",
+   "status": "warn",
+   "explain": "1 totals are printed above their parts, but the reader kept no indentation: the row hierarchy is not checked"
+  }
+ ]
+}

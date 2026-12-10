@@ -1,0 +1,25 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28,value_2026-08-31
+r01,0,section,,負債の部,負債の部,Liabilities,千円,,
+r02,1,section,r01,負債の部/流動負債,流動負債,Current liabilities,千円,,
+r03,2,item,r02,負債の部/流動負債/買掛金,買掛金,Accounts payable - trade,千円,1587676,1787272
+r04,2,item,r02,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,千円,1066609,1519006
+r05,2,item,r02,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,千円,569292,618583
+r06,2,item,r02,負債の部/流動負債/その他,その他,Other,千円,4048195,3744524
+r07,2,total,r02,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,千円,7271773,7669387
+r08,1,section,r01,負債の部/固定負債,固定負債,Non-current liabilities,千円,,
+r09,2,item,r08,負債の部/固定負債/資産除去債務,資産除去債務,Asset retirement obligations,千円,1763396,1793952
+r10,2,item,r08,負債の部/固定負債/その他,その他,Other,千円,281005,347680
+r11,2,total,r08,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,千円,2044402,2141633
+r12,1,total,r01,負債の部/負債合計,負債合計,Total liabilities,千円,9316175,9811021
+r13,0,section,,純資産の部,純資産の部,Net assets,千円,,
+r14,1,section,r13,純資産の部/株主資本,株主資本,Shareholders' equity,千円,,
+r15,2,item,r14,純資産の部/株主資本/資本金,資本金,Share capital,千円,1625363,1625363
+r16,2,item,r14,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,千円,1701684,1701680
+r17,2,item,r14,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,千円,27576929,29276248
+r18,2,item,r14,純資産の部/株主資本/自己株式,自己株式,Treasury shares,千円,-6179764,-6142428
+r19,2,total,r14,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,千円,24724213,26460863
+r20,1,section,r13,純資産の部/評価・換算差額等,評価・換算差額等,,千円,,
+r21,2,item,r20,純資産の部/評価・換算差額等/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,千円,148636,186604
+r22,2,total,r20,純資産の部/評価・換算差額等/評価・換算差額等合計,評価・換算差額等合計,,千円,148636,186604
+r23,1,total,r13,純資産の部/純資産合計,純資産合計,Total net assets,千円,24872849,26647468
+r24,0,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,千円,34189025,36458489

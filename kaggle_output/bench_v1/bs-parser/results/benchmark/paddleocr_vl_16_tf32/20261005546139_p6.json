@@ -1,0 +1,538 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "（1）四半期連結貸借対照表",
+  "statement": "quarterly_consolidated_balance_sheet",
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "2. 四半期連結財務諸表および主な注記 前連結会計年度 （2025年11月30日）",
+   "header_path": [
+    "2. 四半期連結財務諸表および主な注記",
+    "前連結会計年度 （2025年11月30日）"
+   ],
+   "period_end": "2025-11-30",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "2. 四半期連結財務諸表および主な注記 当第3四半期連結会計期間 （2026年8月31日）",
+   "header_path": [
+    "2. 四半期連結財務諸表および主な注記",
+    "当第3四半期連結会計期間 （2026年8月31日）"
+   ],
+   "period_end": "2026-08-31",
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "（単位：百万円）",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "(単位:百万円)",
+   "label_en": null
+  },
+  {
+   "label": "資産の部 流動資産 現金及び預金 受取手形及び売掛金 有価証券 商品及び製品 仕掛品 原材料及び貯蔵品 その他 貸倒引当金 流動資産合計",
+   "cells": {},
+   "id": "r02",
+   "kind": "section",
+   "parent": "r01",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計",
+   "label_en": null
+  },
+  {
+   "label": "固定資産 有形固定資産 建物及び構築物",
+   "cells": {
+    "c1": {
+     "text": "170,414",
+     "value": 170414,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "174,407",
+     "value": 174407,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/固定資産有形固定資産建物及び構築物",
+   "label_en": null
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△104,155",
+     "value": -104155,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△108,787",
+     "value": -108787,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "建物及び構築物（純額）",
+   "cells": {
+    "c1": {
+     "text": "66,259",
+     "value": 66259,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "65,619",
+     "value": 65619,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/建物及び構築物(純額)",
+   "label_en": "Buildings and structures, net"
+  },
+  {
+   "label": "機械装置及び運搬具",
+   "cells": {
+    "c1": {
+     "text": "161,197",
+     "value": 161197,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "168,103",
+     "value": 168103,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/機械装置及び運搬具",
+   "label_en": "Machinery, equipment and vehicles"
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△120,417",
+     "value": -120417,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△126,982",
+     "value": -126982,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r07",
+   "kind": "adjustment",
+   "parent": "r06",
+   "adjusts": "r06",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/機械装置及び運搬具/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "機械装置及び運搬具（純額）",
+   "cells": {
+    "c1": {
+     "text": "40,779",
+     "value": 40779,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "41,120",
+     "value": 41120,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "net",
+   "parent": "r06",
+   "net_of": "r06",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/機械装置及び運搬具/機械装置及び運搬具(純額)",
+   "label_en": "Machinery, equipment and vehicles, net"
+  },
+  {
+   "label": "土地",
+   "cells": {
+    "c1": {
+     "text": "29,001",
+     "value": 29001,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "29,346",
+     "value": 29346,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/土地",
+   "label_en": "Land"
+  },
+  {
+   "label": "建設仮勘定",
+   "cells": {
+    "c1": {
+     "text": "5,400",
+     "value": 5400,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6,778",
+     "value": 6778,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/建設仮勘定",
+   "label_en": "Construction in progress"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "21,235",
+     "value": 21235,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "22,609",
+     "value": 22609,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△14,721",
+     "value": -14721,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△15,341",
+     "value": -15341,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r12",
+   "kind": "adjustment",
+   "parent": "r11",
+   "adjusts": "r11",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/その他/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "その他（純額）",
+   "cells": {
+    "c1": {
+     "text": "6,513",
+     "value": 6513,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "7,268",
+     "value": 7268,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "net",
+   "parent": "r11",
+   "net_of": "r11",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/その他/その他(純額)",
+   "label_en": "Other, net"
+  },
+  {
+   "label": "有形固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "147,954",
+     "value": 147954,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "150,133",
+     "value": 150133,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "total",
+   "parent": "r02",
+   "total_of": "r02",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金有価証券商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計/有形固定資産合計",
+   "label_en": "Total property, plant and equipment"
+  },
+  {
+   "label": "無形固定資産 のれん",
+   "cells": {
+    "c1": {
+     "text": "73",
+     "value": 73,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "67",
+     "value": 67,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/無形固定資産のれん",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "17,598",
+     "value": 17598,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "16,122",
+     "value": 16122,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "無形固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "17,672",
+     "value": 17672,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "16,190",
+     "value": 16190,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "total",
+   "parent": "r01",
+   "total_of": "r01",
+   "path": "(単位:百万円)/無形固定資産合計",
+   "label_en": "Total intangible assets"
+  },
+  {
+   "label": "投資その他の資産 投資有価証券",
+   "cells": {
+    "c1": {
+     "text": "55,571",
+     "value": 55571,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "60,545",
+     "value": 60545,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "item",
+   "parent": null,
+   "path": "投資その他の資産投資有価証券",
+   "label_en": null
+  },
+  {
+   "label": "退職給付に係る資産 その他",
+   "cells": {
+    "c1": {
+     "text": "46,434",
+     "value": 46434,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "47,070",
+     "value": 47070,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "item",
+   "parent": null,
+   "path": "退職給付に係る資産その他",
+   "label_en": null
+  },
+  {
+   "label": "貸倒引当金",
+   "cells": {
+    "c1": {
+     "text": "9,620",
+     "value": 9620,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "8,525",
+     "value": 8525,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": null,
+   "path": "貸倒引当金",
+   "label_en": "Allowance for doubtful accounts"
+  },
+  {
+   "label": "投資その他の資産合計",
+   "cells": {
+    "c1": {
+     "text": "111,538",
+     "value": 111538,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "116,053",
+     "value": 116053,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [
+    "r17"
+   ],
+   "path": "投資その他の資産合計",
+   "label_en": "Total investments and other assets"
+  },
+  {
+   "label": "固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "277,166",
+     "value": 277166,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "282,377",
+     "value": 282377,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "固定資産合計",
+   "label_en": "Total non-current assets"
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "480,531",
+     "value": 480531,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "482,807",
+     "value": 482807,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [
+  "table row 2: label '（単位：百万円）' found in a number column; its 0 numbers re-aligned from the first number column",
+  "total '有形固定資産合計' closes section '資産の部 流動資産 現金及び預金 受取手形及び売掛金 有価証券 商品及び製品 仕掛品 原材料及び貯蔵品 その他 貸倒引当金 流動資産合計'",
+  "total '無形固定資産合計' closes section '（単位：百万円）'"
+ ],
+ "structure_from": "labels"
+}

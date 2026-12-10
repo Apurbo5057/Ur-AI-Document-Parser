@@ -1,0 +1,603 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -195.02,
+   "truncate": -10.36,
+   "round": -53.38
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 12
+  },
+  "sign": {
+   "pass": 2
+  },
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 54,
+  "in_some_check": 54,
+  "ratio": 1.0,
+  "uncovered": []
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered:r19:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r19",
+   "terms": [
+    "r15",
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "explain": "株主資本合計 = 純資産の部 株主資本 資本金 + 資本剩余金 + 利益剩余金 + 自己株式",
+   "cells": [
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ]
+   ],
+   "printed": 281010,
+   "sum": 281009,
+   "gap": 1,
+   "p": 0.4583,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r19:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r19",
+   "terms": [
+    "r15",
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "explain": "株主資本合計 = 純資産の部 株主資本 資本金 + 資本剩余金 + 利益剩余金 + 自己株式",
+   "cells": [
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r18",
+     "c2"
+    ]
+   ],
+   "printed": 298413,
+   "sum": 298412,
+   "gap": 1,
+   "p": 0.4583,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r24:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r24",
+   "terms": [
+    "r20",
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "explain": "その他の包括利益累計額合計 = その他の包括利益累計額 その他有価証券評価差額金 + 線延ヘッジ損益 + 為替換算調整勘定 + 退職給付に係る調整累計額",
+   "cells": [
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ]
+   ],
+   "printed": 215252,
+   "sum": 215251,
+   "gap": 1,
+   "p": 0.4583,
+   "allowed": [
+    0,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r24:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r24",
+   "terms": [
+    "r20",
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "explain": "その他の包括利益累計額合計 = その他の包括利益累計額 その他有価証券評価差額金 + 線延ヘッジ損益 + 為替換算調整勘定 + 退職給付に係る調整累計額",
+   "cells": [
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ]
+   ],
+   "printed": 202589,
+   "sum": 202588,
+   "gap": 1,
+   "p": 0.4583,
+   "allowed": [
+    0,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r26:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r26",
+   "terms": [
+    "r19",
+    "r24",
+    "r25"
+   ],
+   "explain": "純資産合計 = 株主資本合計 + その他の包括利益累計額合計 + 非支配株主持分",
+   "cells": [
+    [
+     "r26",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ]
+   ],
+   "printed": 517680,
+   "sum": 517679,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r26:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r26",
+   "terms": [
+    "r19",
+    "r24",
+    "r25"
+   ],
+   "explain": "純資産合計 = 株主資本合計 + その他の包括利益累計額合計 + 非支配株主持分",
+   "cells": [
+    [
+     "r26",
+     "c2"
+    ],
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ]
+   ],
+   "printed": 523487,
+   "sum": 523486,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r27:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r27",
+   "terms": [
+    "r14",
+    "r26"
+   ],
+   "explain": "負債純資産合計 = 負債合計 + 純資産合計",
+   "cells": [
+    [
+     "r27",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r26",
+     "c1"
+    ]
+   ],
+   "printed": 1001164,
+   "sum": 1001164,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r27:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r27",
+   "terms": [
+    "r14",
+    "r26"
+   ],
+   "explain": "負債純資産合計 = 負債合計 + 純資産合計",
+   "cells": [
+    [
+     "r27",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r26",
+     "c2"
+    ]
+   ],
+   "printed": 1008223,
+   "sum": 1008222,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r13:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r13",
+   "terms": [
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "explain": "固定負債合計 = 固定負債 長期借入金 + 線延税金負債 + 役員退職慰労引当金 + 退職給付に係る負債 + その他",
+   "cells": [
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ]
+   ],
+   "printed": 144494,
+   "sum": 144491,
+   "gap": 3,
+   "p": 0.2167,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r13:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r13",
+   "terms": [
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "explain": "固定負債合計 = 固定負債 長期借入金 + 線延税金負債 + 役員退職慰労引当金 + 退職給付に係る負債 + その他",
+   "cells": [
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ]
+   ],
+   "printed": 135842,
+   "sum": 135841,
+   "gap": 1,
+   "p": 0.2167,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r07:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r07",
+   "terms": [
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06"
+   ],
+   "explain": "流動負債合計 = 負債の部 流動負債 支払手形及び買掛金 + 電子記録債務 + 短期借入金 + 未払法人税等 + 賞与引当金 + その他",
+   "cells": [
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r01",
+     "c1"
+    ],
+    [
+     "r02",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ]
+   ],
+   "printed": 338989,
+   "sum": 338986,
+   "gap": 3,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r07:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r07",
+   "terms": [
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06"
+   ],
+   "explain": "流動負債合計 = 負債の部 流動負債 支払手形及び買掛金 + 電子記録債務 + 短期借入金 + 未払法人税等 + 賞与引当金 + その他",
+   "cells": [
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r01",
+     "c2"
+    ],
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ]
+   ],
+   "printed": 348893,
+   "sum": 348890,
+   "gap": 3,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c1",
+   "type": "sign",
+   "target": "r18",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c2",
+   "type": "sign",
+   "target": "r18",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2027-02-28', '2027-02-28']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

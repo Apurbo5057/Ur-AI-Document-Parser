@@ -1,0 +1,3 @@
+pdfplumber>=0.11      # reader A (MIT); brings pypdfium2 + Pillow
+apted>=1.0.3          # TEDS only
+pytest>=8             # tests only

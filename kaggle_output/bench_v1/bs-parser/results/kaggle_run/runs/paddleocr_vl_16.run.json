@@ -1,0 +1,16 @@
+{
+ "seconds_total": 1718.2,
+ "seconds_per_page": 29.62,
+ "peak_gpu_mib": 0,
+ "peak_used_mib": 13138,
+ "used_at_start_mib": 13138,
+ "idle_before_reader_mib": 0,
+ "gpu": "Tesla T4, Tesla T4",
+ "pipeline_version": "v1.6",
+ "setup_seconds_incl_download_and_warmup": 56.5,
+ "device": "gpu:0",
+ "paddle": "3.2.1",
+ "paddleocr": "3.7.0",
+ "paddle_cuda": "12.6",
+ "paddle_max_allocated_mib": 8121
+}

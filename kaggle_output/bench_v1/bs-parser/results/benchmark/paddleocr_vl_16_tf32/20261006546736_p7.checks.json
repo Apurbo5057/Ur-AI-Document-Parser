@@ -1,0 +1,159 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {},
+  "sign": {
+   "fail": 1
+  },
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {
+   "fail": 1,
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 15,
+  "in_some_check": 0,
+  "ratio": 0.0,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 未払費用 未払法人税等 未払消費税等 契約負債 預り金 リース債務 賞与引当金 受注損失引当金 その他 流動負債合計"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 未払費用 未払法人税等 未払消費税等 契約負債 預り金 リース債務 賞与引当金 受注損失引当金 その他 流動負債合計"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "固定負債 長期借入金 資産除去債務 退職給付引当金 リース債務 長期未払金 固定負債合計"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "固定負債 長期借入金 資産除去債務 退職給付引当金 リース債務 長期未払金 固定負債合計"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "負債合計"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "負債合計"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "評価・換算差額等 その他有価証券評価差額金"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "評価・換算差額等 その他有価証券評価差額金"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "評価・換算差額等合計"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "評価・換算差額等合計"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "純資産合計"
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": "純資産合計"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "負債純資産合計"
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": "負債純資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r04",
+   "column": "c2",
+   "label": "純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計",
+   "text": "30 183 634"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sign:r04:c2",
+   "type": "sign",
+   "target": "r04",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-31', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:cells:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計: no value or '－' in ['c1']"
+  },
+  {
+   "id": "structure:open:r09",
+   "status": "warn",
+   "target": "r09",
+   "explain": "section △0 △0 1,854 2,802 has no total on this page"
+  }
+ ]
+}

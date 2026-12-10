@@ -1,0 +1,352 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "sign": {
+   "pass": 4
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 34,
+  "in_some_check": 20,
+  "ratio": 0.588,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産 現金及び現金同等物"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "資産の部 流動資産 現金及び現金同等物"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "営業債権及びその他の債権"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "営業債権及びその他の債権"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "その他の金融資産"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "その他の金融資産"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "未取法人所得税"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "未取法人所得税"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "棚卸資産"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "棚卸資産"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "その他の流動資産"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "その他の流動資産"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "流動資産合計"
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": "流動資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r18",
+   "column": "c1",
+   "label": "資産合計",
+   "text": "2,919,765"
+  },
+  {
+   "row": "r18",
+   "column": "c2",
+   "label": "資産合計",
+   "text": "3,107,621"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r17:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r17",
+   "terms": [
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ]
+   ],
+   "printed": 1353300,
+   "sum": 1353300,
+   "gap": 0,
+   "p": 0.4529,
+   "allowed": [
+    -4,
+    7
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r17:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r17",
+   "terms": [
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ]
+   ],
+   "printed": 832723,
+   "sum": 832723,
+   "gap": 0,
+   "p": 0.4529,
+   "allowed": [
+    -4,
+    7
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "grand:r18:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r17"
+   ],
+   "explain": "資産合計 = 非流動資産合計",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 2919765,
+   "sum": 1353300,
+   "gap": 1566465,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r18:c2",
+   "type": "grand",
+   "column": "c2",
+   "target": "r18",
+   "terms": [
+    "r17"
+   ],
+   "explain": "資産合計 = 非流動資産合計",
+   "cells": [
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ]
+   ],
+   "printed": 3107621,
+   "sum": 832723,
+   "gap": 2274898,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c1",
+   "type": "sign",
+   "target": "r18",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c2",
+   "type": "sign",
+   "target": "r18",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_statement_of_financial_position"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-03-31', '2026-03-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  }
+ ]
+}

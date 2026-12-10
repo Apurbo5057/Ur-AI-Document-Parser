@@ -1,0 +1,39 @@
+{
+ "pip_cpu": {
+  "exit_code": 0,
+  "seconds": 6.5
+ },
+ "cpu_checks": {
+  "exit_code": 0,
+  "seconds": 197.0
+ },
+ "pip_transformers": {
+  "exit_code": 0,
+  "seconds": 3.2
+ },
+ "reader_tf32": {
+  "exit_code": 1,
+  "seconds": 56.0,
+  "tail": "   | 276/608 [00:00<00:00, 700.59it/s]\nLoading weights:  61%|\u2588\u2588\u2588\u2588\u2588\u2588    | 372/608 [00:00<00:00, 785.29it/s]\nLoading weights:  77%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b  | 468/608 [00:00<00:00, 818.44it/s]\nLoading weights:  93%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e| 564/608 [00:00<00:00, 852.01it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 608/608 [00:00<00:00, 787.43it/s]\n[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.\n[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.\n[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}\nTraceback (most recent call last):\n  File \"/kaggle/working/run_scripts/reader_tf32.py\", line 57, in <module>\n    text = run_task(top, \"OCR:\", 512) + \"\\n\\n\" + run_task(page, \"Table Recognition:\")\n           ~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/kaggle/working/run_scripts/reader_tf32.py\", line 40, in run_task\n    return_tensors=\"pt\", images_kwargs={\"size\": {\"shortest_edge\": processor.image_processor.min_pixels,\n                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'PaddleOCRVLImageProcessor' object has no attribute 'min_pixels'\n"
+ },
+ "pip_paddle": {
+  "exit_code": 0,
+  "seconds": 233.4
+ },
+ "pip_paddleocr": {
+  "exit_code": 0,
+  "seconds": 21.8
+ },
+ "reader_paddle": {
+  "exit_code": 1,
+  "seconds": 6.7,
+  "tail": "ial_models import official_models\n  File \"/usr/local/lib/python3.13/dist-packages/paddlex/inference/utils/official_models.py\", line 33, in <module>\n    import modelscope\n  File \"/usr/local/lib/python3.13/dist-packages/modelscope/__init__.py\", line 5, in <module>\n    from modelscope.utils.import_utils import (LazyImportModule,\n                                               is_transformers_available)\n  File \"/usr/local/lib/python3.13/dist-packages/modelscope/utils/import_utils.py\", line 23, in <module>\n    from modelscope.utils.ast_utils import (INDEX_KEY, MODULE_KEY, REQUIREMENT_KEY,\n                                            load_index)\n  File \"/usr/local/lib/python3.13/dist-packages/modelscope/utils/ast_utils.py\", line 23, in <module>\n    from modelscope.utils.file_utils import get_modelscope_cache_dir\n  File \"/usr/local/lib/python3.13/dist-packages/modelscope/utils/file_utils.py\", line 13, in <module>\n    logger = get_logger()\n  File \"/usr/local/lib/python3.13/dist-packages/modelscope/utils/logger.py\", line 49, in get_logger\n    from modelscope.utils.torch_utils import is_dist, is_master\n  File \"/usr/local/lib/python3.13/dist-packages/modelscope/utils/torch_utils.py\", line 14, in <module>\n    import torch\n  File \"/usr/local/lib/python3.13/dist-packages/torch/__init__.py\", line 442, in <module>\n    from torch._C import *  # noqa: F403\n    ^^^^^^^^^^^^^^^^^^^^^^\nImportError: /usr/local/lib/python3.13/dist-packages/torch/lib/libtorch_cuda.so: undefined symbol: ncclCommShrink\n"
+ },
+ "reader_gemini": {
+  "skipped": "no GEMINI_API_KEY secret attached (ConnectionError)"
+ },
+ "score_readers": {
+  "exit_code": 0,
+  "seconds": 0.4
+ }
+}

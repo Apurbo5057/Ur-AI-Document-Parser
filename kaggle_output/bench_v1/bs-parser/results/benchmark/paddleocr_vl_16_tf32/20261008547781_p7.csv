@@ -1,0 +1,33 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-08-31,value_2027-02-28
+r01,,item,,負債の部流動負債支払手形及び買掛金,負債の部 流動負債 支払手形及び買掛金,,百万円,6331,7946
+r02,,item,,短期借入金,短期借入金,Short-term borrowings,百万円,7050,10050
+r03,,item,,1年内返済予定の長期借入金,1年内返済予定の長期借入金,Current portion of long-term borrowings,百万円,3313,3320
+r04,,item,,リース債務,リース債務,Lease liabilities,百万円,2623,2784
+r05,,item,,未払法人税等,未払法人税等,Income taxes payable,百万円,1813,2946
+r06,,item,,賞与引当金,賞与引当金,Provision for bonuses,百万円,1236,1375
+r07,,item,,役員賞与引当金,役員賞与引当金,,百万円,4,
+r08,,item,,株主優待引当金,株主優待引当金,,百万円,309,310
+r09,,item,,資産除去債務,資産除去債務,Asset retirement obligations,百万円,92,58
+r10,,item,,その他,その他,Other,百万円,13204,14381
+r11,,grand_total,,流動負債合計,流動負債合計,Total current liabilities,百万円,35979,43172
+r12,,item,,固定負債長期借入金,固定負債 長期借入金,,百万円,6790,6792
+r13,,item,,リース債務,リース債務,Lease liabilities,百万円,9042,9157
+r14,,item,,退職給付に係る負債,退職給付に係る負債,Retirement benefit liability,百万円,,5
+r15,,item,,資産除去債務,資産除去債務,Asset retirement obligations,百万円,3352,3379
+r16,,item,,関係会社事業損失引当金,関係会社事業損失引当金,,百万円,70,66
+r17,,item,,その他,その他,Other,百万円,876,923
+r18,,grand_total,,固定負債合計,固定負債合計,Total non-current liabilities,百万円,20132,20326
+r19,,grand_total,,負債合計,負債合計,Total liabilities,百万円,56112,63498
+r20,,item,,純資産の部株主資本資本金,純資産の部 株主資本 資本金,,百万円,10265,10265
+r21,,item,,資本剩余金,資本剩余金,,百万円,11419,11442
+r22,,item,,利益剩余金,利益剩余金,,百万円,46444,49544
+r23,,item,,自己株式,自己株式,Treasury shares,百万円,-499,-2986
+r24,,grand_total,,株主資本合計,株主資本合計,Total shareholders' equity,百万円,67628,68266
+r25,,section,,その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,百万円,,
+r26,,item,r25,その他の包括利益累計額/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,百万円,28,26
+r27,,item,r25,その他の包括利益累計額/為替換算調整期定,為替換算調整期定,,百万円,375,901
+r28,,item,r25,その他の包括利益累計額/退職給付に係る調整累計額,退職給付に係る調整累計額,Remeasurements of defined benefit plans,百万円,-40,-41
+r29,,total,r25,その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,百万円,363,886
+r30,,item,,非支配株主持分,非支配株主持分,Non-controlling interests,百万円,720,751
+r31,,grand_total,,純資産合計,純資産合計,Total net assets,百万円,68712,69904
+r32,,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,百万円,124824,133403

@@ -1,0 +1,44 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-03-31,value_2026-03-31
+r01,,section,,資産の部,資産の部,Assets,,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,,2002429,608281
+r04,,item,r02,資産の部/流動資産/受取手形,受取手形,Notes receivable - trade,,20659,26333
+r05,,item,r02,資産の部/流動資産/売掛金,売掛金,Accounts receivable - trade,,2019476,884339
+r06,,item,r02,資産の部/流動資産/電子記録債権,電子記録債権,Electronically recorded monetary claims - operating,,564667,370468
+r07,,item,r02,資産の部/流動資産/商品及び製品,商品及び製品,Merchandise and finished goods,,589488,1019663
+r08,,item,r02,資産の部/流動資産/仕掛品,仕掛品,Work in process,,186748,55344
+r09,,item,r02,資産の部/流動資産/原材料及び貯蔵品,原材料及び貯蔵品,Raw materials and supplies,,370403,136082
+r10,,item,r02,資産の部/流動資産/短期貸付金,短期貸付金,Short-term loans receivable,,7530,30000
+r11,,item,r02,資産の部/流動資産/その他,その他,Other,,105260,246895
+r12,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,,-2979,0
+r13,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,,5863684,3377407
+r14,,section,r01,資産の部/固定資産,固定資産,Non-current assets,,,
+r15,,section,r14,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",,,
+r16,,item,r15,資産の部/固定資産/有形固定資産/建物及び構築物,建物及び構築物,Buildings and structures,,2121360,1880082
+r17,,adjustment,r16,資産の部/固定資産/有形固定資産/建物及び構築物/減価償却累計額,減価償却累計額,Accumulated depreciation,,-1923585,-1640253
+r18,,net,r16,資産の部/固定資産/有形固定資産/建物及び構築物/建物及び構築物(純額),建物及び構築物（純額）,"Buildings and structures, net",,197775,239828
+r19,,item,r15,資産の部/固定資産/有形固定資産/機械装置及び運搬具,機械装置及び運搬具,"Machinery, equipment and vehicles",,4024922,2250799
+r20,,adjustment,r19,資産の部/固定資産/有形固定資産/機械装置及び運搬具/減価償却累計額,減価償却累計額,Accumulated depreciation,,-3634165,-1914091
+r21,,net,r19,資産の部/固定資産/有形固定資産/機械装置及び運搬具/機械装置及び運搬具(純額),機械装置及び運搬具（純額）,"Machinery, equipment and vehicles, net",,390757,336708
+r22,,item,r15,資産の部/固定資産/有形固定資産/土地,土地,Land,,768976,705403
+r23,,item,r15,資産の部/固定資産/有形固定資産/リース資産,リース資産,Leased assets,,210746,213939
+r24,,adjustment,r23,資産の部/固定資産/有形固定資産/リース資産/減価償却累計額,減価償却累計額,Accumulated depreciation,,-147599,-172066
+r25,,net,r23,資産の部/固定資産/有形固定資産/リース資産/リース資産(純額),リース資産（純額）,"Leased assets, net",,63146,41872
+r26,,item,r15,資産の部/固定資産/有形固定資産/建設仮勘定,建設仮勘定,Construction in progress,,,4553
+r27,,item,r15,資産の部/固定資産/有形固定資産/その他,その他,Other,,848814,446126
+r28,,adjustment,r27,資産の部/固定資産/有形固定資産/その他/減価償却累計額,減価償却累計額,Accumulated depreciation,,-840375,-421883
+r29,,net,r27,資産の部/固定資産/有形固定資産/その他/その他(純額),その他（純額）,"Other, net",,8439,24243
+r30,,total,r15,資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",,1429094,1352610
+r31,,section,r14,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,,,
+r32,,item,r31,資産の部/固定資産/無形固定資産/リース資産,リース資産,Leased assets,,34190,21402
+r33,,item,r31,資産の部/固定資産/無形固定資産/その他,その他,Other,,10070,14466
+r34,,total,r31,資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,,44261,35869
+r35,,section,r14,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,,,
+r36,,item,r35,資産の部/固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,,44180,218836
+r37,,item,r35,資産の部/固定資産/投資その他の資産/関係会社株式,関係会社株式,Shares of subsidiaries and associates,,1123,1123
+r38,,item,r35,資産の部/固定資産/投資その他の資産/長期貸付金,長期貸付金,Long-term loans receivable,,,62000
+r39,,item,r35,資産の部/固定資産/投資その他の資産/退職給付に係る資産,退職給付に係る資産,Retirement benefit asset,,18404,16435
+r40,,item,r35,資産の部/固定資産/投資その他の資産/その他,その他,Other,,133361,70967
+r41,,total,r35,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,,197069,369362
+r42,,total,r14,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,,1670426,1757841
+r43,,total,r01,資産の部/資産合計,資産合計,Total assets,,7534110,5135249

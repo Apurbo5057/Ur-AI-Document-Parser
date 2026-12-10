@@ -1,0 +1,467 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "file": "20261014550474",
+  "xbrl_file": "0101010-acbs03-tse-acediffr-92520-2026-08-31-01-2026-10-15-ixbrl.htm",
+  "reader": "filer inline XBRL",
+  "pdf_page": 6
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "３．連結財務諸表及び主な注記   （１）連結財政状態計算書              &#160;      &#160;      &#160;     （単位：千円）       &#160;     前連結会計年度  （2025年８月31日）     &#160;     当連結会計年度  （2026年８月31日）      資産     &#160;      &#160;      &#160;       流動資産     &#160;      &#160;      &#160;       現金及び現金同等物     3,063,874      &#160;      3,867,007       営業債権及びその他の債権     2,303,372      &#160;      2,473,124       棚卸資産     34,623      &#160;      43,221       その他の金融資産     85,606      &#160;      189,702       未収法人所得税     －     &#160;      2,559       その他の流動資産     147,380      &#160;      279,635       流動資産合計     5,634,855      &#160;      6,855,247        &#160;      &#160;      &#160;      &#160;       非流動資産     &#160;      &#160;      &#160;       有形固定資産     252,915      &#160;      288,480       使用権資産     1,690,816      &#160;      1,750,463       のれん     2,047,409      &#160;      2,382,931       無形資産     737,832      &#160;      875,874       投資不動産     61,544      &#160;      59,952       その他の金融資産     612,156      &#160;      555,027       繰延税金資産     137,361      &#160;      276,353       その他の非流動資産     11,926      &#160;      29,133       非流動資産合計     5,551,960      &#160;      6,218,213       資産合計     11,186,814      &#160;      13,073,460        &#160;  &#160;              &#160;      &#160;      &#160;     （単位：千円）       &#160;     前連結会計年度  （2025年８月31日）     &#160;     当連結会計年度  （2026年８月31日）      負債及び資本     &#160;      &#160;      &#160;       負債     &#160;      &#160;      &#160;       流動負債     &#160;      &#160;      &#160;       営業債務及びその他の債務     1,669,564      &#160;      1,785,174       社債及び借入金     812,043      &#160;      572,651       リース負債     194,016      &#160;      223,634       未払法人所得税     416,680      &#160;      621,701       返金負債     347,258      &#160;      780,589       引当金     43,791      &#160;      89,445       その他の流動負債     528,131      &#160;      661,084       流動負債合計     4,011,483      &#160;      4,734,279        &#160;      &#160;      &#160;      &#160;       非流動負債     &#160;      &#160;      &#160;       社債及び借入金     1,128,381      &#160;      1,053,873       リース負債     1,509,299      &#160;      1,563,259       引当金     60,958      &#160;      48,631       繰延税金負債     109,019      &#160;      115,334       その他の非流動負債     13,301      &#160;      4,648       非流動負債合計     2,820,958      &#160;      2,785,745       負債合計     6,832,441      &#160;      7,520,024        &#160;      &#160;      &#160;      &#160;       資本     &#160;      &#160;      &#160;       資本金     102,603      &#160;      125,380       資本剰余金     2,099,177      &#160;      2,139,665       利益剰余金     2,315,316      &#160;      3,502,615       自己株式    △ 228,718      &#160;     △ 398,312       その他の資本の構成要素     65,996      &#160;      184,089       親会社の所有者に帰属する持分合計     4,354,373      &#160;      5,553,437       非支配持分     1      &#160;      －      資本合計     4,354,374      &#160;      5,553,437       負債及び資本合計     11,186,814      &#160;      13,073,460        &#160;  &#160;        E37098   92520  株式会社ラストワンマイル  Last One Mile Co., Ltd.     通期第３号参考様式　[IFRS]（連結）  IFRS  true  CTE  CTE  2025-09-01  2026-08-31  FY  2026-08-31  2024-09-01  2025-08-31  2025-08-31    1  false   false  false         92520    2024-08-31    jpigp_cor:EquityAttributableToOwnersOfParentIFRSMember      92520    2024-08-31    jpigp_cor:ShareCapitalIFRSMember      92520    2024-08-31    jpigp_cor:CapitalSurplusIFRSMember      92520    2024-08-31    jpigp_cor:RetainedEarningsIFRSMember      92520    2024-08-31    jpigp_cor:TreasurySharesIFRSMember      92520    2024-08-31    jpigp_cor:OtherComponentsOfEquityIFRSMember      92520    2024-08-31    jpigp_cor:NonControllingInterestsIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:EquityAttributableToOwnersOfParentIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:ShareCapitalIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:CapitalSurplusIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:RetainedEarningsIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:TreasurySharesIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:OtherComponentsOfEquityIFRSMember      92520    2024-09-01  2025-08-31    jpigp_cor:NonControllingInterestsIFRSMember      92520    2025-08-31    jpigp_cor:EquityAttributableToOwnersOfParentIFRSMember      92520    2025-08-31    jpigp_cor:ShareCapitalIFRSMember      92520    2025-08-31    jpigp_cor:CapitalSurplusIFRSMember      92520    2025-08-31    jpigp_cor:RetainedEarningsIFRSMember      92520    2025-08-31    jpigp_cor:TreasurySharesIFRSMember      92520    2025-08-31    jpigp_cor:OtherComponentsOfEquityIFRSMember      92520    2025-08-31    jpigp_cor:NonControllingInterestsIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:EquityAttributableToOwnersOfParentIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:ShareCapitalIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:CapitalSurplusIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:RetainedEarningsIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:TreasurySharesIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:OtherComponentsOfEquityIFRSMember      92520    2025-09-01  2026-08-31    jpigp_cor:NonControllingInterestsIFRSMember      92520    2026-08-31    jpigp_cor:EquityAttributableToOwnersOfParentIFRSMember      92520    2026-08-31    jpigp_cor:ShareCapitalIFRSMember      92520    2026-08-31    jpigp_cor:CapitalSurplusIFRSMember      92520    2026-08-31    jpigp_cor:RetainedEarningsIFRSMember      92520    2026-08-31    jpigp_cor:TreasurySharesIFRSMember      92520    2026-08-31    jpigp_cor:OtherComponentsOfEquityIFRSMember      92520    2026-08-31    jpigp_cor:NonControllingInterestsIFRSMember      92520    2024-08-31      92520    2024-09-01  2025-08-31      92520    2025-08-31      92520    2025-09-01  2026-08-31      92520    2026-08-31      92520    2026-10-15       iso4217:JPY    xbrli:shares      iso4217:JPY    xbrli:pure",
+  "statement": "consolidated_statement_of_financial_position",
+  "unit_raw": "千円",
+  "unit_scale": 1000,
+  "currency": "JPY"
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "context": "Prior1YearInstant",
+   "period_end": "2025-08-31",
+   "header_raw": "前連結会計年度（2025年８月31日） 前連結会計年度（2025年８月31日）",
+   "role": null
+  },
+  {
+   "id": "c2",
+   "context": "CurrentYearInstant",
+   "period_end": "2026-08-31",
+   "header_raw": "当連結会計年度（2026年８月31日） 当連結会計年度（2026年８月31日）",
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産",
+   "cells": {},
+   "level": 0,
+   "id": "r01",
+   "parent": null,
+   "kind": "section",
+   "path": "資産",
+   "label_en": null
+  },
+  {
+   "label": "流動資産",
+   "cells": {},
+   "level": 1,
+   "id": "r02",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産/流動資産",
+   "label_en": "Current assets"
+  },
+  {
+   "label": "現金及び現金同等物",
+   "cells": {
+    "c1": {
+     "text": "3,063,874",
+     "value": 3063874,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,867,007",
+     "value": 3867007,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r03",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産/流動資産/現金及び現金同等物",
+   "label_en": null
+  },
+  {
+   "label": "営業債権及びその他の債権",
+   "cells": {
+    "c1": {
+     "text": "2,303,372",
+     "value": 2303372,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,473,124",
+     "value": 2473124,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r04",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産/流動資産/営業債権及びその他の債権",
+   "label_en": null
+  },
+  {
+   "label": "棚卸資産",
+   "cells": {
+    "c1": {
+     "text": "34,623",
+     "value": 34623,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "43,221",
+     "value": 43221,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r05",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産/流動資産/棚卸資産",
+   "label_en": null
+  },
+  {
+   "label": "その他の金融資産",
+   "cells": {
+    "c1": {
+     "text": "85,606",
+     "value": 85606,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "189,702",
+     "value": 189702,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r06",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産/流動資産/その他の金融資産",
+   "label_en": null
+  },
+  {
+   "label": "未収法人所得税",
+   "cells": {
+    "c1": {
+     "text": "－",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,559",
+     "value": 2559,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r07",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産/流動資産/未収法人所得税",
+   "label_en": null
+  },
+  {
+   "label": "その他の流動資産",
+   "cells": {
+    "c1": {
+     "text": "147,380",
+     "value": 147380,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "279,635",
+     "value": 279635,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r08",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産/流動資産/その他の流動資産",
+   "label_en": null
+  },
+  {
+   "label": "流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "5,634,855",
+     "value": 5634855,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6,855,247",
+     "value": 6855247,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r09",
+   "parent": "r02",
+   "kind": "total",
+   "total_of": "r02",
+   "path": "資産/流動資産/流動資産合計",
+   "label_en": "Total current assets"
+  },
+  {
+   "label": "非流動資産",
+   "cells": {},
+   "level": 1,
+   "id": "r10",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産/非流動資産",
+   "label_en": null
+  },
+  {
+   "label": "有形固定資産",
+   "cells": {
+    "c1": {
+     "text": "252,915",
+     "value": 252915,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "288,480",
+     "value": 288480,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r11",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/有形固定資産",
+   "label_en": "Property, plant and equipment"
+  },
+  {
+   "label": "使用権資産",
+   "cells": {
+    "c1": {
+     "text": "1,690,816",
+     "value": 1690816,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,750,463",
+     "value": 1750463,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r12",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/使用権資産",
+   "label_en": null
+  },
+  {
+   "label": "のれん",
+   "cells": {
+    "c1": {
+     "text": "2,047,409",
+     "value": 2047409,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,382,931",
+     "value": 2382931,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r13",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/のれん",
+   "label_en": "Goodwill"
+  },
+  {
+   "label": "無形資産",
+   "cells": {
+    "c1": {
+     "text": "737,832",
+     "value": 737832,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "875,874",
+     "value": 875874,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r14",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/無形資産",
+   "label_en": null
+  },
+  {
+   "label": "投資不動産",
+   "cells": {
+    "c1": {
+     "text": "61,544",
+     "value": 61544,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "59,952",
+     "value": 59952,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r15",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/投資不動産",
+   "label_en": null
+  },
+  {
+   "label": "その他の金融資産",
+   "cells": {
+    "c1": {
+     "text": "612,156",
+     "value": 612156,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "555,027",
+     "value": 555027,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r16",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/その他の金融資産",
+   "label_en": null
+  },
+  {
+   "label": "繰延税金資産",
+   "cells": {
+    "c1": {
+     "text": "137,361",
+     "value": 137361,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "276,353",
+     "value": 276353,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r17",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/繰延税金資産",
+   "label_en": "Deferred tax assets"
+  },
+  {
+   "label": "その他の非流動資産",
+   "cells": {
+    "c1": {
+     "text": "11,926",
+     "value": 11926,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "29,133",
+     "value": 29133,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r18",
+   "parent": "r10",
+   "kind": "item",
+   "path": "資産/非流動資産/その他の非流動資産",
+   "label_en": null
+  },
+  {
+   "label": "非流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "5,551,960",
+     "value": 5551960,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6,218,213",
+     "value": 6218213,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r19",
+   "parent": "r10",
+   "kind": "total",
+   "total_of": "r10",
+   "path": "資産/非流動資産/非流動資産合計",
+   "label_en": null
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "11,186,814",
+     "value": 11186814,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "13,073,460",
+     "value": 13073460,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r20",
+   "parent": "r01",
+   "kind": "total",
+   "total_of": "r01",
+   "path": "資産/資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "indentation",
+ "provenance": {
+  "status": "answer key for TDnet document 20261014550474, PDF page 6",
+  "method": "values, signs and columns from the filer's inline XBRL (benchmark/xbrl_key.py); the PDF text only locates the page that prints each row",
+  "independence": "made by no reader and by no model"
+ }
+}

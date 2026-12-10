@@ -1,0 +1,18 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-08-31,value_2026-08-31
+r01,0,section,,純資産の部,純資産の部,Net assets,百万円,,
+r02,1,section,r01,純資産の部/株主資本,株主資本,Shareholders' equity,百万円,,
+r03,2,item,r02,純資産の部/株主資本/資本金,資本金,Share capital,百万円,21,21
+r04,2,item,r02,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,百万円,14365,14466
+r05,2,item,r02,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,百万円,31964,39394
+r06,2,item,r02,純資産の部/株主資本/自己株式,自己株式,Treasury shares,百万円,-5834,-12165
+r07,2,total,r02,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,百万円,40516,41716
+r08,1,section,r01,純資産の部/その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,百万円,,
+r09,2,item,r08,純資産の部/その他の包括利益累計額/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,百万円,71,-195
+r10,2,item,r08,純資産の部/その他の包括利益累計額/為替換算調整勘定,為替換算調整勘定,Foreign currency translation adjustment,百万円,10,24
+r11,2,item,r08,純資産の部/その他の包括利益累計額/退職給付に係る調整累計額,退職給付に係る調整累計額,Remeasurements of defined benefit plans,百万円,,13
+r12,2,total,r08,純資産の部/その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,百万円,81,-157
+r13,1,item,r01,純資産の部/株式引受権,株式引受権,,百万円,413,442
+r14,1,item,r01,純資産の部/新株予約権,新株予約権,,百万円,25,50
+r15,1,item,r01,純資産の部/非支配株主持分,非支配株主持分,Non-controlling interests,百万円,,145
+r16,1,total,r01,純資産の部/純資産合計,純資産合計,Total net assets,百万円,41037,42197
+r17,0,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,百万円,77001,109685

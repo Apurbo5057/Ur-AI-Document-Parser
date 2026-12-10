@@ -1,0 +1,683 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -106.37,
+   "truncate": -4.66,
+   "round": -45.39
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 6
+  },
+  "sign": {
+   "pass": 37
+  },
+  "header": {
+   "pass": 1,
+   "fail": 3
+  },
+  "structure": {
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 37,
+  "in_some_check": 35,
+  "ratio": 0.946,
+  "uncovered": [
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "小計"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "小計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sum:r23:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r23",
+   "terms": [
+    "r11",
+    "r22"
+   ],
+   "explain": "資産合計 = sum of 資産 lines",
+   "cells": [
+    [
+     "r23",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ]
+   ],
+   "printed": 1141567,
+   "sum": 1141566,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r23:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r23",
+   "terms": [
+    "r11",
+    "r22"
+   ],
+   "explain": "資産合計 = sum of 資産 lines",
+   "cells": [
+    [
+     "r23",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ]
+   ],
+   "printed": 1136125,
+   "sum": 1136124,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r11:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r11",
+   "terms": [
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r10"
+   ],
+   "explain": "流動資産合計 = sum of 流動資産 lines",
+   "cells": [
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ]
+   ],
+   "printed": 227519,
+   "sum": 227516,
+   "gap": 3,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r11:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r11",
+   "terms": [
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r10"
+   ],
+   "explain": "流動資産合計 = sum of 流動資産 lines",
+   "cells": [
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ]
+   ],
+   "printed": 223176,
+   "sum": 223174,
+   "gap": 2,
+   "p": 0.55,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r22:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r22",
+   "terms": [
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18",
+    "r19",
+    "r20",
+    "r21"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ]
+   ],
+   "printed": 914047,
+   "sum": 914043,
+   "gap": 4,
+   "p": 0.4304,
+   "allowed": [
+    0,
+    8
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r22:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r22",
+   "terms": [
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17",
+    "r18",
+    "r19",
+    "r20",
+    "r21"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ]
+   ],
+   "printed": 912948,
+   "sum": 912944,
+   "gap": 4,
+   "p": 0.4304,
+   "allowed": [
+    0,
+    8
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c1",
+   "type": "sign",
+   "target": "r04",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c2",
+   "type": "sign",
+   "target": "r04",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c1",
+   "type": "sign",
+   "target": "r05",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c2",
+   "type": "sign",
+   "target": "r05",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c1",
+   "type": "sign",
+   "target": "r06",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c2",
+   "type": "sign",
+   "target": "r06",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c1",
+   "type": "sign",
+   "target": "r07",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c2",
+   "type": "sign",
+   "target": "r07",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c1",
+   "type": "sign",
+   "target": "r08",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c2",
+   "type": "sign",
+   "target": "r08",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r09:c1",
+   "type": "sign",
+   "target": "r09",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r09:c2",
+   "type": "sign",
+   "target": "r09",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r10:c1",
+   "type": "sign",
+   "target": "r10",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c1",
+   "type": "sign",
+   "target": "r11",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c2",
+   "type": "sign",
+   "target": "r11",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r13:c1",
+   "type": "sign",
+   "target": "r13",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r13:c2",
+   "type": "sign",
+   "target": "r13",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c1",
+   "type": "sign",
+   "target": "r14",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c2",
+   "type": "sign",
+   "target": "r14",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r15:c1",
+   "type": "sign",
+   "target": "r15",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r15:c2",
+   "type": "sign",
+   "target": "r15",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r16:c1",
+   "type": "sign",
+   "target": "r16",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r16:c2",
+   "type": "sign",
+   "target": "r16",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r17:c1",
+   "type": "sign",
+   "target": "r17",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r17:c2",
+   "type": "sign",
+   "target": "r17",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c1",
+   "type": "sign",
+   "target": "r18",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c2",
+   "type": "sign",
+   "target": "r18",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r19:c1",
+   "type": "sign",
+   "target": "r19",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r19:c2",
+   "type": "sign",
+   "target": "r19",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r20:c1",
+   "type": "sign",
+   "target": "r20",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r20:c2",
+   "type": "sign",
+   "target": "r20",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c1",
+   "type": "sign",
+   "target": "r21",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c2",
+   "type": "sign",
+   "target": "r21",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r22:c1",
+   "type": "sign",
+   "target": "r22",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r22:c2",
+   "type": "sign",
+   "target": "r22",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r23:c1",
+   "type": "sign",
+   "target": "r23",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r23:c2",
+   "type": "sign",
+   "target": "r23",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "fail",
+   "explain": "unit = None"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_statement_of_financial_position"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "fail",
+   "explain": "periods = [None, '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section 百万円百万円 has no total on this page"
+  }
+ ]
+}

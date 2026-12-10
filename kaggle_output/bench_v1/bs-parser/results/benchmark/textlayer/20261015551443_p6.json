@@ -1,0 +1,1016 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "file": "20261015551443.pdf",
+  "page_index": 6,
+  "page_label": null,
+  "page_size": [
+   595.4,
+   842.1
+  ],
+  "reader": "pdf-text-layer",
+  "bbox_units": "PDF points, origin top-left"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": "２．四半期連結財務諸表及び主な注記",
+  "title_raw": "（１）四半期連結貸借対照表",
+  "statement": "quarterly_consolidated_balance_sheet",
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "underlined_cells": []
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "株式会社シーラホールディングス(8887) 前連結会計年度 (2026年５月31日)",
+   "period_end": "2026-05-31",
+   "role": "prior",
+   "x_right": 397.7
+  },
+  {
+   "id": "c2",
+   "header_raw": "2027年５月期第１四半期決算短信 当第１四半期連結会計期間 (2026年８月31日)",
+   "period_end": "2026-08-31",
+   "role": null,
+   "x_right": 522.9
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産の部",
+   "x0": 63.2,
+   "bbox": [
+    63.2,
+    132.5,
+    99.2,
+    141.5
+   ],
+   "cells": {},
+   "level": 0,
+   "id": "r01",
+   "parent": null,
+   "kind": "section",
+   "path": "資産の部",
+   "label_en": "Assets"
+  },
+  {
+   "label": "流動資産",
+   "x0": 76.2,
+   "bbox": [
+    76.2,
+    146.0,
+    112.2,
+    155.0
+   ],
+   "cells": {},
+   "level": 1,
+   "id": "r02",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産の部/流動資産",
+   "label_en": "Current assets"
+  },
+  {
+   "label": "現金及び預金",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    159.5,
+    143.2,
+    168.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "10,149",
+     "value": 10149,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      159.5,
+      397.7,
+      168.5
+     ]
+    },
+    "c2": {
+     "text": "10,050",
+     "value": 10050,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      159.5,
+      522.9,
+      168.5
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r03",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/現金及び預金",
+   "label_en": "Cash and deposits"
+  },
+  {
+   "label": "売掛金及び契約資産",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    173.0,
+    170.2,
+    182.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "321",
+     "value": 321,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      384.2,
+      173.0,
+      397.7,
+      182.0
+     ]
+    },
+    "c2": {
+     "text": "450",
+     "value": 450,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      509.4,
+      173.0,
+      522.9,
+      182.0
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r04",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/売掛金及び契約資産",
+   "label_en": null
+  },
+  {
+   "label": "商品",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    186.5,
+    107.2,
+    195.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "56",
+     "value": 56,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      388.7,
+      186.5,
+      397.7,
+      195.5
+     ]
+    },
+    "c2": {
+     "text": "61",
+     "value": 61,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      513.9,
+      186.5,
+      522.9,
+      195.5
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r05",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/商品",
+   "label_en": null
+  },
+  {
+   "label": "販売用不動産",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    200.0,
+    143.2,
+    209.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "15,886",
+     "value": 15886,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      200.0,
+      397.7,
+      209.0
+     ]
+    },
+    "c2": {
+     "text": "18,527",
+     "value": 18527,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      200.0,
+      522.9,
+      209.0
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r06",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/販売用不動産",
+   "label_en": null
+  },
+  {
+   "label": "仕掛販売用不動産",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    213.5,
+    161.2,
+    222.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "19,501",
+     "value": 19501,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      213.5,
+      397.7,
+      222.5
+     ]
+    },
+    "c2": {
+     "text": "19,319",
+     "value": 19319,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      213.5,
+      522.9,
+      222.5
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r07",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/仕掛販売用不動産",
+   "label_en": null
+  },
+  {
+   "label": "未成工事支出金",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    227.0,
+    152.2,
+    236.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "1,056",
+     "value": 1056,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      375.2,
+      227.0,
+      397.7,
+      236.0
+     ]
+    },
+    "c2": {
+     "text": "1,565",
+     "value": 1565,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      500.4,
+      227.0,
+      522.9,
+      236.0
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r08",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/未成工事支出金",
+   "label_en": null
+  },
+  {
+   "label": "営業投資有価証券",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    240.5,
+    161.2,
+    249.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "820",
+     "value": 820,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      384.2,
+      240.5,
+      397.7,
+      249.5
+     ]
+    },
+    "c2": {
+     "text": "913",
+     "value": 913,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      509.4,
+      240.5,
+      522.9,
+      249.5
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r09",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/営業投資有価証券",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    254.0,
+    116.2,
+    263.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "1,191",
+     "value": 1191,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      375.2,
+      254.0,
+      397.7,
+      263.0
+     ]
+    },
+    "c2": {
+     "text": "1,792",
+     "value": 1792,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      500.4,
+      254.0,
+      522.9,
+      263.0
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r10",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "貸倒引当金",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    267.5,
+    134.2,
+    276.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "△120",
+     "value": -120,
+     "nil": false,
+     "negative": true,
+     "bbox": [
+      375.2,
+      267.5,
+      397.7,
+      276.5
+     ]
+    },
+    "c2": {
+     "text": "△108",
+     "value": -108,
+     "nil": false,
+     "negative": true,
+     "bbox": [
+      500.4,
+      267.5,
+      522.9,
+      276.5
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r11",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/貸倒引当金",
+   "label_en": "Allowance for doubtful accounts"
+  },
+  {
+   "label": "流動資産合計",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    281.0,
+    143.2,
+    290.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "48,863",
+     "value": 48863,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      281.0,
+      397.7,
+      290.0
+     ]
+    },
+    "c2": {
+     "text": "52,573",
+     "value": 52573,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      281.0,
+      522.9,
+      290.0
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r12",
+   "parent": "r02",
+   "kind": "total",
+   "total_of": "r02",
+   "path": "資産の部/流動資産/流動資産合計",
+   "label_en": "Total current assets"
+  },
+  {
+   "label": "固定資産",
+   "x0": 76.2,
+   "bbox": [
+    76.2,
+    294.5,
+    112.2,
+    303.5
+   ],
+   "cells": {},
+   "level": 1,
+   "id": "r13",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産の部/固定資産",
+   "label_en": "Non-current assets"
+  },
+  {
+   "label": "有形固定資産",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    308.0,
+    143.2,
+    317.0
+   ],
+   "cells": {},
+   "level": 2,
+   "id": "r14",
+   "parent": "r13",
+   "kind": "section",
+   "path": "資産の部/固定資産/有形固定資産",
+   "label_en": "Property, plant and equipment"
+  },
+  {
+   "label": "建物及び構築物（純額）",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    321.5,
+    201.2,
+    330.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "4,289",
+     "value": 4289,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      375.2,
+      321.5,
+      397.7,
+      330.5
+     ]
+    },
+    "c2": {
+     "text": "4,371",
+     "value": 4371,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      500.4,
+      321.5,
+      522.9,
+      330.5
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r15",
+   "parent": "r14",
+   "kind": "item",
+   "path": "資産の部/固定資産/有形固定資産/建物及び構築物(純額)",
+   "label_en": "Buildings and structures, net"
+  },
+  {
+   "label": "機械及び装置（純額）",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    335.0,
+    192.2,
+    344.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "364",
+     "value": 364,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      384.2,
+      335.0,
+      397.7,
+      344.0
+     ]
+    },
+    "c2": {
+     "text": "679",
+     "value": 679,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      509.4,
+      335.0,
+      522.9,
+      344.0
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r16",
+   "parent": "r14",
+   "kind": "item",
+   "path": "資産の部/固定資産/有形固定資産/機械及び装置(純額)",
+   "label_en": null
+  },
+  {
+   "label": "土地",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    348.5,
+    120.2,
+    357.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "12,840",
+     "value": 12840,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      348.5,
+      397.7,
+      357.5
+     ]
+    },
+    "c2": {
+     "text": "12,872",
+     "value": 12872,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      348.5,
+      522.9,
+      357.5
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r17",
+   "parent": "r14",
+   "kind": "item",
+   "path": "資産の部/固定資産/有形固定資産/土地",
+   "label_en": "Land"
+  },
+  {
+   "label": "その他（純額）",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    362.0,
+    165.2,
+    371.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "859",
+     "value": 859,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      384.2,
+      362.0,
+      397.7,
+      371.0
+     ]
+    },
+    "c2": {
+     "text": "312",
+     "value": 312,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      509.4,
+      362.0,
+      522.9,
+      371.0
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r18",
+   "parent": "r14",
+   "kind": "item",
+   "path": "資産の部/固定資産/有形固定資産/その他(純額)",
+   "label_en": "Other, net"
+  },
+  {
+   "label": "有形固定資産合計",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    375.5,
+    174.2,
+    384.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "18,354",
+     "value": 18354,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      375.5,
+      397.7,
+      384.5
+     ]
+    },
+    "c2": {
+     "text": "18,236",
+     "value": 18236,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      375.5,
+      522.9,
+      384.5
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r19",
+   "parent": "r14",
+   "kind": "total",
+   "total_of": "r14",
+   "path": "資産の部/固定資産/有形固定資産/有形固定資産合計",
+   "label_en": "Total property, plant and equipment"
+  },
+  {
+   "label": "無形固定資産",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    389.0,
+    143.2,
+    398.0
+   ],
+   "cells": {},
+   "level": 2,
+   "id": "r20",
+   "parent": "r13",
+   "kind": "section",
+   "path": "資産の部/固定資産/無形固定資産",
+   "label_en": "Intangible assets"
+  },
+  {
+   "label": "のれん",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    402.5,
+    129.2,
+    411.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "266",
+     "value": 266,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      384.2,
+      402.5,
+      397.7,
+      411.5
+     ]
+    },
+    "c2": {
+     "text": "253",
+     "value": 253,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      509.4,
+      402.5,
+      522.9,
+      411.5
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r21",
+   "parent": "r20",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/のれん",
+   "label_en": "Goodwill"
+  },
+  {
+   "label": "その他",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    416.0,
+    129.2,
+    425.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "94",
+     "value": 94,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      388.7,
+      416.0,
+      397.7,
+      425.0
+     ]
+    },
+    "c2": {
+     "text": "89",
+     "value": 89,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      513.9,
+      416.0,
+      522.9,
+      425.0
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r22",
+   "parent": "r20",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "無形固定資産合計",
+   "x0": 102.2,
+   "bbox": [
+    102.2,
+    429.5,
+    174.2,
+    438.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "360",
+     "value": 360,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      384.2,
+      429.5,
+      397.7,
+      438.5
+     ]
+    },
+    "c2": {
+     "text": "343",
+     "value": 343,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      509.4,
+      429.5,
+      522.9,
+      438.5
+     ]
+    }
+   },
+   "level": 3,
+   "id": "r23",
+   "parent": "r20",
+   "kind": "total",
+   "total_of": "r20",
+   "path": "資産の部/固定資産/無形固定資産/無形固定資産合計",
+   "label_en": "Total intangible assets"
+  },
+  {
+   "label": "投資その他の資産",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    443.0,
+    161.2,
+    452.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "2,903",
+     "value": 2903,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      375.2,
+      443.0,
+      397.7,
+      452.0
+     ]
+    },
+    "c2": {
+     "text": "2,814",
+     "value": 2814,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      500.4,
+      443.0,
+      522.9,
+      452.0
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r24",
+   "parent": "r13",
+   "kind": "item",
+   "path": "資産の部/固定資産/投資その他の資産",
+   "label_en": "Investments and other assets"
+  },
+  {
+   "label": "固定資産合計",
+   "x0": 89.2,
+   "bbox": [
+    89.2,
+    456.5,
+    143.2,
+    465.5
+   ],
+   "cells": {
+    "c1": {
+     "text": "21,618",
+     "value": 21618,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      456.5,
+      397.7,
+      465.5
+     ]
+    },
+    "c2": {
+     "text": "21,395",
+     "value": 21395,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      456.5,
+      522.9,
+      465.5
+     ]
+    }
+   },
+   "level": 2,
+   "id": "r25",
+   "parent": "r13",
+   "kind": "total",
+   "total_of": "r13",
+   "path": "資産の部/固定資産/固定資産合計",
+   "label_en": "Total non-current assets"
+  },
+  {
+   "label": "資産合計",
+   "x0": 76.2,
+   "bbox": [
+    76.2,
+    470.0,
+    112.2,
+    479.0
+   ],
+   "cells": {
+    "c1": {
+     "text": "70,482",
+     "value": 70482,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      370.7,
+      470.0,
+      397.7,
+      479.0
+     ]
+    },
+    "c2": {
+     "text": "73,968",
+     "value": 73968,
+     "nil": false,
+     "negative": false,
+     "bbox": [
+      495.9,
+      470.0,
+      522.9,
+      479.0
+     ]
+    }
+   },
+   "level": 1,
+   "id": "r26",
+   "parent": "r01",
+   "kind": "total",
+   "total_of": "r01",
+   "path": "資産の部/資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "indentation"
+}

@@ -1,0 +1,456 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "fail": 8
+  },
+  "sign": {},
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 20,
+  "in_some_check": 20,
+  "ratio": 1.0,
+  "uncovered": []
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r06",
+   "column": "c1",
+   "label": "無形固定資産合計",
+   "text": "232,301"
+  },
+  {
+   "row": "r06",
+   "column": "c2",
+   "label": "無形固定資産合計",
+   "text": "1,202,566"
+  },
+  {
+   "row": "r07",
+   "column": "c1",
+   "label": "投資その他の資産 敷金",
+   "text": "320,906"
+  },
+  {
+   "row": "r07",
+   "column": "c2",
+   "label": "投資その他の資産 敷金",
+   "text": "2,014,807"
+  },
+  {
+   "row": "r08",
+   "column": "c1",
+   "label": "従業員に対する長期貸付金",
+   "text": "30,786"
+  },
+  {
+   "row": "r08",
+   "column": "c2",
+   "label": "従業員に対する長期貸付金",
+   "text": "27,443"
+  },
+  {
+   "row": "r09",
+   "column": "c1",
+   "label": "役員に対する長期貸付金",
+   "text": "30,786"
+  },
+  {
+   "row": "r09",
+   "column": "c2",
+   "label": "役員に対する長期貸付金",
+   "text": "27,443"
+  },
+  {
+   "row": "r10",
+   "column": "c1",
+   "label": "保険積立金",
+   "text": "37,023"
+  },
+  {
+   "row": "r10",
+   "column": "c2",
+   "label": "保険積立金",
+   "text": "47,439"
+  },
+  {
+   "row": "r11",
+   "column": "c1",
+   "label": "緑延税金資産",
+   "text": "24,887"
+  },
+  {
+   "row": "r11",
+   "column": "c2",
+   "label": "緑延税金資産",
+   "text": "50,397"
+  },
+  {
+   "row": "r12",
+   "column": "c1",
+   "label": "その他",
+   "text": "9,585"
+  },
+  {
+   "row": "r12",
+   "column": "c2",
+   "label": "その他",
+   "text": "40,383"
+  },
+  {
+   "row": "r13",
+   "column": "c1",
+   "label": "投資その他の資産合計",
+   "text": "222,652"
+  },
+  {
+   "row": "r13",
+   "column": "c2",
+   "label": "投資その他の資産合計",
+   "text": "426,017"
+  },
+  {
+   "row": "r14",
+   "column": "c1",
+   "label": "固定資産合計",
+   "text": "574,344"
+  },
+  {
+   "row": "r14",
+   "column": "c2",
+   "label": "固定資産合計",
+   "text": "2,468,267"
+  },
+  {
+   "row": "r15",
+   "column": "c1",
+   "label": "資産合計",
+   "text": "3,791,752"
+  },
+  {
+   "row": "r15",
+   "column": "c2",
+   "label": "資産合計",
+   "text": "7,270,177"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r15:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r15",
+   "terms": [
+    "r14"
+   ],
+   "explain": "資産合計 = sum of 資産の部 流動資產 現金及び預金 売掛金及び契約資産 販売用不動産 営業投資有価証券 前払費用 その他 流動資産合計 固定資産 有形固定資産 建物及び構築物 減価償却累計額 建物及び構築物（純額） 機械装置及び運搬具 減価償却累計額 機械装置及び運搬具（純額） lines",
+   "cells": [
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ]
+   ],
+   "printed": 3791752,
+   "sum": 574344,
+   "gap": 3217408,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r15:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r15",
+   "terms": [
+    "r14"
+   ],
+   "explain": "資産合計 = sum of 資産の部 流動資產 現金及び預金 売掛金及び契約資産 販売用不動産 営業投資有価証券 前払費用 その他 流動資産合計 固定資産 有形固定資産 建物及び構築物 減価償却累計額 建物及び構築物（純額） 機械装置及び運搬具 減価償却累計額 機械装置及び運搬具（純額） lines",
+   "cells": [
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ]
+   ],
+   "printed": 7270177,
+   "sum": 2468267,
+   "gap": 4801910,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r14:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r14",
+   "terms": [
+    "r13"
+   ],
+   "explain": "固定資産合計 = sum of 工具、器具及び備品 減価償却累計額 工具、器具及び備品（純額） lines",
+   "cells": [
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ]
+   ],
+   "printed": 574344,
+   "sum": 222652,
+   "gap": 351692,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r14:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r14",
+   "terms": [
+    "r13"
+   ],
+   "explain": "固定資産合計 = sum of 工具、器具及び備品 減価償却累計額 工具、器具及び備品（純額） lines",
+   "cells": [
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ]
+   ],
+   "printed": 2468267,
+   "sum": 426017,
+   "gap": 2042250,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r13:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r13",
+   "terms": [
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "explain": "投資その他の資産合計 = sum of 土地 建設仮勘定 有形固定資産合計 lines",
+   "cells": [
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ]
+   ],
+   "printed": 222652,
+   "sum": 686274,
+   "gap": -463622,
+   "p": 0.0,
+   "allowed": [
+    -3,
+    6
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r13:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r13",
+   "terms": [
+    "r06",
+    "r07",
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12"
+   ],
+   "explain": "投資その他の資産合計 = sum of 土地 建設仮勘定 有形固定資産合計 lines",
+   "cells": [
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ]
+   ],
+   "printed": 426017,
+   "sum": 3410478,
+   "gap": -2984461,
+   "p": 0.0,
+   "allowed": [
+    -3,
+    6
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r06:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r06",
+   "terms": [],
+   "explain": "無形固定資産合計 = sum of 無形固定資産 その他 lines",
+   "cells": [
+    [
+     "r06",
+     "c1"
+    ]
+   ],
+   "printed": 232301,
+   "sum": 0,
+   "gap": 232301,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r06:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r06",
+   "terms": [],
+   "explain": "無形固定資産合計 = sum of 無形固定資産 その他 lines",
+   "cells": [
+    [
+     "r06",
+     "c2"
+    ]
+   ],
+   "printed": 1202566,
+   "sum": 0,
+   "gap": 1202566,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-08-31', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section （1）連結貨借対照表 has no total on this page"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28,value_2026-08-31
+r01,,item,,資産の部流動資産現金及び預金売掛金商品及び製品原材料及び貯販品未収還付法人税等その他,資産の部 流動資産 現金及び預金 売掛金 商品及び製品 原材料及び貯販品 未収還付法人税等 その他,,百万円,10378,6737
+r02,,item,,流動資産合計固定資産,流動資産合計 固定資産,,百万円,2415,1800
+r03,,item,,有形固定資産建物及び構築物,有形固定資産 建物及び構築物,,百万円,36601,35755
+r04,,item,,減儲償却累計額,減儲償却累計額,,百万円,89414,90987
+r05,,item,,建物及び構築物(純額),建物及び構築物（純額）,"Buildings and structures, net",百万円,-39701,-41890
+r06,,item,,機械装置及び運搬具,機械装置及び運搬具,"Machinery, equipment and vehicles",百万円,49713,49096
+r07,,adjustment,r06,機械装置及び運搬具/減儲償却累計額,減儲償却累計額,,百万円,26457,27583
+r08,,net,r06,機械装置及び運搬具/機械装置及び運搬具(純額),機械装置及び運搬具（純額）,"Machinery, equipment and vehicles, net",百万円,-18046,-19018
+r09,,item,,土地,土地,Land,百万円,8410,8564
+r10,,item,,建設仮勘定,建設仮勘定,Construction in progress,百万円,13147,13189
+r11,,item,,その他,その他,Other,百万円,2534,4110
+r12,,adjustment,r11,その他/減儲償却累計額,減儲償却累計額,,百万円,17250,17103
+r13,,net,r11,その他/その他(純額),その他（純額）,"Other, net",百万円,-7145,-7755
+r14,,grand_total,,有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",百万円,10104,9348
+r15,,item,,無形固定資産,無形固定資産,Intangible assets,百万円,83910,84308
+r16,,item,,その他,その他,Other,百万円,1789,1641
+r17,,grand_total,,無形固定資産合計,無形固定資産合計,Total intangible assets,百万円,1789,1641
+r18,,item,,投資その他の資産,投資その他の資産,Investments and other assets,百万円,9436,9834
+r19,,item,,その他,その他,Other,百万円,-2,-2
+r20,,item,,貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,9433,9831
+r21,,grand_total,,投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,95133,95781
+r22,,grand_total,,固定資産合計,固定資産合計,Total non-current assets,百万円,131735,131537

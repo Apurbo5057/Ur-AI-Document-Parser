@@ -1,0 +1,584 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "（1）中間連結貸借対照表",
+  "statement": "interim_consolidated_balance_sheet",
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "株式会社 吉野家ホールディングス(9861) 2027年2月期 第2四半期（中間期）決算短信 2. 中間連結財務諸表及び主な注記 前連結会計年度 （2026年2月28日）",
+   "header_path": [
+    "株式会社 吉野家ホールディングス(9861) 2027年2月期 第2四半期（中間期）決算短信",
+    "2. 中間連結財務諸表及び主な注記",
+    "前連結会計年度 （2026年2月28日）"
+   ],
+   "period_end": "2026-02-28",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "株式会社 吉野家ホールディングス(9861) 2027年2月期 第2四半期（中間期）決算短信 2. 中間連結財務諸表及び主な注記 当中間連結会計期間 （2026年8月31日）",
+   "header_path": [
+    "株式会社 吉野家ホールディングス(9861) 2027年2月期 第2四半期（中間期）決算短信",
+    "2. 中間連結財務諸表及び主な注記",
+    "当中間連結会計期間 （2026年8月31日）"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "（単位：百万円）",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "(単位:百万円)",
+   "label_en": null
+  },
+  {
+   "label": "資産の部 流動資産 現金及び預金 受取手形及び売掛金 商品及び製品 仕掛品 原材料及び貯蔵品 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物（純額）",
+   "cells": {
+    "c1": {
+     "text": "21,638",
+     "value": 21638,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "26,550",
+     "value": 26550,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r02",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/資産の部流動資産現金及び預金受取手形及び売掛金商品及び製品仕掛品原材料及び貯蔵品その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物(純額)",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "6,803",
+     "value": 6803,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "8,530",
+     "value": 8530,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "4,614",
+     "value": 4614,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,297",
+     "value": 4297,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "66",
+     "value": 66,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "111",
+     "value": 111,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "4,186",
+     "value": 4186,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,274",
+     "value": 4274,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "4,781",
+     "value": 4781,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,583",
+     "value": 4583,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "△219",
+     "value": -219,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△223",
+     "value": -223,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "41,871",
+     "value": 41871,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "48,123",
+     "value": 48123,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "33,178",
+     "value": 33178,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "35,009",
+     "value": 35009,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "8,778",
+     "value": 8778,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "9,122",
+     "value": 9122,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "16,891",
+     "value": 16891,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "16,179",
+     "value": 16179,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "58,849",
+     "value": 58849,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "60,311",
+     "value": 60311,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,949",
+     "value": 1949,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,887",
+     "value": 1887,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,822",
+     "value": 1822,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,992",
+     "value": 1992,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "3,771",
+     "value": 3771,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,879",
+     "value": 3879,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "2,914",
+     "value": 2914,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,119",
+     "value": 3119,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "11,561",
+     "value": 11561,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "11,729",
+     "value": 11729,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "2,370",
+     "value": 2370,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,846",
+     "value": 2846,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "3,830",
+     "value": 3830,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,598",
+     "value": 3598,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "△344",
+     "value": -344,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△205",
+     "value": -205,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r21",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "20,331",
+     "value": 20331,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "21,088",
+     "value": 21088,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "82,953",
+     "value": 82953,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "85,279",
+     "value": 85279,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "124,824",
+     "value": 124824,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "133,403",
+     "value": 133403,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r24",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(単位:百万円)/",
+   "label_en": null
+  }
+ ],
+ "warnings": [
+  "table row 3: label '（単位：百万円）' found in a number column; its 0 numbers re-aligned from the first number column",
+  "table row 6: numbers without a label",
+  "table row 7: numbers without a label",
+  "table row 8: numbers without a label",
+  "table row 9: numbers without a label",
+  "table row 10: numbers without a label",
+  "table row 11: numbers without a label",
+  "table row 12: numbers without a label",
+  "table row 13: numbers without a label",
+  "table row 14: numbers without a label",
+  "table row 15: numbers without a label",
+  "table row 16: numbers without a label",
+  "table row 17: numbers without a label",
+  "table row 18: numbers without a label",
+  "table row 19: numbers without a label",
+  "table row 20: numbers without a label",
+  "table row 21: numbers without a label",
+  "table row 22: numbers without a label",
+  "table row 23: numbers without a label",
+  "table row 24: numbers without a label",
+  "table row 25: numbers without a label",
+  "table row 26: numbers without a label",
+  "table row 27: numbers without a label"
+ ],
+ "structure_from": "labels"
+}

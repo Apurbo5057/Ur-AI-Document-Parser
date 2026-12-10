@@ -1,0 +1,14 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-11-30,value_2026-08-31
+r01,0,section,,純資産の部,純資産の部,Net assets,千円,,
+r02,1,section,r01,純資産の部/株主資本,株主資本,Shareholders' equity,千円,,
+r03,2,item,r02,純資産の部/株主資本/資本金,資本金,Share capital,千円,610000,610000
+r04,2,item,r02,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,千円,58437,58437
+r05,2,item,r02,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,千円,2381849,2655740
+r06,2,item,r02,純資産の部/株主資本/自己株式,自己株式,Treasury shares,千円,-8368,-8368
+r07,2,total,r02,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,千円,3041918,3315808
+r08,1,section,r01,純資産の部/その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,千円,,
+r09,2,item,r08,純資産の部/その他の包括利益累計額/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,千円,22695,33804
+r10,2,item,r08,純資産の部/その他の包括利益累計額/為替換算調整勘定,為替換算調整勘定,Foreign currency translation adjustment,千円,68899,90562
+r11,2,total,r08,純資産の部/その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,千円,91594,124366
+r12,1,total,r01,純資産の部/純資産合計,純資産合計,Total net assets,千円,3133512,3440175
+r13,0,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,千円,8868081,8966477

@@ -1,0 +1,158 @@
+{
+ "tests": {
+  "exit_code": 0,
+  "seconds": 2.3,
+  "result": "26 passed in 0.64s"
+ },
+ "reader_a": {
+  "exit_code": 0,
+  "seconds_incl_python_startup": 0.3,
+  "cli_summary": "verdict=verified  arithmetic pass=20 fail=0 skip=0  rounding=truncate  coverage=72/72",
+  "rows": 43,
+  "indent_levels": 5,
+  "numbers": 72,
+  "nil_cells": 2,
+  "header": {
+   "statement": "consolidated_balance_sheet",
+   "unit": "千円",
+   "amendment": "after_correction",
+   "periods": [
+    "2025-03-31",
+    "2026-03-31"
+   ]
+  },
+  "underlined": [
+   {
+    "label": "投資有価証券",
+    "column": "c2",
+    "text": "218,836"
+   },
+   {
+    "label": "関係会社株式",
+    "column": "c2",
+    "text": "1,123"
+   }
+  ],
+  "verdict": "verified",
+  "summary": {
+   "arithmetic": {
+    "pass": 20
+   },
+   "sign": {
+    "pass": 72
+   },
+   "header": {
+    "pass": 4
+   },
+   "structure": {}
+  },
+  "rounding": {
+   "mode_used": "truncate",
+   "inferred": "truncate",
+   "log_likelihood": {
+    "exact": -230.6,
+    "truncate": -20.11,
+    "round": -57.18
+   }
+  },
+  "coverage": {
+   "value_cells": 72,
+   "in_some_check": 72
+  },
+  "matches_answer_key": true
+ },
+ "speed": {
+  "repeats": 20,
+  "read_page_seconds_median": 0.148,
+  "verify_ms_median": 0.96,
+  "cpu": "x86_64",
+  "cores_available": 4
+ },
+ "overlays": {
+  "clean_verdict": "verified",
+  "misread_verdict": "flagged",
+  "misread_suspects": [
+   "土地 [c2] 705,408",
+   "建設仮勘定 [c2] 4,553"
+  ],
+  "files": [
+   "overlay_clean.png",
+   "overlay_misread.png"
+  ]
+ },
+ "stress_test": {
+  "exit_code": 0,
+  "seconds": 194.4,
+  "trials": 1851,
+  "identical_to_committed": true,
+  "differences": {},
+  "single_char_caught": "1729/1773",
+  "single_char_caught_naive": "1657/1773",
+  "table": {
+   "digit_confusion": {
+    "trials": 899,
+    "caught": 1.0,
+    "caught_naive_tolerance": 0.9944,
+    "localized": 1.0,
+    "median_suspects": 2,
+    "mean_teds": 0.99929
+   },
+   "digit_confusion_last_digit": {
+    "trials": 201,
+    "caught": 0.7811,
+    "caught_naive_tolerance": 0.4527,
+    "localized": 0.9299,
+    "median_suspects": 2,
+    "mean_teds": 0.9992
+   },
+   "digit_dropped": {
+    "trials": 373,
+    "caught": 1.0,
+    "caught_naive_tolerance": 1.0,
+    "localized": 1.0,
+    "median_suspects": 2,
+    "mean_teds": 0.99823
+   },
+   "transposition": {
+    "trials": 291,
+    "caught": 1.0,
+    "caught_naive_tolerance": 0.9966,
+    "localized": 1.0,
+    "median_suspects": 2,
+    "mean_teds": 0.99846
+   },
+   "columns_swapped": {
+    "trials": 34,
+    "caught": 1.0,
+    "caught_naive_tolerance": 1.0,
+    "localized": 1.0,
+    "median_suspects": 10.0,
+    "mean_teds": 0.99171
+   },
+   "sign_dropped": {
+    "trials": 9,
+    "caught": 1.0,
+    "caught_naive_tolerance": 1.0,
+    "localized": 1.0,
+    "median_suspects": 1,
+    "mean_teds": 0.99933
+   },
+   "rows_swapped": {
+    "trials": 40,
+    "caught": 0.4,
+    "caught_naive_tolerance": 0.4,
+    "localized": 0.0,
+    "median_suspects": 3.0,
+    "mean_teds": 0.99168
+   },
+   "real_screenshot_misread": {
+    "trials": 4,
+    "caught": 1.0,
+    "caught_naive_tolerance": 0.75,
+    "localized": 1.0,
+    "median_suspects": 2.0,
+    "mean_teds": 0.99924
+   }
+  }
+ }
+}

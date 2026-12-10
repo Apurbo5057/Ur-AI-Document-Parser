@@ -1,0 +1,546 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -106.45,
+   "truncate": -13.63,
+   "round": -50.38
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 10
+  },
+  "sign": {
+   "pass": 2
+  },
+  "header": {
+   "pass": 4,
+   "fail": 1
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 47,
+  "in_some_check": 45,
+  "ratio": 0.957,
+  "uncovered": [
+   {
+    "row": "r26",
+    "column": "c1",
+    "label": "親会社の所有者に帰属する持分合計"
+   },
+   {
+    "row": "r26",
+    "column": "c2",
+    "label": "親会社の所有者に帰属する持分合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sum:r29:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r29",
+   "terms": [
+    "r19",
+    "r28"
+   ],
+   "explain": "負債及び資本合計 = sum of 負債及び資本 lines",
+   "cells": [
+    [
+     "r29",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r28",
+     "c1"
+    ]
+   ],
+   "printed": 139669,
+   "sum": 139669,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r29:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r29",
+   "terms": [
+    "r19",
+    "r28"
+   ],
+   "explain": "負債及び資本合計 = sum of 負債及び資本 lines",
+   "cells": [
+    [
+     "r29",
+     "c2"
+    ],
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r28",
+     "c2"
+    ]
+   ],
+   "printed": 146317,
+   "sum": 146317,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r19:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r19",
+   "terms": [
+    "r10",
+    "r18"
+   ],
+   "explain": "負債合計 = sum of 負債 lines",
+   "cells": [
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ]
+   ],
+   "printed": 91781,
+   "sum": 91781,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r19:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r19",
+   "terms": [
+    "r10",
+    "r18"
+   ],
+   "explain": "負債合計 = sum of 負債 lines",
+   "cells": [
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r18",
+     "c2"
+    ]
+   ],
+   "printed": 96235,
+   "sum": 96235,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r10:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r10",
+   "terms": [
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09"
+   ],
+   "explain": "流動負債合計 = sum of 流動負債 lines",
+   "cells": [
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ]
+   ],
+   "printed": 36131,
+   "sum": 36128,
+   "gap": 3,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r10:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r10",
+   "terms": [
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08",
+    "r09"
+   ],
+   "explain": "流動負債合計 = sum of 流動負債 lines",
+   "cells": [
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ]
+   ],
+   "printed": 37277,
+   "sum": 37274,
+   "gap": 3,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r18:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "explain": "非流動負債合計 = sum of 非流動負債 lines",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 55650,
+   "sum": 55648,
+   "gap": 2,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r18:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r18",
+   "terms": [
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "explain": "非流動負債合計 = sum of 非流動負債 lines",
+   "cells": [
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ]
+   ],
+   "printed": 58958,
+   "sum": 58953,
+   "gap": 5,
+   "p": 0.0014,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r28:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r28",
+   "terms": [
+    "r21",
+    "r22",
+    "r23",
+    "r24",
+    "r25",
+    "r27"
+   ],
+   "explain": "資本合計 = sum of 資本 lines",
+   "cells": [
+    [
+     "r28",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ],
+    [
+     "r27",
+     "c1"
+    ]
+   ],
+   "printed": 47888,
+   "sum": 47886,
+   "gap": 2,
+   "p": 0.4194,
+   "allowed": [
+    -1,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r28:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r28",
+   "terms": [
+    "r21",
+    "r22",
+    "r23",
+    "r24",
+    "r25",
+    "r27"
+   ],
+   "explain": "資本合計 = sum of 資本 lines",
+   "cells": [
+    [
+     "r28",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ],
+    [
+     "r27",
+     "c2"
+    ]
+   ],
+   "printed": 50082,
+   "sum": 50081,
+   "gap": 1,
+   "p": 0.55,
+   "allowed": [
+    -1,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r24:c1",
+   "type": "sign",
+   "target": "r24",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r24:c2",
+   "type": "sign",
+   "target": "r24",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

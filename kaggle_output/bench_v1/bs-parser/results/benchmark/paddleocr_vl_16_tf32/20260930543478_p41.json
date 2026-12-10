@@ -1,0 +1,642 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 (2025年3月31日) (修正再表示後)",
+   "header_path": [
+    "前連結会計年度 (2025年3月31日)",
+    "(修正再表示後)"
+   ],
+   "period_end": "2025-03-31",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当連結会計年度 (2026年3月31日) (修正再表示後)",
+   "header_path": [
+    "当連結会計年度 (2026年3月31日)",
+    "(修正再表示後)"
+   ],
+   "period_end": "2026-03-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "負債の部 流動負債 短期借入金 1年以内返済予定長期債務 営業債務及びその他の債務 その他の金融負債 未証法人所得税 引当金 その他の流動負債 流動負債合計 非流動負債 長期債務 その他の金融負債 未証法人所得税 退職給付に係る負債 引当金 縁延税金負債 その他の非流動負債 非流動負債合計 負債合計",
+   "cells": {
+    "c1": {
+     "text": "93,710",
+     "value": 93710,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "587,026",
+     "value": 587026,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r01",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "負債の部流動負債短期借入金1年以内返済予定長期債務営業債務及びその他の債務その他の金融負債未証法人所得税引当金その他の流動負債流動負債合計非流動負債長期債務その他の金融負債未証法人所得税退職給付に係る負債引当金縁延税金負債その他の非流動負債非流動負債合計負債合計",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "164,245",
+     "value": 164245,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "95,106",
+     "value": 95106,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r02",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "615,470",
+     "value": 615470,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "704,712",
+     "value": 704712,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "3,616",
+     "value": 3616,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,935",
+     "value": 2935,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "29,990",
+     "value": 29990,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "22,004",
+     "value": 22004,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "72,441",
+     "value": 72441,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "104,519",
+     "value": 104519,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "126,946",
+     "value": 126946,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "160,308",
+     "value": 160308,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,106,418",
+     "value": 1106418,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,676,610",
+     "value": 1676610,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "381,237",
+     "value": 381237,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "431,272",
+     "value": 431272,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "3,718",
+     "value": 3718,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,646",
+     "value": 3646,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "7",
+     "value": 7,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "270",
+     "value": 270,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "33,071",
+     "value": 33071,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "34,628",
+     "value": 34628,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "54,883",
+     "value": 54883,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "64,939",
+     "value": 64939,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "60,934",
+     "value": 60934,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "117,562",
+     "value": 117562,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "12,767",
+     "value": 12767,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "13,968",
+     "value": 13968,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "546,617",
+     "value": 546617,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "666,285",
+     "value": 666285,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,653,035",
+     "value": 1653035,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,342,895",
+     "value": 2342895,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "資本の部 資本金 資本剩余金 利益剩余金 その他の資本の構成要素 自己株式 親会社の所有者に帰属する持分合計 非支配持分 資本合計 負債及び資本合計",
+   "cells": {
+    "c1": {
+     "text": "87,784",
+     "value": 87784,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "87,784",
+     "value": 87784,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "資本の部資本金資本剩余金利益剩余金その他の資本の構成要素自己株式親会社の所有者に帰属する持分合計非支配持分資本合計負債及び資本合計",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "97,299",
+     "value": 97299,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "97,478",
+     "value": 97478,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "895,546",
+     "value": 895546,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "314,786",
+     "value": 314786,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "334,790",
+     "value": 334790,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "469,715",
+     "value": 469715,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "△175,604",
+     "value": -175604,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△175,599",
+     "value": -175599,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r22",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,239,815",
+     "value": 1239815,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "794,164",
+     "value": 794164,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "26,915",
+     "value": 26915,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "△29,438",
+     "value": -29438,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r24",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,266,730",
+     "value": 1266730,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "764,726",
+     "value": 764726,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r25",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "2,919,765",
+     "value": 2919765,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,107,621",
+     "value": 3107621,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r26",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  }
+ ],
+ "warnings": [
+  "table row 4: numbers without a label",
+  "table row 5: numbers without a label",
+  "table row 6: numbers without a label",
+  "table row 7: numbers without a label",
+  "table row 8: numbers without a label",
+  "table row 9: numbers without a label",
+  "table row 10: numbers without a label",
+  "table row 11: numbers without a label",
+  "table row 12: numbers without a label",
+  "table row 13: numbers without a label",
+  "table row 14: numbers without a label",
+  "table row 15: numbers without a label",
+  "table row 16: numbers without a label",
+  "table row 17: numbers without a label",
+  "table row 18: numbers without a label",
+  "table row 19: numbers without a label",
+  "table row 21: numbers without a label",
+  "table row 22: numbers without a label",
+  "table row 23: numbers without a label",
+  "table row 24: numbers without a label",
+  "table row 25: numbers without a label",
+  "table row 26: numbers without a label",
+  "table row 27: numbers without a label",
+  "table row 28: numbers without a label"
+ ],
+ "structure_from": "labels"
+}

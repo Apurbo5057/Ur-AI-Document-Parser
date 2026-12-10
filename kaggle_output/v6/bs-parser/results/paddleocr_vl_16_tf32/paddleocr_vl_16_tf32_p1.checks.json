@@ -1,0 +1,879 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -230.46,
+   "truncate": -180.25,
+   "round": -183.02
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 3,
+   "fail": 10,
+   "skip": 1
+  },
+  "sign": {},
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "fail": 1,
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 50,
+  "in_some_check": 46,
+  "ratio": 0.92,
+  "uncovered": [
+   {
+    "row": "r24",
+    "column": "c1",
+    "label": "投資有併証券"
+   },
+   {
+    "row": "r25",
+    "column": "c1",
+    "label": "関係会社株式"
+   },
+   {
+    "row": "r27",
+    "column": "c1",
+    "label": "退職給付に係る資産"
+   },
+   {
+    "row": "r28",
+    "column": "c1",
+    "label": "その他"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r03",
+   "column": "c1",
+   "label": "土地",
+   "text": "2, 121, 360"
+  },
+  {
+   "row": "r03",
+   "column": "c2",
+   "label": "土地",
+   "text": "1, 880, 082"
+  },
+  {
+   "row": "r04",
+   "column": "c1",
+   "label": "リース資産",
+   "text": "△1, 923, 585"
+  },
+  {
+   "row": "r04",
+   "column": "c2",
+   "label": "リース資産",
+   "text": "△1, 640, 253"
+  },
+  {
+   "row": "r05",
+   "column": "c1",
+   "label": "減価償却票計額",
+   "text": "197, 775"
+  },
+  {
+   "row": "r05",
+   "column": "c2",
+   "label": "減価償却票計額",
+   "text": "239, 828"
+  },
+  {
+   "row": "r06",
+   "column": "c1",
+   "label": "建物及び構築物（純額）",
+   "text": "4, 024, 922"
+  },
+  {
+   "row": "r06",
+   "column": "c2",
+   "label": "建物及び構築物（純額）",
+   "text": "2, 250, 799"
+  },
+  {
+   "row": "r07",
+   "column": "c1",
+   "label": "機械装置及び運搬具",
+   "text": "△3, 634, 165"
+  },
+  {
+   "row": "r07",
+   "column": "c2",
+   "label": "機械装置及び運搬具",
+   "text": "△1, 914, 091"
+  },
+  {
+   "row": "r08",
+   "column": "c1",
+   "label": "減価償却票計額",
+   "text": "390, 757"
+  },
+  {
+   "row": "r08",
+   "column": "c2",
+   "label": "減価償却票計額",
+   "text": "336, 708"
+  },
+  {
+   "row": "r09",
+   "column": "c1",
+   "label": "機械装置及び運搬具（純額）",
+   "text": "768, 976"
+  },
+  {
+   "row": "r09",
+   "column": "c2",
+   "label": "機械装置及び運搬具（純額）",
+   "text": "705, 403"
+  },
+  {
+   "row": "r10",
+   "column": "c1",
+   "label": "土地",
+   "text": "210, 746"
+  },
+  {
+   "row": "r10",
+   "column": "c2",
+   "label": "土地",
+   "text": "213, 939"
+  },
+  {
+   "row": "r11",
+   "column": "c1",
+   "label": "リース資産",
+   "text": "△147, 599"
+  },
+  {
+   "row": "r11",
+   "column": "c2",
+   "label": "リース資産",
+   "text": "△172, 066"
+  },
+  {
+   "row": "r12",
+   "column": "c1",
+   "label": "減価償却票計額",
+   "text": "63, 146"
+  },
+  {
+   "row": "r12",
+   "column": "c2",
+   "label": "減価償却票計額",
+   "text": "41, 872"
+  },
+  {
+   "row": "r13",
+   "column": "c1",
+   "label": "リース資産（純額）",
+   "text": "-"
+  },
+  {
+   "row": "r13",
+   "column": "c2",
+   "label": "リース資産（純額）",
+   "text": "4, 553"
+  },
+  {
+   "row": "r14",
+   "column": "c1",
+   "label": "建設仮勘定",
+   "text": "848, 814"
+  },
+  {
+   "row": "r14",
+   "column": "c2",
+   "label": "建設仮勘定",
+   "text": "446, 126"
+  },
+  {
+   "row": "r15",
+   "column": "c1",
+   "label": "その他",
+   "text": "△840, 375"
+  },
+  {
+   "row": "r15",
+   "column": "c2",
+   "label": "その他",
+   "text": "△421, 883"
+  },
+  {
+   "row": "r16",
+   "column": "c1",
+   "label": "減価償却票計額",
+   "text": "8, 439"
+  },
+  {
+   "row": "r16",
+   "column": "c2",
+   "label": "減価償却票計額",
+   "text": "24, 243"
+  },
+  {
+   "row": "r17",
+   "column": "c1",
+   "label": "その他（純額）",
+   "text": "1, 429, 094"
+  },
+  {
+   "row": "r17",
+   "column": "c2",
+   "label": "その他（純額）",
+   "text": "1, 352, 610"
+  },
+  {
+   "row": "r29",
+   "column": "c1",
+   "label": "投資その他の資産合計",
+   "text": "197, 069"
+  },
+  {
+   "row": "r30",
+   "column": "c1",
+   "label": "固定資産合計",
+   "text": "1, 670, 426"
+  },
+  {
+   "row": "r30",
+   "column": "c2",
+   "label": "固定資産合計",
+   "text": "1, 757, 841"
+  },
+  {
+   "row": "r31",
+   "column": "c1",
+   "label": "資産合計",
+   "text": "7, 534, 110"
+  },
+  {
+   "row": "r31",
+   "column": "c2",
+   "label": "資産合計",
+   "text": "5, 135, 249"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r31:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r31",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r09",
+    "r10",
+    "r13",
+    "r14",
+    "r17",
+    "r30"
+   ],
+   "explain": "資産合計 = sum of 資産の部 流動資産 現金及び預金 受取手形 売掛金 電子記録債権 商品及び製品 仕掛品 原材料及び貯蔵品 短期貸付金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物 lines",
+   "cells": [
+    [
+     "r31",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r30",
+     "c1"
+    ]
+   ],
+   "printed": 7534110,
+   "sum": 9348528,
+   "gap": -1814418,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    7
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r31:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r31",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r09",
+    "r10",
+    "r13",
+    "r14",
+    "r17",
+    "r30"
+   ],
+   "explain": "資産合計 = sum of 資産の部 流動資産 現金及び預金 受取手形 売掛金 電子記録債権 商品及び製品 仕掛品 原材料及び貯蔵品 短期貸付金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物 lines",
+   "cells": [
+    [
+     "r31",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r30",
+     "c2"
+    ]
+   ],
+   "printed": 5135249,
+   "sum": 7210928,
+   "gap": -2075679,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    8
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r30:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r30",
+   "terms": [
+    "r22",
+    "r29"
+   ],
+   "explain": "固定資産合計 = sum of 有形固定資産合計 lines",
+   "cells": [
+    [
+     "r30",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r29",
+     "c1"
+    ]
+   ],
+   "printed": 1670426,
+   "sum": 241330,
+   "gap": 1429096,
+   "p": 0.0,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r30:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r30",
+   "terms": [
+    "r22",
+    "r29"
+   ],
+   "explain": "固定資産合計 = sum of 有形固定資産合計 lines",
+   "cells": [
+    [
+     "r30",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r29",
+     "c2"
+    ]
+   ],
+   "printed": 1757841,
+   "sum": 405231,
+   "gap": 1352610,
+   "p": 0.0,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r22:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r22",
+   "terms": [
+    "r20",
+    "r21"
+   ],
+   "explain": "無形固定資産合計 = sum of 無形固定資産 lines",
+   "cells": [
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ]
+   ],
+   "printed": 44261,
+   "sum": 44260,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r22:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r22",
+   "terms": [
+    "r20",
+    "r21"
+   ],
+   "explain": "無形固定資産合計 = sum of 無形固定資産 lines",
+   "cells": [
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ]
+   ],
+   "printed": 35869,
+   "sum": 35868,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r29:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r29",
+   "terms": [
+    "r24",
+    "r25",
+    "r26",
+    "r27",
+    "r28"
+   ],
+   "explain": "投資その他の資産合計 = sum of 投資その他の資産 lines",
+   "cells": [
+    [
+     "r29",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ],
+    [
+     "r26",
+     "c1"
+    ],
+    [
+     "r27",
+     "c1"
+    ],
+    [
+     "r28",
+     "c1"
+    ]
+   ],
+   "status": "skip",
+   "reason": "missing cell"
+  },
+  {
+   "id": "sum:r29:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r29",
+   "terms": [
+    "r24",
+    "r25",
+    "r26",
+    "r27",
+    "r28"
+   ],
+   "explain": "投資その他の資産合計 = sum of 投資その他の資産 lines",
+   "cells": [
+    [
+     "r29",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ],
+    [
+     "r26",
+     "c2"
+    ],
+    [
+     "r27",
+     "c2"
+    ],
+    [
+     "r28",
+     "c2"
+    ]
+   ],
+   "printed": 369362,
+   "sum": 369361,
+   "gap": 1,
+   "p": 0.2167,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r09:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r09",
+   "terms": [
+    "r07",
+    "r08"
+   ],
+   "explain": "機械装置及び運搬具（純額） = 機械装置及び運搬具 + 減価償却票計額",
+   "cells": [
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ]
+   ],
+   "printed": 768976,
+   "sum": -3243408,
+   "gap": 4012384,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "net:r09:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r09",
+   "terms": [
+    "r07",
+    "r08"
+   ],
+   "explain": "機械装置及び運搬具（純額） = 機械装置及び運搬具 + 減価償却票計額",
+   "cells": [
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ]
+   ],
+   "printed": 705403,
+   "sum": -1577383,
+   "gap": 2282786,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "net:r13:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r13",
+   "terms": [
+    "r11",
+    "r12"
+   ],
+   "explain": "リース資産（純額） = リース資産 + 減価償却票計額",
+   "cells": [
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ]
+   ],
+   "printed": 0,
+   "sum": -84453,
+   "gap": 84453,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "net:r13:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r13",
+   "terms": [
+    "r11",
+    "r12"
+   ],
+   "explain": "リース資産（純額） = リース資産 + 減価償却票計額",
+   "cells": [
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ]
+   ],
+   "printed": 4553,
+   "sum": -130194,
+   "gap": 134747,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "net:r17:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r17",
+   "terms": [
+    "r15",
+    "r16"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却票計額",
+   "cells": [
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ]
+   ],
+   "printed": 1429094,
+   "sum": -831936,
+   "gap": 2261030,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "net:r17:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r17",
+   "terms": [
+    "r15",
+    "r16"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却票計額",
+   "cells": [
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ]
+   ],
+   "printed": 1352610,
+   "sum": -397640,
+   "gap": 1750250,
+   "p": 0.0,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-03-31', '2026-03-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section （単位：千円） has no total on this page"
+  },
+  {
+   "id": "structure:cells:r26",
+   "status": "fail",
+   "target": "r26",
+   "explain": "長期貸付金: no value or '－' in ['c1']"
+  }
+ ]
+}

@@ -1,0 +1,835 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "## （1） 連結貸借対照表",
+  "statement": "consolidated_balance_sheet",
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 (2025年8月31日)",
+   "header_path": [
+    "前連結会計年度 (2025年8月31日)"
+   ],
+   "period_end": "2025-08-31",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当連結会計年度 (2026年8月31日)",
+   "header_path": [
+    "当連結会計年度 (2026年8月31日)"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産の部",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "資産の部",
+   "label_en": "Assets"
+  },
+  {
+   "label": "流動資産",
+   "cells": {},
+   "id": "r02",
+   "kind": "section",
+   "parent": "r01",
+   "path": "資産の部/流動資産",
+   "label_en": "Current assets"
+  },
+  {
+   "label": "現金及び預金",
+   "cells": {
+    "c1": {
+     "text": "24,016",
+     "value": 24016,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "41,791",
+     "value": 41791,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/現金及び預金",
+   "label_en": "Cash and deposits"
+  },
+  {
+   "label": "売掛金",
+   "cells": {
+    "c1": {
+     "text": "1,417",
+     "value": 1417,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,095",
+     "value": 4095,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/売掛金",
+   "label_en": "Accounts receivable - trade"
+  },
+  {
+   "label": "契約資産",
+   "cells": {
+    "c1": {
+     "text": "844",
+     "value": 844,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "674",
+     "value": 674,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/契約資産",
+   "label_en": "Contract assets"
+  },
+  {
+   "label": "開発事業等支出金",
+   "cells": {
+    "c1": {
+     "text": "16,940",
+     "value": 16940,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6,325",
+     "value": 6325,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/開発事業等支出金",
+   "label_en": null
+  },
+  {
+   "label": "販売用不動産",
+   "cells": {
+    "c1": {
+     "text": "36,381",
+     "value": 36381,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "64,888",
+     "value": 64888,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/販売用不動産",
+   "label_en": null
+  },
+  {
+   "label": "前払金",
+   "cells": {
+    "c1": {
+     "text": "3,199",
+     "value": 3199,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5,189",
+     "value": 5189,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/前払金",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "4,566",
+     "value": 4566,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "22,574",
+     "value": 22574,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "貸倒引当金",
+   "cells": {
+    "c1": {
+     "text": "△26",
+     "value": -26,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△41",
+     "value": -41,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産の部/流動資産/貸倒引当金",
+   "label_en": "Allowance for doubtful accounts"
+  },
+  {
+   "label": "流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "87,339",
+     "value": 87339,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "145,498",
+     "value": 145498,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "total",
+   "parent": "r02",
+   "total_of": "r02",
+   "path": "資産の部/流動資産/流動資産合計",
+   "label_en": "Total current assets"
+  },
+  {
+   "label": "固定資産",
+   "cells": {},
+   "id": "r12",
+   "kind": "section",
+   "parent": "r01",
+   "path": "資産の部/固定資産",
+   "label_en": "Non-current assets"
+  },
+  {
+   "label": "有形固定資産",
+   "cells": {},
+   "id": "r13",
+   "kind": "section",
+   "parent": "r12",
+   "path": "資産の部/固定資産/有形固定資産",
+   "label_en": "Property, plant and equipment"
+  },
+  {
+   "label": "建物及び構築物",
+   "cells": {
+    "c1": {
+     "text": "7,111",
+     "value": 7111,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "31,224",
+     "value": 31224,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": "r13",
+   "path": "資産の部/固定資産/有形固定資産/建物及び構築物",
+   "label_en": "Buildings and structures"
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△745",
+     "value": -745,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△2,952",
+     "value": -2952,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r15",
+   "kind": "adjustment",
+   "parent": "r14",
+   "adjusts": "r14",
+   "path": "資産の部/固定資産/有形固定資産/建物及び構築物/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "建物及び構築物（純額）",
+   "cells": {
+    "c1": {
+     "text": "6,365",
+     "value": 6365,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "28,271",
+     "value": 28271,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "net",
+   "parent": "r14",
+   "net_of": "r14",
+   "path": "資産の部/固定資産/有形固定資産/建物及び構築物/建物及び構築物(純額)",
+   "label_en": "Buildings and structures, net"
+  },
+  {
+   "label": "機械装置及び運搬具",
+   "cells": {
+    "c1": {
+     "text": "2,451",
+     "value": 2451,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,151",
+     "value": 3151,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": "r13",
+   "path": "資産の部/固定資産/有形固定資産/機械装置及び運搬具",
+   "label_en": "Machinery, equipment and vehicles"
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△760",
+     "value": -760,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△1,298",
+     "value": -1298,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r18",
+   "kind": "adjustment",
+   "parent": "r17",
+   "adjusts": "r17",
+   "path": "資産の部/固定資産/有形固定資産/機械装置及び運搬具/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "機械装置及び運搬具（純額）",
+   "cells": {
+    "c1": {
+     "text": "1,690",
+     "value": 1690,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,852",
+     "value": 1852,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "net",
+   "parent": "r17",
+   "net_of": "r17",
+   "path": "資産の部/固定資産/有形固定資産/機械装置及び運搬具/機械装置及び運搬具(純額)",
+   "label_en": "Machinery, equipment and vehicles, net"
+  },
+  {
+   "label": "工具、器具及び備品",
+   "cells": {
+    "c1": {
+     "text": "1,287",
+     "value": 1287,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,303",
+     "value": 2303,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": "r13",
+   "path": "資産の部/固定資産/有形固定資産/工具、器具及び備品",
+   "label_en": "Tools, furniture and fixtures"
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△304",
+     "value": -304,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△739",
+     "value": -739,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r21",
+   "kind": "adjustment",
+   "parent": "r20",
+   "adjusts": "r20",
+   "path": "資産の部/固定資産/有形固定資産/工具、器具及び備品/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "工具、器具及び備品（純額）",
+   "cells": {
+    "c1": {
+     "text": "983",
+     "value": 983,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,564",
+     "value": 1564,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "net",
+   "parent": "r20",
+   "net_of": "r20",
+   "path": "資産の部/固定資産/有形固定資産/工具、器具及び備品/工具、器具及び備品(純額)",
+   "label_en": "Tools, furniture and fixtures, net"
+  },
+  {
+   "label": "土地",
+   "cells": {
+    "c1": {
+     "text": "607",
+     "value": 607,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6,630",
+     "value": 6630,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "item",
+   "parent": "r13",
+   "path": "資産の部/固定資産/有形固定資産/土地",
+   "label_en": "Land"
+  },
+  {
+   "label": "リース資産",
+   "cells": {
+    "c1": {
+     "text": "3,328",
+     "value": 3328,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,325",
+     "value": 3325,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r24",
+   "kind": "item",
+   "parent": "r13",
+   "path": "資産の部/固定資産/有形固定資産/リース資産",
+   "label_en": "Leased assets"
+  },
+  {
+   "label": "減価償却累計額",
+   "cells": {
+    "c1": {
+     "text": "△425",
+     "value": -425,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△524",
+     "value": -524,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r25",
+   "kind": "adjustment",
+   "parent": "r24",
+   "adjusts": "r24",
+   "path": "資産の部/固定資産/有形固定資産/リース資産/減価償却累計額",
+   "label_en": "Accumulated depreciation"
+  },
+  {
+   "label": "リース資産（純額）",
+   "cells": {
+    "c1": {
+     "text": "2,902",
+     "value": 2902,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,801",
+     "value": 2801,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r26",
+   "kind": "net",
+   "parent": "r24",
+   "net_of": "r24",
+   "path": "資産の部/固定資産/有形固定資産/リース資産/リース資産(純額)",
+   "label_en": "Leased assets, net"
+  },
+  {
+   "label": "建設仮勘定",
+   "cells": {
+    "c1": {
+     "text": "363",
+     "value": 363,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,992",
+     "value": 4992,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r27",
+   "kind": "item",
+   "parent": "r13",
+   "path": "資産の部/固定資産/有形固定資産/建設仮勘定",
+   "label_en": "Construction in progress"
+  },
+  {
+   "label": "有形固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "12,914",
+     "value": 12914,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "46,112",
+     "value": 46112,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r28",
+   "kind": "total",
+   "parent": "r13",
+   "total_of": "r13",
+   "path": "資産の部/固定資産/有形固定資産/有形固定資産合計",
+   "label_en": "Total property, plant and equipment"
+  },
+  {
+   "label": "無形固定資産",
+   "cells": {
+    "c1": {
+     "text": "798",
+     "value": 798,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,925",
+     "value": 1925,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r29",
+   "kind": "item",
+   "parent": "r12",
+   "path": "資産の部/固定資産/無形固定資産",
+   "label_en": "Intangible assets"
+  },
+  {
+   "label": "投資その他の資産",
+   "cells": {},
+   "id": "r30",
+   "kind": "section",
+   "parent": "r12",
+   "path": "資産の部/固定資産/投資その他の資産",
+   "label_en": "Investments and other assets"
+  },
+  {
+   "label": "投資有価証券",
+   "cells": {
+    "c1": {
+     "text": "10,658",
+     "value": 10658,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "16,151",
+     "value": 16151,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r31",
+   "kind": "item",
+   "parent": "r30",
+   "path": "資産の部/固定資産/投資その他の資産/投資有価証券",
+   "label_en": "Investment securities"
+  },
+  {
+   "label": "繰延税金資産",
+   "cells": {
+    "c1": {
+     "text": "1,430",
+     "value": 1430,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,618",
+     "value": 1618,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r32",
+   "kind": "item",
+   "parent": "r30",
+   "path": "資産の部/固定資産/投資その他の資産/繰延税金資産",
+   "label_en": "Deferred tax assets"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "8,439",
+     "value": 8439,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "10,642",
+     "value": 10642,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r33",
+   "kind": "item",
+   "parent": "r30",
+   "path": "資産の部/固定資産/投資その他の資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "投資その他の資産合計",
+   "cells": {
+    "c1": {
+     "text": "20,528",
+     "value": 20528,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "28,412",
+     "value": 28412,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r34",
+   "kind": "total",
+   "parent": "r30",
+   "total_of": "r30",
+   "path": "資産の部/固定資産/投資その他の資産/投資その他の資産合計",
+   "label_en": "Total investments and other assets"
+  },
+  {
+   "label": "固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "34,241",
+     "value": 34241,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "76,450",
+     "value": 76450,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r35",
+   "kind": "total",
+   "parent": "r12",
+   "total_of": "r12",
+   "path": "資産の部/固定資産/固定資産合計",
+   "label_en": "Total non-current assets"
+  },
+  {
+   "label": "繰延資産",
+   "cells": {},
+   "id": "r36",
+   "kind": "section",
+   "parent": "r01",
+   "path": "資産の部/繰延資産",
+   "label_en": null
+  },
+  {
+   "label": "社債発行費",
+   "cells": {
+    "c1": {
+     "text": "106",
+     "value": 106,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "182",
+     "value": 182,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r37",
+   "kind": "item",
+   "parent": "r36",
+   "path": "資産の部/繰延資産/社債発行費",
+   "label_en": null
+  },
+  {
+   "label": "繰延資産合計",
+   "cells": {
+    "c1": {
+     "text": "106",
+     "value": 106,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "182",
+     "value": 182,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r38",
+   "kind": "total",
+   "parent": "r36",
+   "total_of": "r36",
+   "path": "資産の部/繰延資産/繰延資産合計",
+   "label_en": null
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "121,688",
+     "value": 121688,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "222,132",
+     "value": 222132,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r39",
+   "kind": "total",
+   "parent": "r01",
+   "total_of": "r01",
+   "path": "資産の部/資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "labels"
+}

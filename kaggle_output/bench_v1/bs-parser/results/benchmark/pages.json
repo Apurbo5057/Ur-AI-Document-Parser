@@ -1,0 +1,8424 @@
+[
+ {
+  "page": "20260826526557_p10",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260826526557_p10",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260826526557_p10",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 28,
+  "extra": 8,
+  "rows": {
+   "gold": 39,
+   "pred": 24,
+   "aligned": 18
+  },
+  "labels": 0.4615,
+  "parents": 0.1538,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 0.727,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "11,303,492",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "9,762,820",
+    "pred": null
+   },
+   {
+    "label": "受取手形",
+    "path": "資産の部/流動資産/受取手形",
+    "column": "c1",
+    "gold": "123,237",
+    "pred": null
+   },
+   {
+    "label": "受取手形",
+    "path": "資産の部/流動資産/受取手形",
+    "column": "c2",
+    "gold": "103,479",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c1",
+    "gold": "2,806,826",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c2",
+    "gold": "3,182,526",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260826526557_p10",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260826526557_p11",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260826526557_p11",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 0.9706,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260826526557_p11",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 56,
+  "rows": {
+   "gold": 34,
+   "pred": 28,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.564,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c1",
+    "gold": "3,623,087",
+    "pred": null
+   },
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c2",
+    "gold": "3,251,276",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "9,472,879",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "9,968,879",
+    "pred": null
+   },
+   {
+    "label": "1年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c1",
+    "gold": "8,964,611",
+    "pred": null
+   },
+   {
+    "label": "1年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "8,829,207",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260826526557_p11",
+  "doc": "20260826526557",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 0.9706,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260903531293_p8",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 21
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260903531293_p8",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 21
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260903531293_p8",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 32,
+  "extra": 4,
+  "rows": {
+   "gold": 21,
+   "pred": 19,
+   "aligned": 17
+  },
+  "labels": 0.7619,
+  "parents": 0.0476,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2
+  },
+  "coverage": 0.389,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c1",
+    "gold": "360,981",
+    "pred": null
+   },
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c2",
+    "gold": "355,780",
+    "pred": null
+   },
+   {
+    "label": "有形固定資産",
+    "path": "資産/非流動資産/有形固定資産",
+    "column": "c1",
+    "gold": "278,771",
+    "pred": null
+   },
+   {
+    "label": "有形固定資産",
+    "path": "資産/非流動資産/有形固定資産",
+    "column": "c2",
+    "gold": "293,338",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260903531293_p8",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 21
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260903531293_p9",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 2,
+  "rows": {
+   "gold": 32,
+   "pred": 33,
+   "aligned": 31
+  },
+  "labels": 0.9688,
+  "parents": 0.9688,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 6
+  },
+  "coverage": 0.963,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "親会社の所有者に帰属する 持分合計",
+    "path": "負債及び資本/資本/親会社の所有者に帰属する持分合計",
+    "column": "c1",
+    "gold": "610,601",
+    "pred": null
+   },
+   {
+    "label": "親会社の所有者に帰属する 持分合計",
+    "path": "負債及び資本/資本/親会社の所有者に帰属する持分合計",
+    "column": "c2",
+    "gold": "658,819",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260903531293_p9",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 33,
+   "aligned": 32
+  },
+  "labels": 0.9688,
+  "parents": 0.875,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260903531293_p9",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 2,
+  "extra": 52,
+  "rows": {
+   "gold": 32,
+   "pred": 27,
+   "aligned": 4
+  },
+  "labels": 0.125,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.481,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債及び資本/負債/流動負債/営業債務及びその他の債務",
+    "column": "c1",
+    "gold": "380,590",
+    "pred": null
+   },
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債及び資本/負債/流動負債/営業債務及びその他の債務",
+    "column": "c2",
+    "gold": "330,010",
+    "pred": null
+   },
+   {
+    "label": "契約負債",
+    "path": "負債及び資本/負債/流動負債/契約負債",
+    "column": "c1",
+    "gold": "105,596",
+    "pred": null
+   },
+   {
+    "label": "契約負債",
+    "path": "負債及び資本/負債/流動負債/契約負債",
+    "column": "c2",
+    "gold": "113,253",
+    "pred": null
+   },
+   {
+    "label": "社債及び借入金",
+    "path": "負債及び資本/負債/流動負債/社債及び借入金",
+    "column": "c1",
+    "gold": "158,447",
+    "pred": null
+   },
+   {
+    "label": "社債及び借入金",
+    "path": "負債及び資本/負債/流動負債/社債及び借入金",
+    "column": "c2",
+    "gold": "146,578",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260903531293_p9",
+  "doc": "20260903531293",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 33,
+   "aligned": 32
+  },
+  "labels": 0.9688,
+  "parents": 0.875,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260925540585_p6",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 21
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260925540585_p6",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 21
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260925540585_p6",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 8,
+  "extra": 2,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 19
+  },
+  "labels": 0.8571,
+  "parents": 0.381,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 1
+  },
+  "coverage": 0.421,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "23,467",
+    "pred": "276,797"
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "20,045",
+    "pred": null
+   },
+   {
+    "label": "受取手形、売掛金及び契約資産",
+    "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+    "column": "c1",
+    "gold": "276,797",
+    "pred": "65,902"
+   },
+   {
+    "label": "受取手形、売掛金及び契約資産",
+    "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+    "column": "c2",
+    "gold": "287,330",
+    "pred": null
+   },
+   {
+    "label": "電子記録債権",
+    "path": "資産の部/流動資産/電子記録債権",
+    "column": "c1",
+    "gold": "65,902",
+    "pred": "112,036"
+   },
+   {
+    "label": "電子記録債権",
+    "path": "資産の部/流動資産/電子記録債権",
+    "column": "c2",
+    "gold": "60,937",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260925540585_p6",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 21,
+   "pred": 21,
+   "aligned": 21
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260925540585_p7",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260925540585_p7",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 0.9697,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260925540585_p7",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 38,
+  "extra": 16,
+  "rows": {
+   "gold": 33,
+   "pred": 27,
+   "aligned": 19
+  },
+  "labels": 0.5758,
+  "parents": 0.0303,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c1",
+    "gold": "135,772",
+    "pred": null
+   },
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c2",
+    "gold": "137,560",
+    "pred": null
+   },
+   {
+    "label": "長期借入金",
+    "path": "負債の部/固定負債/長期借入金",
+    "column": "c1",
+    "gold": "36,032",
+    "pred": null
+   },
+   {
+    "label": "長期借入金",
+    "path": "負債の部/固定負債/長期借入金",
+    "column": "c2",
+    "gold": "32,329",
+    "pred": null
+   },
+   {
+    "label": "繰延税金負債",
+    "path": "負債の部/固定負債/繰延税金負債",
+    "column": "c1",
+    "gold": "99,347",
+    "pred": null
+   },
+   {
+    "label": "繰延税金負債",
+    "path": "負債の部/固定負債/繰延税金負債",
+    "column": "c2",
+    "gold": "94,276",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260925540585_p7",
+  "doc": "20260925540585",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 0.9697,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260928540923_p6",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 38,
+   "pred": 38,
+   "aligned": 38
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260928540923_p6",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 38,
+   "pred": 38,
+   "aligned": 38
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260928540923_p6",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20260928540923_p6",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 38,
+   "pred": 38,
+   "aligned": 38
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260928540923_p7",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 24,
+  "extra": 1,
+  "rows": {
+   "gold": 15,
+   "pred": 16,
+   "aligned": 15
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260928540923_p7",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 24,
+  "extra": 0,
+  "rows": {
+   "gold": 15,
+   "pred": 15,
+   "aligned": 15
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260928540923_p7",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 22,
+  "extra": 2,
+  "rows": {
+   "gold": 15,
+   "pred": 13,
+   "aligned": 12
+  },
+  "labels": 0.7333,
+  "parents": 0.4,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "coverage": 0.5,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "資本金",
+    "path": "純資産の部/株主資本/資本金",
+    "column": "c1",
+    "gold": "3,566,800",
+    "pred": null
+   },
+   {
+    "label": "資本金",
+    "path": "純資産の部/株主資本/資本金",
+    "column": "c2",
+    "gold": "3,566,800",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260928540923_p7",
+  "doc": "20260928540923",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 24,
+  "extra": 0,
+  "rows": {
+   "gold": 15,
+   "pred": 15,
+   "aligned": 15
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260930543478_p40",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 1,
+  "rows": {
+   "gold": 20,
+   "pred": 27,
+   "aligned": 20
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.971,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260930543478_p40",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 20,
+   "pred": 20,
+   "aligned": 20
+  },
+  "labels": 0.95,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260930543478_p40",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 32,
+  "extra": 2,
+  "rows": {
+   "gold": 20,
+   "pred": 18,
+   "aligned": 17
+  },
+  "labels": 0.75,
+  "parents": 0.45,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "coverage": 0.588,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産の部/流動資産/現金及び現金同等物",
+    "column": "c1",
+    "gold": "246,254",
+    "pred": null
+   },
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産の部/流動資産/現金及び現金同等物",
+    "column": "c2",
+    "gold": "852,204",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260930543478_p40",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 20,
+   "pred": 20,
+   "aligned": 20
+  },
+  "labels": 0.95,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260930543478_p41",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 1,
+  "rows": {
+   "gold": 30,
+   "pred": 35,
+   "aligned": 30
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 2
+  },
+  "coverage": 0.981,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260930543478_p41",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 30,
+   "pred": 30,
+   "aligned": 30
+  },
+  "labels": 1.0,
+  "parents": 0.9333,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 2
+  },
+  "coverage": 0.923,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20260930543478_p41",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 52,
+  "rows": {
+   "gold": 30,
+   "pred": 26,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.769,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "93,710",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "587,026",
+    "pred": null
+   },
+   {
+    "label": "１年以内返済予定長期債務",
+    "path": "負債の部/流動負債/1年以内返済予定長期債務",
+    "column": "c1",
+    "gold": "164,245",
+    "pred": null
+   },
+   {
+    "label": "１年以内返済予定長期債務",
+    "path": "負債の部/流動負債/1年以内返済予定長期債務",
+    "column": "c2",
+    "gold": "95,106",
+    "pred": null
+   },
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債の部/流動負債/営業債務及びその他の債務",
+    "column": "c1",
+    "gold": "615,470",
+    "pred": null
+   },
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債の部/流動負債/営業債務及びその他の債務",
+    "column": "c2",
+    "gold": "704,712",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20260930543478_p41",
+  "doc": "20260930543478",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 30,
+   "pred": 30,
+   "aligned": 30
+  },
+  "labels": 1.0,
+  "parents": 0.9333,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 2
+  },
+  "coverage": 0.923,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261001544135_p6",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 16
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261001544135_p6",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 0.9744,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 16
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261001544135_p6",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 62,
+  "rows": {
+   "gold": 39,
+   "pred": 31,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "14,169",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "13,298",
+    "pred": null
+   },
+   {
+    "label": "電子記録債権",
+    "path": "資産の部/流動資産/電子記録債権",
+    "column": "c1",
+    "gold": "124",
+    "pred": null
+   },
+   {
+    "label": "電子記録債権",
+    "path": "資産の部/流動資産/電子記録債権",
+    "column": "c2",
+    "gold": "143",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c1",
+    "gold": "4,824",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c2",
+    "gold": "5,351",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261001544135_p6",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 0.9744,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 16
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261001544135_p7",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 24,
+  "extra": 0,
+  "rows": {
+   "gold": 15,
+   "pred": 15,
+   "aligned": 15
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261001544135_p7",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 24,
+  "extra": 0,
+  "rows": {
+   "gold": 15,
+   "pred": 15,
+   "aligned": 15
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261001544135_p7",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 22,
+  "extra": 2,
+  "rows": {
+   "gold": 15,
+   "pred": 13,
+   "aligned": 12
+  },
+  "labels": 0.8,
+  "parents": 0.3333,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "coverage": 0.417,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "資本金",
+    "path": "純資産の部/株主資本/資本金",
+    "column": "c1",
+    "gold": "500",
+    "pred": null
+   },
+   {
+    "label": "資本金",
+    "path": "純資産の部/株主資本/資本金",
+    "column": "c2",
+    "gold": "500",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261001544135_p7",
+  "doc": "20261001544135",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 24,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 24,
+  "extra": 0,
+  "rows": {
+   "gold": 15,
+   "pred": 15,
+   "aligned": 15
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545200_p7",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 68,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 68,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545200_p7",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 68,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 68,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545200_p7",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 68,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 32,
+  "extra": 36,
+  "rows": {
+   "gold": 39,
+   "pred": 38,
+   "aligned": 37
+  },
+  "labels": 0.7692,
+  "parents": 0.4872,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 3,
+   "skip": 2
+  },
+  "coverage": 0.91,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "12,218,467",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "13,280,703",
+    "pred": null
+   },
+   {
+    "label": "売上預け金",
+    "path": "資産の部/流動資産/売上預け金",
+    "column": "c1",
+    "gold": "124,287",
+    "pred": null
+   },
+   {
+    "label": "売上預け金",
+    "path": "資産の部/流動資産/売上預け金",
+    "column": "c2",
+    "gold": "166,087",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c2",
+    "gold": "2,826,387",
+    "pred": null
+   },
+   {
+    "label": "店舗食材",
+    "path": "資産の部/流動資産/店舗食材",
+    "column": "c2",
+    "gold": "315,632",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261002545200_p7",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 68,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 68,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545200_p8",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 24,
+   "pred": 24,
+   "aligned": 24
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545200_p8",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 24,
+   "pred": 24,
+   "aligned": 24
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545200_p8",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 36,
+  "rows": {
+   "gold": 24,
+   "pred": 18,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.5,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "1,587,676",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "1,787,272",
+    "pred": null
+   },
+   {
+    "label": "未払法人税等",
+    "path": "負債の部/流動負債/未払法人税等",
+    "column": "c1",
+    "gold": "1,066,609",
+    "pred": null
+   },
+   {
+    "label": "未払法人税等",
+    "path": "負債の部/流動負債/未払法人税等",
+    "column": "c2",
+    "gold": "1,519,006",
+    "pred": null
+   },
+   {
+    "label": "賞与引当金",
+    "path": "負債の部/流動負債/賞与引当金",
+    "column": "c1",
+    "gold": "569,292",
+    "pred": null
+   },
+   {
+    "label": "賞与引当金",
+    "path": "負債の部/流動負債/賞与引当金",
+    "column": "c2",
+    "gold": "618,583",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261002545200_p8",
+  "doc": "20261002545200",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 24,
+   "pred": 24,
+   "aligned": 24
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545339_p5",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545339_p5",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545339_p5",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 26,
+  "rows": {
+   "gold": 33,
+   "pred": 16,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "11,103",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "10,381",
+    "pred": null
+   },
+   {
+    "label": "受取手形、売掛金及び契約資産",
+    "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+    "column": "c1",
+    "gold": "9,122",
+    "pred": null
+   },
+   {
+    "label": "受取手形、売掛金及び契約資産",
+    "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+    "column": "c2",
+    "gold": "8,381",
+    "pred": null
+   },
+   {
+    "label": "商品",
+    "path": "資産の部/流動資産/商品",
+    "column": "c1",
+    "gold": "744",
+    "pred": null
+   },
+   {
+    "label": "商品",
+    "path": "資産の部/流動資産/商品",
+    "column": "c2",
+    "gold": "986",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261002545339_p5",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545339_p6",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 18,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 18,
+  "extra": 0,
+  "rows": {
+   "gold": 12,
+   "pred": 12,
+   "aligned": 12
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545339_p6",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 18,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 18,
+  "extra": 0,
+  "rows": {
+   "gold": 12,
+   "pred": 12,
+   "aligned": 12
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545339_p6",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 18,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 7,
+  "extra": 11,
+  "rows": {
+   "gold": 12,
+   "pred": 9,
+   "aligned": 7
+  },
+  "labels": 0.5833,
+  "parents": 0.0833,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 4
+  },
+  "coverage": 0.444,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "資本金",
+    "path": "純資産の部/株主資本/資本金",
+    "column": "c1",
+    "gold": "2,220",
+    "pred": null
+   },
+   {
+    "label": "資本金",
+    "path": "純資産の部/株主資本/資本金",
+    "column": "c2",
+    "gold": "2,220",
+    "pred": null
+   },
+   {
+    "label": "資本剰余金",
+    "path": "純資産の部/株主資本/資本剰余金",
+    "column": "c2",
+    "gold": "2,855",
+    "pred": "2,853"
+   },
+   {
+    "label": "利益剰余金",
+    "path": "純資産の部/株主資本/利益剰余金",
+    "column": "c2",
+    "gold": "9,214",
+    "pred": "9,062"
+   },
+   {
+    "label": "自己株式",
+    "path": "純資産の部/株主資本/自己株式",
+    "column": "c2",
+    "gold": "△204",
+    "pred": "△205"
+   },
+   {
+    "label": "株主資本合計",
+    "path": "純資産の部/株主資本/株主資本合計",
+    "column": "c2",
+    "gold": "14,085",
+    "pred": "13,931"
+   }
+  ]
+ },
+ {
+  "page": "20261002545339_p6",
+  "doc": "20261002545339",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 18,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 18,
+  "extra": 0,
+  "rows": {
+   "gold": 12,
+   "pred": 12,
+   "aligned": 12
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545556_p7",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545556_p7",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545556_p7",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261002545556_p7",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 66,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545556_p8",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545556_p8",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 0.973,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261002545556_p8",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 2,
+  "extra": 8,
+  "rows": {
+   "gold": 37,
+   "pred": 9,
+   "aligned": 3
+  },
+  "labels": 0.0811,
+  "parents": 0.027,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "fail": 3,
+   "skip": 1
+  },
+  "coverage": 0.727,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "13,612",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "8,059",
+    "pred": null
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c1",
+    "gold": "292",
+    "pred": null
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c2",
+    "gold": "1,823",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c1",
+    "gold": "13,594",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "33,795",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261002545556_p8",
+  "doc": "20261002545556",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 0.973,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546139_p6",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546139_p6",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546139_p6",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 32,
+  "extra": 8,
+  "rows": {
+   "gold": 37,
+   "pred": 23,
+   "aligned": 17
+  },
+  "labels": 0.4595,
+  "parents": 0.1081,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 4,
+   "fail": 6
+  },
+  "coverage": 0.762,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "65,598",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "57,390",
+    "pred": null
+   },
+   {
+    "label": "受取手形及び売掛金",
+    "path": "資産の部/流動資産/受取手形及び売掛金",
+    "column": "c1",
+    "gold": "75,115",
+    "pred": null
+   },
+   {
+    "label": "受取手形及び売掛金",
+    "path": "資産の部/流動資産/受取手形及び売掛金",
+    "column": "c2",
+    "gold": "72,296",
+    "pred": null
+   },
+   {
+    "label": "有価証券",
+    "path": "資産の部/流動資産/有価証券",
+    "column": "c1",
+    "gold": "15,000",
+    "pred": null
+   },
+   {
+    "label": "有価証券",
+    "path": "資産の部/流動資産/有価証券",
+    "column": "c2",
+    "gold": "16,000",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261005546139_p6",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546139_p7",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546139_p7",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 0.9706,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546139_p7",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261005546139_p7",
+  "doc": "20261005546139",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 0.9706,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546285_p7",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 56,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546285_p7",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546285_p7",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261005546285_p7",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 56,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546285_p8",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546285_p8",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261005546285_p8",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261005546285_p8",
+  "doc": "20261005546285",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546313_p7",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 32,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 32,
+  "extra": 0,
+  "rows": {
+   "gold": 19,
+   "pred": 19,
+   "aligned": 19
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546313_p7",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 32,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 32,
+  "extra": 0,
+  "rows": {
+   "gold": 19,
+   "pred": 19,
+   "aligned": 19
+  },
+  "labels": 0.8947,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546313_p7",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 32,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 30,
+  "extra": 2,
+  "rows": {
+   "gold": 19,
+   "pred": 18,
+   "aligned": 17
+  },
+  "labels": 0.8421,
+  "parents": 0.4737,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 4,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c1",
+    "gold": "17,497",
+    "pred": null
+   },
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c2",
+    "gold": "17,425",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261006546313_p7",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 32,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 32,
+  "extra": 0,
+  "rows": {
+   "gold": 19,
+   "pred": 19,
+   "aligned": 19
+  },
+  "labels": 0.8947,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546313_p8",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 48,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 0.957,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546313_p8",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 48,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 0.9655,
+  "parents": 0.8966,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546313_p8",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 2,
+  "rows": {
+   "gold": 29,
+   "pred": 27,
+   "aligned": 27
+  },
+  "labels": 0.8966,
+  "parents": 0.4483,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 4,
+   "fail": 4
+  },
+  "coverage": 0.638,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債及び資本/負債/流動負債/営業債務及びその他の債務",
+    "column": "c1",
+    "gold": "4,949",
+    "pred": "5,837"
+   },
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債及び資本/負債/流動負債/営業債務及びその他の債務",
+    "column": "c2",
+    "gold": "6,001",
+    "pred": "6,520"
+   },
+   {
+    "label": "借入金",
+    "path": "負債及び資本/負債/流動負債/借入金",
+    "column": "c1",
+    "gold": "5,837",
+    "pred": "11,319"
+   },
+   {
+    "label": "借入金",
+    "path": "負債及び資本/負債/流動負債/借入金",
+    "column": "c2",
+    "gold": "6,520",
+    "pred": "10,571"
+   },
+   {
+    "label": "リース負債",
+    "path": "負債及び資本/負債/流動負債/リース負債",
+    "column": "c1",
+    "gold": "11,319",
+    "pred": "1,204"
+   },
+   {
+    "label": "リース負債",
+    "path": "負債及び資本/負債/流動負債/リース負債",
+    "column": "c2",
+    "gold": "10,571",
+    "pred": "861"
+   }
+  ]
+ },
+ {
+  "page": "20261006546313_p8",
+  "doc": "20261006546313",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 48,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 0.9655,
+  "parents": 0.8966,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546736_p6",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 35,
+   "pred": 35,
+   "aligned": 35
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 16
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546736_p6",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 35,
+   "pred": 35,
+   "aligned": 35
+  },
+  "labels": 0.9429,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 16
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546736_p6",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 44,
+  "extra": 14,
+  "rows": {
+   "gold": 35,
+   "pred": 29,
+   "aligned": 22
+  },
+  "labels": 0.6,
+  "parents": 0.0571,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "checks_pass_partial_coverage",
+  "arithmetic": {
+   "pass": 2
+  },
+  "coverage": 0.107,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "1,591",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "982",
+    "pred": null
+   },
+   {
+    "label": "建物",
+    "path": "資産の部/固定資産/有形固定資産/建物",
+    "column": "c1",
+    "gold": "196",
+    "pred": null
+   },
+   {
+    "label": "建物",
+    "path": "資産の部/固定資産/有形固定資産/建物",
+    "column": "c2",
+    "gold": "196",
+    "pred": null
+   },
+   {
+    "label": "減価償却累計額",
+    "path": "資産の部/固定資産/有形固定資産/建物/減価償却累計額",
+    "column": "c1",
+    "gold": "△157",
+    "pred": null
+   },
+   {
+    "label": "減価償却累計額",
+    "path": "資産の部/固定資産/有形固定資産/建物/減価償却累計額",
+    "column": "c2",
+    "gold": "△163",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261006546736_p6",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 58,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 35,
+   "pred": 35,
+   "aligned": 35
+  },
+  "labels": 0.9429,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 16
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546736_p7",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 58,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 35,
+   "pred": 35,
+   "aligned": 35
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546736_p7",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 58,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 35,
+   "pred": 35,
+   "aligned": 35
+  },
+  "labels": 0.9429,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546736_p7",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 58,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 7,
+  "rows": {
+   "gold": 35,
+   "pred": 9,
+   "aligned": 4
+  },
+  "labels": 0.1143,
+  "parents": 0.0286,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "65",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "21",
+    "pred": null
+   },
+   {
+    "label": "1年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c1",
+    "gold": "131",
+    "pred": null
+   },
+   {
+    "label": "1年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "123",
+    "pred": null
+   },
+   {
+    "label": "未払金",
+    "path": "負債の部/流動負債/未払金",
+    "column": "c1",
+    "gold": "104",
+    "pred": null
+   },
+   {
+    "label": "未払金",
+    "path": "負債の部/流動負債/未払金",
+    "column": "c2",
+    "gold": "109",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261006546736_p7",
+  "doc": "20261006546736",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 58,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 58,
+  "extra": 0,
+  "rows": {
+   "gold": 35,
+   "pred": 35,
+   "aligned": 35
+  },
+  "labels": 0.9429,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546861_p6",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546861_p6",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546861_p6",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 4,
+  "extra": 12,
+  "rows": {
+   "gold": 32,
+   "pred": 22,
+   "aligned": 18
+  },
+  "labels": 0.5,
+  "parents": 0.125,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "fail": 4
+  },
+  "coverage": 0.273,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "10,378",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "6,737",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c1",
+    "gold": "19,244",
+    "pred": null
+   },
+   {
+    "label": "売掛金",
+    "path": "資産の部/流動資産/売掛金",
+    "column": "c2",
+    "gold": "23,344",
+    "pred": null
+   },
+   {
+    "label": "商品及び製品",
+    "path": "資産の部/流動資産/商品及び製品",
+    "column": "c1",
+    "gold": "2,514",
+    "pred": null
+   },
+   {
+    "label": "商品及び製品",
+    "path": "資産の部/流動資産/商品及び製品",
+    "column": "c2",
+    "gold": "1,744",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261006546861_p6",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 52,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546861_p7",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546861_p7",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 0.9706,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261006546861_p7",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 12,
+  "extra": 16,
+  "rows": {
+   "gold": 34,
+   "pred": 27,
+   "aligned": 19
+  },
+  "labels": 0.5294,
+  "parents": 0.0294,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.63,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c1",
+    "gold": "10,489",
+    "pred": null
+   },
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c2",
+    "gold": "12,299",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c1",
+    "gold": "3,430",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "9,013",
+    "pred": null
+   },
+   {
+    "label": "未払金",
+    "path": "負債の部/流動負債/未払金",
+    "column": "c1",
+    "gold": "11,461",
+    "pred": "3,430"
+   },
+   {
+    "label": "未払金",
+    "path": "負債の部/流動負債/未払金",
+    "column": "c2",
+    "gold": "8,850",
+    "pred": "9,013"
+   }
+  ]
+ },
+ {
+  "page": "20261006546861_p7",
+  "doc": "20261006546861",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 56,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 56,
+  "extra": 0,
+  "rows": {
+   "gold": 34,
+   "pred": 34,
+   "aligned": 34
+  },
+  "labels": 0.9706,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p6",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 44,
+   "aligned": 44
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p6",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 44,
+   "aligned": 44
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p6",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 45,
+   "aligned": 44
+  },
+  "labels": 0.9318,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p6",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 44,
+   "aligned": 44
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p7",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 20,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 20,
+  "extra": 0,
+  "rows": {
+   "gold": 13,
+   "pred": 13,
+   "aligned": 13
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p7",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 20,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 20,
+  "extra": 0,
+  "rows": {
+   "gold": 13,
+   "pred": 13,
+   "aligned": 13
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547084_p7",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 20,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261007547084_p7",
+  "doc": "20261007547084",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 20,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 20,
+  "extra": 0,
+  "rows": {
+   "gold": 13,
+   "pred": 13,
+   "aligned": 13
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547248_p7",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 40,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 40,
+  "extra": 0,
+  "rows": {
+   "gold": 25,
+   "pred": 25,
+   "aligned": 25
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547248_p7",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 40,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 40,
+  "extra": 0,
+  "rows": {
+   "gold": 25,
+   "pred": 25,
+   "aligned": 25
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547248_p7",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 40,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261007547248_p7",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 40,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 40,
+  "extra": 0,
+  "rows": {
+   "gold": 25,
+   "pred": 25,
+   "aligned": 25
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547248_p8",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 44,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 44,
+  "extra": 0,
+  "rows": {
+   "gold": 28,
+   "pred": 28,
+   "aligned": 28
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547248_p8",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 44,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 44,
+  "extra": 0,
+  "rows": {
+   "gold": 28,
+   "pred": 28,
+   "aligned": 28
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261007547248_p8",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 44,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 12,
+  "rows": {
+   "gold": 28,
+   "pred": 9,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 4
+  },
+  "coverage": 0.833,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "923,513",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "933,236",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "80,000",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "100,000",
+    "pred": null
+   },
+   {
+    "label": "未払金",
+    "path": "負債の部/流動負債/未払金",
+    "column": "c1",
+    "gold": "356,152",
+    "pred": null
+   },
+   {
+    "label": "未払金",
+    "path": "負債の部/流動負債/未払金",
+    "column": "c2",
+    "gold": "335,543",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261007547248_p8",
+  "doc": "20261007547248",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 44,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 44,
+  "extra": 0,
+  "rows": {
+   "gold": 28,
+   "pred": 28,
+   "aligned": 28
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547781_p6",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 46,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 46,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547781_p6",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 46,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 46,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547781_p6",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 46,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 46,
+  "rows": {
+   "gold": 29,
+   "pred": 24,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "21,638",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "26,550",
+    "pred": null
+   },
+   {
+    "label": "受取手形及び売掛金",
+    "path": "資産の部/流動資産/受取手形及び売掛金",
+    "column": "c1",
+    "gold": "6,803",
+    "pred": null
+   },
+   {
+    "label": "受取手形及び売掛金",
+    "path": "資産の部/流動資産/受取手形及び売掛金",
+    "column": "c2",
+    "gold": "8,530",
+    "pred": null
+   },
+   {
+    "label": "商品及び製品",
+    "path": "資産の部/流動資産/商品及び製品",
+    "column": "c1",
+    "gold": "4,614",
+    "pred": null
+   },
+   {
+    "label": "商品及び製品",
+    "path": "資産の部/流動資産/商品及び製品",
+    "column": "c2",
+    "gold": "4,297",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261008547781_p6",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 46,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 46,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547781_p7",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547781_p7",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547781_p7",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 26,
+  "extra": 36,
+  "rows": {
+   "gold": 37,
+   "pred": 32,
+   "aligned": 27
+  },
+  "labels": 0.7027,
+  "parents": 0.1351,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "coverage": 0.167,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c1",
+    "gold": "6,331",
+    "pred": null
+   },
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c2",
+    "gold": "7,946",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "10,050",
+    "pred": "7,050"
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "3,320",
+    "pred": "3,313"
+   },
+   {
+    "label": "リース債務",
+    "path": "負債の部/流動負債/リース債務",
+    "column": "c2",
+    "gold": "2,784",
+    "pred": "2,623"
+   },
+   {
+    "label": "未払法人税等",
+    "path": "負債の部/流動負債/未払法人税等",
+    "column": "c2",
+    "gold": "2,946",
+    "pred": "1,813"
+   }
+  ]
+ },
+ {
+  "page": "20261008547781_p7",
+  "doc": "20261008547781",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547906_p6",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547906_p6",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 0.9459,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261008547906_p6",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261008547906_p6",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 0.9459,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261008547906_p7",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 40,
+   "pred": 40,
+   "aligned": 40
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 16,
+   "fail": 2
+  },
+  "coverage": 0.935,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547906_p7",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 40,
+   "pred": 40,
+   "aligned": 40
+  },
+  "labels": 0.825,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 16,
+   "fail": 2
+  },
+  "coverage": 0.935,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008547906_p7",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261008547906_p7",
+  "doc": "20261008547906",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 40,
+   "pred": 40,
+   "aligned": 40
+  },
+  "labels": 0.825,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 16,
+   "fail": 2
+  },
+  "coverage": 0.935,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008548118_p7",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 60,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 60,
+  "extra": 0,
+  "rows": {
+   "gold": 36,
+   "pred": 36,
+   "aligned": 36
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008548118_p7",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 60,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 60,
+  "extra": 0,
+  "rows": {
+   "gold": 36,
+   "pred": 36,
+   "aligned": 36
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008548118_p7",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 60,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 12,
+  "extra": 2,
+  "rows": {
+   "gold": 36,
+   "pred": 15,
+   "aligned": 9
+  },
+  "labels": 0.2222,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "fail": 8
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "1,639,195",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "3,035,544",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c1",
+    "gold": "41,981",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c2",
+    "gold": "204,440",
+    "pred": null
+   },
+   {
+    "label": "販売用不動産",
+    "path": "資産の部/流動資産/販売用不動産",
+    "column": "c1",
+    "gold": "1,475,328",
+    "pred": null
+   },
+   {
+    "label": "販売用不動産",
+    "path": "資産の部/流動資産/販売用不動産",
+    "column": "c2",
+    "gold": "1,352,145",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261008548118_p7",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 60,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 60,
+  "extra": 0,
+  "rows": {
+   "gold": 36,
+   "pred": 36,
+   "aligned": 36
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008548118_p8",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 42,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 42,
+  "extra": 0,
+  "rows": {
+   "gold": 26,
+   "pred": 26,
+   "aligned": 26
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008548118_p8",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 42,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 42,
+  "extra": 0,
+  "rows": {
+   "gold": 26,
+   "pred": 26,
+   "aligned": 26
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261008548118_p8",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 42,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 44,
+  "rows": {
+   "gold": 26,
+   "pred": 22,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.366,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "3,056",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "36,952",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "1,450,000",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "610,000",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c1",
+    "gold": "－",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "38,100",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261008548118_p8",
+  "doc": "20261008548118",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 42,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 42,
+  "extra": 0,
+  "rows": {
+   "gold": 26,
+   "pred": 26,
+   "aligned": 26
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261009548564_p6",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 76,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 76,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 44,
+   "aligned": 44
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261009548564_p6",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 76,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 76,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 44,
+   "aligned": 44
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261009548564_p6",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 76,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 68,
+  "extra": 8,
+  "rows": {
+   "gold": 44,
+   "pred": 38,
+   "aligned": 34
+  },
+  "labels": 0.7273,
+  "parents": 0.1364,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "checks_pass_partial_coverage",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.24,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "16,637,579",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "15,870,735",
+    "pred": null
+   },
+   {
+    "label": "建物及び構築物",
+    "path": "資産の部/固定資産/有形固定資産/建物及び構築物",
+    "column": "c1",
+    "gold": "11,437,970",
+    "pred": null
+   },
+   {
+    "label": "建物及び構築物",
+    "path": "資産の部/固定資産/有形固定資産/建物及び構築物",
+    "column": "c2",
+    "gold": "11,509,369",
+    "pred": null
+   },
+   {
+    "label": "のれん",
+    "path": "資産の部/固定資産/無形固定資産/のれん",
+    "column": "c1",
+    "gold": "870,960",
+    "pred": null
+   },
+   {
+    "label": "のれん",
+    "path": "資産の部/固定資産/無形固定資産/のれん",
+    "column": "c2",
+    "gold": "993,000",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261009548564_p6",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 76,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 76,
+  "extra": 0,
+  "rows": {
+   "gold": 44,
+   "pred": 44,
+   "aligned": 44
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261009548564_p7",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261009548564_p7",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 0.9744,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261009548564_p7",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 66,
+  "rows": {
+   "gold": 39,
+   "pred": 33,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.515,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "2,419,632",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "2,034,444",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "1,989,313",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "1,956,013",
+    "pred": null
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c1",
+    "gold": "60,000",
+    "pred": null
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c2",
+    "gold": "62,000",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261009548564_p7",
+  "doc": "20261009548564",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 66,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 66,
+  "extra": 0,
+  "rows": {
+   "gold": 39,
+   "pred": 39,
+   "aligned": 39
+  },
+  "labels": 0.9744,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261013549760_p10",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 38,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 38,
+  "extra": 0,
+  "rows": {
+   "gold": 22,
+   "pred": 23,
+   "aligned": 22
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.946,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261013549760_p10",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 38,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 38,
+  "extra": 0,
+  "rows": {
+   "gold": 22,
+   "pred": 22,
+   "aligned": 22
+  },
+  "labels": 0.9545,
+  "parents": 0.8182,
+  "header": {
+   "unit": false,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261013549760_p10",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 38,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 36,
+  "extra": 2,
+  "rows": {
+   "gold": 22,
+   "pred": 20,
+   "aligned": 19
+  },
+  "labels": 0.8182,
+  "parents": 0.4545,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "coverage": 0.595,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c1",
+    "gold": "36,099",
+    "pred": null
+   },
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c2",
+    "gold": "26,212",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261013549760_p10",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 38,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 38,
+  "extra": 0,
+  "rows": {
+   "gold": 22,
+   "pred": 22,
+   "aligned": 22
+  },
+  "labels": 0.9545,
+  "parents": 0.8182,
+  "header": {
+   "unit": false,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261013549760_p11",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "textlayer",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 31,
+   "pred": 32,
+   "aligned": 31
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 0.962,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261013549760_p11",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 31,
+   "pred": 31,
+   "aligned": 31
+  },
+  "labels": 1.0,
+  "parents": 0.9032,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261013549760_p11",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 50,
+  "extra": 2,
+  "rows": {
+   "gold": 31,
+   "pred": 28,
+   "aligned": 27
+  },
+  "labels": 0.8387,
+  "parents": 0.4516,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 4,
+   "fail": 4
+  },
+  "coverage": 0.615,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "社債及び借入金",
+    "path": "負債及び資本/負債/流動負債/社債及び借入金",
+    "column": "c1",
+    "gold": "45,220",
+    "pred": null
+   },
+   {
+    "label": "社債及び借入金",
+    "path": "負債及び資本/負債/流動負債/社債及び借入金",
+    "column": "c2",
+    "gold": "82,209",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261013549760_p11",
+  "doc": "20261013549760",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 31,
+   "pred": 31,
+   "aligned": 31
+  },
+  "labels": 1.0,
+  "parents": 0.9032,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550423_p11",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 41,
+   "pred": 41,
+   "aligned": 41
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550423_p11",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 41,
+   "pred": 41,
+   "aligned": 41
+  },
+  "labels": 0.9756,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261014550423_p11",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 24,
+  "extra": 40,
+  "rows": {
+   "gold": 41,
+   "pred": 35,
+   "aligned": 15
+  },
+  "labels": 0.3659,
+  "parents": 0.0488,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 2
+  },
+  "coverage": 0.087,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "3,059,019",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "3,319,769",
+    "pred": null
+   },
+   {
+    "label": "受取手形・完成工事未収入金等",
+    "path": "資産の部/流動資産/受取手形・完成工事未収入金等",
+    "column": "c1",
+    "gold": "3,667,924",
+    "pred": null
+   },
+   {
+    "label": "受取手形・完成工事未収入金等",
+    "path": "資産の部/流動資産/受取手形・完成工事未収入金等",
+    "column": "c2",
+    "gold": "4,377,536",
+    "pred": null
+   },
+   {
+    "label": "未成工事支出金",
+    "path": "資産の部/流動資産/未成工事支出金",
+    "column": "c1",
+    "gold": "464,773",
+    "pred": null
+   },
+   {
+    "label": "未成工事支出金",
+    "path": "資産の部/流動資産/未成工事支出金",
+    "column": "c2",
+    "gold": "315,492",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261014550423_p11",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 70,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 70,
+  "extra": 0,
+  "rows": {
+   "gold": 41,
+   "pred": 41,
+   "aligned": 41
+  },
+  "labels": 0.9756,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261014550423_p12",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550423_p12",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 0.9189,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550423_p12",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 62,
+  "rows": {
+   "gold": 37,
+   "pred": 31,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.516,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "支払手形・工事未払金等",
+    "path": "負債の部/流動負債/支払手形・工事未払金等",
+    "column": "c1",
+    "gold": "2,415,917",
+    "pred": null
+   },
+   {
+    "label": "支払手形・工事未払金等",
+    "path": "負債の部/流動負債/支払手形・工事未払金等",
+    "column": "c2",
+    "gold": "1,957,975",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "1,324,582",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "1,300,000",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c1",
+    "gold": "386,258",
+    "pred": null
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "146,830",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261014550423_p12",
+  "doc": "20261014550423",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 62,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 62,
+  "extra": 0,
+  "rows": {
+   "gold": 37,
+   "pred": 37,
+   "aligned": 37
+  },
+  "labels": 0.9189,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550474_p6",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 20,
+   "pred": 20,
+   "aligned": 20
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550474_p6",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 20,
+   "pred": 20,
+   "aligned": 20
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550474_p6",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 28,
+  "extra": 6,
+  "rows": {
+   "gold": 20,
+   "pred": 18,
+   "aligned": 15
+  },
+  "labels": 0.7,
+  "parents": 0.05,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "checks_pass_partial_coverage",
+  "arithmetic": {
+   "pass": 2
+  },
+  "coverage": 0.394,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c1",
+    "gold": "3,063,874",
+    "pred": null
+   },
+   {
+    "label": "現金及び現金同等物",
+    "path": "資産/流動資産/現金及び現金同等物",
+    "column": "c2",
+    "gold": "3,867,007",
+    "pred": null
+   },
+   {
+    "label": "有形固定資産",
+    "path": "資産/非流動資産/有形固定資産",
+    "column": "c1",
+    "gold": "252,915",
+    "pred": null
+   },
+   {
+    "label": "有形固定資産",
+    "path": "資産/非流動資産/有形固定資産",
+    "column": "c2",
+    "gold": "288,480",
+    "pred": null
+   },
+   {
+    "label": "使用権資産",
+    "path": "資産/非流動資産/使用権資産",
+    "column": "c1",
+    "gold": "1,690,816",
+    "pred": null
+   },
+   {
+    "label": "使用権資産",
+    "path": "資産/非流動資産/使用権資産",
+    "column": "c2",
+    "gold": "1,750,463",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261014550474_p6",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "1/2",
+  "cells": 34,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 34,
+  "extra": 0,
+  "rows": {
+   "gold": 20,
+   "pred": 20,
+   "aligned": 20
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": false,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550474_p7",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 48,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 0.957,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550474_p7",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 48,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 0.8966,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550474_p7",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 26,
+  "extra": 22,
+  "rows": {
+   "gold": 29,
+   "pred": 24,
+   "aligned": 13
+  },
+  "labels": 0.4138,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債及び資本/負債/流動負債/営業債務及びその他の債務",
+    "column": "c1",
+    "gold": "1,669,564",
+    "pred": null
+   },
+   {
+    "label": "営業債務及びその他の債務",
+    "path": "負債及び資本/負債/流動負債/営業債務及びその他の債務",
+    "column": "c2",
+    "gold": "1,785,174",
+    "pred": null
+   },
+   {
+    "label": "社債及び借入金",
+    "path": "負債及び資本/負債/非流動負債/社債及び借入金",
+    "column": "c1",
+    "gold": "1,128,381",
+    "pred": null
+   },
+   {
+    "label": "社債及び借入金",
+    "path": "負債及び資本/負債/非流動負債/社債及び借入金",
+    "column": "c2",
+    "gold": "1,053,873",
+    "pred": null
+   },
+   {
+    "label": "資本金",
+    "path": "負債及び資本/資本/資本金",
+    "column": "c1",
+    "gold": "102,603",
+    "pred": null
+   },
+   {
+    "label": "資本金",
+    "path": "負債及び資本/資本/資本金",
+    "column": "c2",
+    "gold": "125,380",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261014550474_p7",
+  "doc": "20261014550474",
+  "stratum": "ifrs_consolidated",
+  "part": "2/2",
+  "cells": 48,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 48,
+  "extra": 0,
+  "rows": {
+   "gold": 29,
+   "pred": 29,
+   "aligned": 29
+  },
+  "labels": 1.0,
+  "parents": 0.8966,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8,
+   "fail": 4
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550668_p7",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 54,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550668_p7",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 0.9697,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261014550668_p7",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 4,
+  "rows": {
+   "gold": 33,
+   "pred": 7,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "checks_pass_partial_coverage",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "2,912,067",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "2,951,352",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c1",
+    "gold": "2,015,202",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c2",
+    "gold": "2,196,518",
+    "pred": null
+   },
+   {
+    "label": "その他",
+    "path": "資産の部/流動資産/その他",
+    "column": "c1",
+    "gold": "118,983",
+    "pred": null
+   },
+   {
+    "label": "その他",
+    "path": "資産の部/流動資産/その他",
+    "column": "c2",
+    "gold": "175,402",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261014550668_p7",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 54,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 0.9697,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261014550668_p8",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550668_p8",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261014550668_p8",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 5,
+  "extra": 49,
+  "rows": {
+   "gold": 32,
+   "pred": 27,
+   "aligned": 5
+  },
+  "labels": 0.1562,
+  "parents": 0.0312,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.442,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "1,104,621",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "667,266",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c1",
+    "gold": "940,000",
+    "pred": null
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "1,080,000",
+    "pred": null
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c1",
+    "gold": "20,000",
+    "pred": null
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c2",
+    "gold": "20,000",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261014550668_p8",
+  "doc": "20261014550668",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551081_p6",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 26,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 26,
+  "extra": 0,
+  "rows": {
+   "gold": 17,
+   "pred": 17,
+   "aligned": 17
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551081_p6",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 26,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 26,
+  "extra": 0,
+  "rows": {
+   "gold": 17,
+   "pred": 17,
+   "aligned": 17
+  },
+  "labels": 0.9412,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551081_p6",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 26,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 26,
+  "rows": {
+   "gold": 17,
+   "pred": 13,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "855,904",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "951,957",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c1",
+    "gold": "247,213",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c2",
+    "gold": "267,685",
+    "pred": null
+   },
+   {
+    "label": "貯蔵品",
+    "path": "資産の部/流動資産/貯蔵品",
+    "column": "c1",
+    "gold": "152",
+    "pred": null
+   },
+   {
+    "label": "貯蔵品",
+    "path": "資産の部/流動資産/貯蔵品",
+    "column": "c2",
+    "gold": "1,934",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261015551081_p6",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "1/2",
+  "cells": 26,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 26,
+  "extra": 0,
+  "rows": {
+   "gold": 17,
+   "pred": 17,
+   "aligned": 17
+  },
+  "labels": 0.9412,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551081_p7",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 23,
+   "pred": 23,
+   "aligned": 23
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551081_p7",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 23,
+   "pred": 23,
+   "aligned": 23
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551081_p7",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 36,
+  "rows": {
+   "gold": 23,
+   "pred": 18,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6
+  },
+  "coverage": 0.444,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c1",
+    "gold": "84,674",
+    "pred": null
+   },
+   {
+    "label": "買掛金",
+    "path": "負債の部/流動負債/買掛金",
+    "column": "c2",
+    "gold": "89,529",
+    "pred": null
+   },
+   {
+    "label": "未払法人税等",
+    "path": "負債の部/流動負債/未払法人税等",
+    "column": "c1",
+    "gold": "43,529",
+    "pred": null
+   },
+   {
+    "label": "未払法人税等",
+    "path": "負債の部/流動負債/未払法人税等",
+    "column": "c2",
+    "gold": "36,026",
+    "pred": null
+   },
+   {
+    "label": "契約負債",
+    "path": "負債の部/流動負債/契約負債",
+    "column": "c1",
+    "gold": "1,093",
+    "pred": null
+   },
+   {
+    "label": "契約負債",
+    "path": "負債の部/流動負債/契約負債",
+    "column": "c2",
+    "gold": "9,235",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261015551081_p7",
+  "doc": "20261015551081",
+  "stratum": "jp_non_consolidated",
+  "part": "2/2",
+  "cells": 36,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 23,
+   "pred": 23,
+   "aligned": 23
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 12
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p17",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 84,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 51,
+   "pred": 51,
+   "aligned": 51
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p17",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 84,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 51,
+   "pred": 51,
+   "aligned": 51
+  },
+  "labels": 0.9608,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p17",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 84,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 51,
+   "pred": 50,
+   "aligned": 49
+  },
+  "labels": 0.902,
+  "parents": 0.8039,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p17",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 84,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 51,
+   "pred": 51,
+   "aligned": 51
+  },
+  "labels": 0.9608,
+  "parents": 1.0,
+  "header": {
+   "unit": false,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 18
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p18",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 28,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 28,
+  "extra": 0,
+  "rows": {
+   "gold": 17,
+   "pred": 17,
+   "aligned": 17
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p18",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 28,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 28,
+  "extra": 0,
+  "rows": {
+   "gold": 17,
+   "pred": 17,
+   "aligned": 17
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551188_p18",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 28,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261015551188_p18",
+  "doc": "20261015551188",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 28,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 28,
+  "extra": 0,
+  "rows": {
+   "gold": 17,
+   "pred": 17,
+   "aligned": 17
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551308_p7",
+  "doc": "20261015551308",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 68,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 68,
+  "extra": 0,
+  "rows": {
+   "gold": 43,
+   "pred": 43,
+   "aligned": 43
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551308_p7",
+  "doc": "20261015551308",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 68,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 68,
+  "extra": 0,
+  "rows": {
+   "gold": 43,
+   "pred": 43,
+   "aligned": 43
+  },
+  "labels": 0.907,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551308_p7",
+  "doc": "20261015551308",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 68,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 86,
+  "rows": {
+   "gold": 43,
+   "pred": 30,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {},
+  "coverage": 0.0,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "4,987,515",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "4,674,487",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c1",
+    "gold": "2,245,666",
+    "pred": null
+   },
+   {
+    "label": "売掛金及び契約資産",
+    "path": "資産の部/流動資産/売掛金及び契約資産",
+    "column": "c2",
+    "gold": "2,177,383",
+    "pred": null
+   },
+   {
+    "label": "その他",
+    "path": "資産の部/流動資産/その他",
+    "column": "c1",
+    "gold": "335,376",
+    "pred": null
+   },
+   {
+    "label": "その他",
+    "path": "資産の部/流動資産/その他",
+    "column": "c2",
+    "gold": "476,674",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261015551308_p7",
+  "doc": "20261015551308",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 68,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 68,
+  "extra": 0,
+  "rows": {
+   "gold": 43,
+   "pred": 43,
+   "aligned": 43
+  },
+  "labels": 0.907,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 20
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551443_p6",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 42,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 42,
+  "extra": 0,
+  "rows": {
+   "gold": 26,
+   "pred": 26,
+   "aligned": 26
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551443_p6",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 42,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 42,
+  "extra": 0,
+  "rows": {
+   "gold": 26,
+   "pred": 26,
+   "aligned": 26
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551443_p6",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 42,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261015551443_p6",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 42,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 42,
+  "extra": 0,
+  "rows": {
+   "gold": 26,
+   "pred": 26,
+   "aligned": 26
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551443_p7",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551443_p7",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 0.9375,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551443_p7",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "paddleocr_vl_16_tf32",
+  "error": "ValueError: no column of numbers in VLM table"
+ },
+ {
+  "page": "20261015551443_p7",
+  "doc": "20261015551443",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 52,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 52,
+  "extra": 0,
+  "rows": {
+   "gold": 32,
+   "pred": 32,
+   "aligned": 32
+  },
+  "labels": 0.9375,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551610_p8",
+  "doc": "20261015551610",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 84,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 53,
+   "pred": 53,
+   "aligned": 53
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 24
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551610_p8",
+  "doc": "20261015551610",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 84,
+  "reader": "paddleocr_vl_16",
+  "exact": false,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 53,
+   "pred": 53,
+   "aligned": 53
+  },
+  "labels": 0.9623,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 24
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551610_p8",
+  "doc": "20261015551610",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 84,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 53,
+   "pred": 53,
+   "aligned": 53
+  },
+  "labels": 0.9057,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 24
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551610_p8",
+  "doc": "20261015551610",
+  "stratum": "jp_consolidated",
+  "part": "1/1",
+  "cells": 84,
+  "reader": "arbitrated",
+  "exact": false,
+  "cells_correct": 84,
+  "extra": 0,
+  "rows": {
+   "gold": 53,
+   "pred": 53,
+   "aligned": 53
+  },
+  "labels": 0.9623,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 24
+  },
+  "coverage": 1.0,
+  "silent_error": true,
+  "errors": []
+ },
+ {
+  "page": "20261015551701_p6",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 23,
+   "pred": 23,
+   "aligned": 23
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551701_p6",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 23,
+   "pred": 23,
+   "aligned": 23
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551701_p6",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 0,
+  "extra": 36,
+  "rows": {
+   "gold": 23,
+   "pred": 19,
+   "aligned": 0
+  },
+  "labels": 0.0,
+  "parents": 0.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "fail": 2
+  },
+  "coverage": 0.056,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c1",
+    "gold": "5,054,462",
+    "pred": null
+   },
+   {
+    "label": "現金及び預金",
+    "path": "資産の部/流動資産/現金及び預金",
+    "column": "c2",
+    "gold": "4,061,556",
+    "pred": null
+   },
+   {
+    "label": "受取手形、売掛金及び契約資産",
+    "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+    "column": "c1",
+    "gold": "2,841,000",
+    "pred": null
+   },
+   {
+    "label": "受取手形、売掛金及び契約資産",
+    "path": "資産の部/流動資産/受取手形、売掛金及び契約資産",
+    "column": "c2",
+    "gold": "2,773,604",
+    "pred": null
+   },
+   {
+    "label": "棚卸資産",
+    "path": "資産の部/流動資産/棚卸資産",
+    "column": "c1",
+    "gold": "1,199,594",
+    "pred": null
+   },
+   {
+    "label": "棚卸資産",
+    "path": "資産の部/流動資産/棚卸資産",
+    "column": "c2",
+    "gold": "1,682,532",
+    "pred": null
+   }
+  ]
+ },
+ {
+  "page": "20261015551701_p6",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "1/2",
+  "cells": 36,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 36,
+  "extra": 0,
+  "rows": {
+   "gold": 23,
+   "pred": 23,
+   "aligned": 23
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "verified",
+  "arithmetic": {
+   "pass": 10
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551701_p7",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "textlayer",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551701_p7",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ },
+ {
+  "page": "20261015551701_p7",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "paddleocr_vl_16_tf32",
+  "exact": false,
+  "cells_correct": 19,
+  "extra": 31,
+  "rows": {
+   "gold": 33,
+   "pred": 27,
+   "aligned": 23
+  },
+  "labels": 0.697,
+  "parents": 0.0303,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": false
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 8
+  },
+  "coverage": 0.519,
+  "silent_error": false,
+  "errors": [
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c1",
+    "gold": "2,013,419",
+    "pred": null
+   },
+   {
+    "label": "支払手形及び買掛金",
+    "path": "負債の部/流動負債/支払手形及び買掛金",
+    "column": "c2",
+    "gold": "1,740,300",
+    "pred": null
+   },
+   {
+    "label": "電子記録債務",
+    "path": "負債の部/流動負債/電子記録債務",
+    "column": "c2",
+    "gold": "1,893,045",
+    "pred": "1,883,950"
+   },
+   {
+    "label": "短期借入金",
+    "path": "負債の部/流動負債/短期借入金",
+    "column": "c2",
+    "gold": "1,835,000",
+    "pred": "1,905,000"
+   },
+   {
+    "label": "１年内償還予定の社債",
+    "path": "負債の部/流動負債/1年内償還予定の社債",
+    "column": "c2",
+    "gold": "185,000",
+    "pred": "190,000"
+   },
+   {
+    "label": "１年内返済予定の長期借入金",
+    "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+    "column": "c2",
+    "gold": "1,071,890",
+    "pred": "769,237"
+   }
+  ]
+ },
+ {
+  "page": "20261015551701_p7",
+  "doc": "20261015551701",
+  "stratum": "jp_consolidated",
+  "part": "2/2",
+  "cells": 54,
+  "reader": "arbitrated",
+  "exact": true,
+  "cells_correct": 54,
+  "extra": 0,
+  "rows": {
+   "gold": 33,
+   "pred": 33,
+   "aligned": 33
+  },
+  "labels": 1.0,
+  "parents": 1.0,
+  "header": {
+   "unit": true,
+   "statement": true,
+   "periods": true
+  },
+  "verdict": "flagged",
+  "arithmetic": {
+   "pass": 14
+  },
+  "coverage": 1.0,
+  "silent_error": false,
+  "errors": []
+ }
+]

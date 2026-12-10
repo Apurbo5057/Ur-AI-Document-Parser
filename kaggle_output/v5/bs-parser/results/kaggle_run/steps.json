@@ -1,0 +1,41 @@
+{
+ "pip_cpu": {
+  "exit_code": 0,
+  "seconds": 5.2
+ },
+ "cpu_checks": {
+  "exit_code": 0,
+  "seconds": 198.1
+ },
+ "pip_transformers": {
+  "exit_code": 0,
+  "seconds": 3.3
+ },
+ "reader_tf32": {
+  "exit_code": 0,
+  "seconds": 142.7
+ },
+ "pip_paddle": {
+  "exit_code": 0,
+  "seconds": 530.4
+ },
+ "pip_paddleocr": {
+  "exit_code": 0,
+  "seconds": 20.6
+ },
+ "pip_restore_cuda_libs": {
+  "exit_code": 0,
+  "seconds": 181.2
+ },
+ "reader_paddle": {
+  "exit_code": 0,
+  "seconds": 160.9
+ },
+ "reader_gemini": {
+  "skipped": "no GEMINI_API_KEY secret attached (ConnectionError)"
+ },
+ "score_readers": {
+  "exit_code": 0,
+  "seconds": 5.5
+ }
+}

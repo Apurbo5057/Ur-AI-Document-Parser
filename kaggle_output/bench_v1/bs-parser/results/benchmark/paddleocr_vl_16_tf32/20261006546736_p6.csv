@@ -1,0 +1,30 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-11-30,value_2026-08-31
+r01,,item,,資産の部流動資産現金及び預金,資産の部 流動資産 現金及び預金,,百万円,1591,982
+r02,,item,,売掛金及び契約資産,売掛金及び契約資産,,百万円,620,668
+r03,,item,,仕掛品,仕掛品,Work in process,百万円,110,14
+r04,,item,,貯蔵品,貯蔵品,,百万円,1,0
+r05,,item,,前払費用,前払費用,Prepaid expenses,百万円,68,111
+r06,,item,,未収還付法人税等,未収還付法人税等,,百万円,3,
+r07,,item,,その他,その他,Other,百万円,0,0
+r08,,item,,貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-4,-4
+r09,,grand_total,,流動資産合計,流動資産合計,Total current assets,百万円,2391,1773
+r10,,item,,固定資産有形固定資産建物,固定資産 有形固定資産 建物,,百万円,196,196
+r11,,item,,減儀償却累計額,減儀償却累計額,,百万円,-157,-163
+r12,,item,,建物(純額),建物（純額）,,百万円,38,33
+r13,,item,,工具、器具及び備品,工具、器具及び備品,"Tools, furniture and fixtures",百万円,285,309
+r14,,adjustment,r13,工具、器具及び備品/減儀償却累計額,減儀償却累計額,,百万円,-219,-226
+r15,,net,r13,工具、器具及び備品/工具、器具及び備品(純額),工具、器具及び備品（純額）,"Tools, furniture and fixtures, net",百万円,65,82
+r16,,grand_total,,有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",百万円,104,115
+r17,,item,,無形固定資産商標権,無形固定資産 商標権,,百万円,4,3
+r18,,item,,ソフトウェア,ソフトウェア,Software,百万円,47,33
+r19,,item,,ソフトウェア仮勘定,ソフトウェア仮勘定,,百万円,,9
+r20,,item,,その他,その他,Other,百万円,0,0
+r21,,grand_total,,無形固定資産合計,無形固定資産合計,Total intangible assets,百万円,52,47
+r22,,item,,投資その他の資産投資有価証券,投資その他の資産 投資有価証券,,百万円,69,78
+r23,,item,,関係会社株式,関係会社株式,Shares of subsidiaries and associates,百万円,4,4
+r24,,item,,敷金,敷金,,百万円,84,103
+r25,,item,,繰延税金資産,繰延税金資産,Deferred tax assets,百万円,79,24
+r26,,item,,その他,その他,Other,百万円,15,13
+r27,,grand_total,,投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,254,224
+r28,,grand_total,,固定資産合計,固定資産合計,Total non-current assets,百万円,411,387
+r29,,grand_total,,資産合計,資産合計,Total assets,百万円,2802,2161

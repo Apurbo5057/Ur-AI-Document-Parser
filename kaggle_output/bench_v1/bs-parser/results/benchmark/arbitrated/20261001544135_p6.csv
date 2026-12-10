@@ -1,0 +1,40 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28,value_2026-08-31
+r01,,section,,資産の部,資産の部,Assets,百万円,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,百万円,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,百万円,14169,13298
+r04,,item,r02,資産の部/流動資産/電子記録債権,電子記録債権,Electronically recorded monetary claims - operating,百万円,124,143
+r05,,item,r02,資産の部/流動資産/売掛金,売掛金,Accounts receivable - trade,百万円,4824,5351
+r06,,item,r02,資産の部/流動資産/立替金,立替金,,百万円,2011,2962
+r07,,item,r02,資産の部/流動資産/その他,その他,Other,百万円,306,302
+r08,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-44,-54
+r09,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,百万円,21392,22004
+r10,,section,r01,資産の部/固定資産,固定資産,Non-current assets,百万円,,
+r11,,item,r10,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",百万円,567,542
+r12,,section,r10,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,百万円,,
+r13,,item,r12,資産の部/固定資産/無形固定資産/のれん,のれん,Goodwill,百万円,326,272
+r14,,item,r12,資産の部/固定資産/無形固定資産/顧客関連資産,顧客関連資産,,百万円,789,658
+r15,,item,r12,資産の部/固定資産/無形固定資産/その他,その他,Other,百万円,146,124
+r16,,total,r12,資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,百万円,1262,1054
+r17,,section,r10,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,百万円,,
+r18,,item,r17,資産の部/固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,百万円,3923,5121
+r19,,item,r17,資産の部/固定資産/投資その他の資産/その他,その他,Other,百万円,480,649
+r20,,item,r17,資産の部/固定資産/投資その他の資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-29,-29
+r21,,total,r17,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,4373,5741
+r22,,total,r10,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,百万円,6204,7338
+r23,,total,r01,資産の部/資産合計,資産合計,Total assets,百万円,27596,29342
+r24,,section,,負債の部,負債の部,Liabilities,百万円,,
+r25,,section,r24,負債の部/流動負債,流動負債,Current liabilities,百万円,,
+r26,,item,r25,負債の部/流動負債/買掛金,買掛金,Accounts payable - trade,百万円,3001,4282
+r27,,item,r25,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,百万円,761,792
+r28,,item,r25,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,百万円,461,498
+r29,,item,r25,負債の部/流動負債/役員賞与引当金,役員賞与引当金,,百万円,51,24
+r30,,item,r25,負債の部/流動負債/その他,その他,Other,百万円,858,619
+r31,,total,r25,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,百万円,5134,6217
+r32,,section,r24,負債の部/固定負債,固定負債,Non-current liabilities,百万円,,
+r33,,item,r32,負債の部/固定負債/線延税金負債,線延税金負債,,百万円,211,143
+r34,,item,r32,負債の部/固定負債/退職給付に係る負債,退職給付に係る負債,Retirement benefit liability,百万円,752,770
+r35,,item,r32,負債の部/固定負債/役員退職慰労引当金,役員退職慰労引当金,,百万円,239,247
+r36,,item,r32,負債の部/固定負債/資産除去債務,資産除去債務,Asset retirement obligations,百万円,247,248
+r37,,item,r32,負債の部/固定負債/その他,その他,Other,百万円,153,158
+r38,,total,r32,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,百万円,1604,1567
+r39,,total,r24,負債の部/負債合計,負債合計,Total liabilities,百万円,6738,7784

@@ -1,0 +1,467 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": null,
+  "unit_scale": null,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 (2026年 3 月31日)",
+   "header_path": [
+    "前連結会計年度 (2026年 3 月31日)"
+   ],
+   "period_end": "2026-03-31",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当第 1 四半期連結会計期間 (2026年 6 月30日)",
+   "header_path": [
+    "当第 1 四半期連結会計期間 (2026年 6 月30日)"
+   ],
+   "period_end": "2026-06-30",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "資産",
+   "label_en": null
+  },
+  {
+   "label": "流動資産",
+   "cells": {},
+   "id": "r02",
+   "kind": "section",
+   "parent": "r01",
+   "path": "資産/流動資産",
+   "label_en": "Current assets"
+  },
+  {
+   "label": "現金及び現金同等物",
+   "cells": {
+    "c1": {
+     "text": "360, 981",
+     "value": 360981,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "355, 780",
+     "value": 355780,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産/流動資産/現金及び現金同等物",
+   "label_en": null
+  },
+  {
+   "label": "営業債権及びその他の債権",
+   "cells": {
+    "c1": {
+     "text": "225, 860",
+     "value": 225860,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "159, 810",
+     "value": 159810,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産/流動資産/営業債権及びその他の債権",
+   "label_en": null
+  },
+  {
+   "label": "契約資産",
+   "cells": {
+    "c1": {
+     "text": "372, 186",
+     "value": 372186,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "351, 735",
+     "value": 351735,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産/流動資産/契約資産",
+   "label_en": "Contract assets"
+  },
+  {
+   "label": "棚卸資産",
+   "cells": {
+    "c1": {
+     "text": "15, 395",
+     "value": 15395,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "17, 983",
+     "value": 17983,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産/流動資産/棚卸資産",
+   "label_en": null
+  },
+  {
+   "label": "その他の金融資産",
+   "cells": {
+    "c1": {
+     "text": "8, 035",
+     "value": 8035,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "14, 842",
+     "value": 14842,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産/流動資産/その他の金融資産",
+   "label_en": null
+  },
+  {
+   "label": "その他の流動資産",
+   "cells": {
+    "c1": {
+     "text": "54, 081",
+     "value": 54081,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "57, 903",
+     "value": 57903,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": "r02",
+   "path": "資産/流動資産/その他の流動資産",
+   "label_en": null
+  },
+  {
+   "label": "流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "1, 036, 540",
+     "value": 1036540,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "958, 056",
+     "value": 958056,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "total",
+   "parent": "r02",
+   "total_of": "r02",
+   "path": "資産/流動資産/流動資産合計",
+   "label_en": "Total current assets"
+  },
+  {
+   "label": "非流動資産",
+   "cells": {},
+   "id": "r10",
+   "kind": "section",
+   "parent": "r01",
+   "path": "資産/非流動資産",
+   "label_en": null
+  },
+  {
+   "label": "有形固定資産",
+   "cells": {
+    "c1": {
+     "text": "278, 771",
+     "value": 278771,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "293, 338",
+     "value": 293338,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/有形固定資産",
+   "label_en": "Property, plant and equipment"
+  },
+  {
+   "label": "使用権資産",
+   "cells": {
+    "c1": {
+     "text": "36, 159",
+     "value": 36159,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "37, 548",
+     "value": 37548,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/使用権資産",
+   "label_en": null
+  },
+  {
+   "label": "のれん",
+   "cells": {
+    "c1": {
+     "text": "176, 277",
+     "value": 176277,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "176, 516",
+     "value": 176516,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/のれん",
+   "label_en": "Goodwill"
+  },
+  {
+   "label": "無形資産",
+   "cells": {
+    "c1": {
+     "text": "228, 266",
+     "value": 228266,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "226, 906",
+     "value": 226906,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/無形資産",
+   "label_en": null
+  },
+  {
+   "label": "投資不動産",
+   "cells": {
+    "c1": {
+     "text": "32, 832",
+     "value": 32832,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "32, 900",
+     "value": 32900,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/投資不動産",
+   "label_en": null
+  },
+  {
+   "label": "持分法で会計処理されている投資",
+   "cells": {
+    "c1": {
+     "text": "14, 454",
+     "value": 14454,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "16, 030",
+     "value": 16030,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/持分法で会計処理されている投資",
+   "label_en": null
+  },
+  {
+   "label": "その他の金融資産",
+   "cells": {
+    "c1": {
+     "text": "195, 997",
+     "value": 195997,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "275, 480",
+     "value": 275480,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/その他の金融資産",
+   "label_en": null
+  },
+  {
+   "label": "繰延税金資産",
+   "cells": {
+    "c1": {
+     "text": "1, 385",
+     "value": 1385,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 313",
+     "value": 1313,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/繰延税金資産",
+   "label_en": "Deferred tax assets"
+  },
+  {
+   "label": "その他の非流動資産",
+   "cells": {
+    "c1": {
+     "text": "22, 415",
+     "value": 22415,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "23, 021",
+     "value": 23021,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "item",
+   "parent": "r10",
+   "path": "資産/非流動資産/その他の非流動資産",
+   "label_en": null
+  },
+  {
+   "label": "非流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "986, 560",
+     "value": 986560,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 083, 057",
+     "value": 1083057,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "total",
+   "parent": "r10",
+   "total_of": "r10",
+   "path": "資産/非流動資産/非流動資産合計",
+   "label_en": null
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "2, 023, 100",
+     "value": 2023100,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2, 041, 113",
+     "value": 2041113,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "total",
+   "parent": "r01",
+   "total_of": "r01",
+   "path": "資産/資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "labels"
+}

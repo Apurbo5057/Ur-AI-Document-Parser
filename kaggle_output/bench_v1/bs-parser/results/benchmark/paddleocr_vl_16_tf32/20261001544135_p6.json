@@ -1,0 +1,759 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "（1）中間連結貸借対照表",
+  "statement": "interim_consolidated_balance_sheet",
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "株式会社エーアイティー(9381) 2027年2月期 第2四半期（中間期）決算短信 2. 中間連結財務諸表及び主な注記 前連結会計年度 （2026年2月28日）",
+   "header_path": [
+    "株式会社エーアイティー(9381) 2027年2月期 第2四半期（中間期）決算短信",
+    "2. 中間連結財務諸表及び主な注記",
+    "前連結会計年度 （2026年2月28日）"
+   ],
+   "period_end": "2026-02-28",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "株式会社エーアイティー(9381) 2027年2月期 第2四半期（中間期）決算短信 2. 中間連結財務諸表及び主な注記 当中間連結会計期間 （2026年8月31日）",
+   "header_path": [
+    "株式会社エーアイティー(9381) 2027年2月期 第2四半期（中間期）決算短信",
+    "2. 中間連結財務諸表及び主な注記",
+    "当中間連結会計期間 （2026年8月31日）"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産の部 流動資産 現金及び預金 電子記録償権 売掛金 立替金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 無形固定資産 のれん 顧客関連資産 その他 無形固定資産合計 投資その他の資産 投資有価証券 その他 貸倒引当金 投資その他の資産合計 固定資産合計 資産合計",
+   "cells": {
+    "c1": {
+     "text": "14,169",
+     "value": 14169,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "13,298",
+     "value": 13298,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r01",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "資産の部流動資産現金及び預金電子記録償権売掛金立替金その他貸倒引当金流動資産合計固定資産有形固定資産無形固定資産のれん顧客関連資産その他無形固定資産合計投資その他の資産投資有価証券その他貸倒引当金投資その他の資産合計固定資産合計資産合計",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "124",
+     "value": 124,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "143",
+     "value": 143,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r02",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "4,824",
+     "value": 4824,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5,351",
+     "value": 5351,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "2,011",
+     "value": 2011,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,962",
+     "value": 2962,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "306",
+     "value": 306,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "302",
+     "value": 302,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "△44",
+     "value": -44,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△54",
+     "value": -54,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "21,392",
+     "value": 21392,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "22,004",
+     "value": 22004,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "567",
+     "value": 567,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "542",
+     "value": 542,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "326",
+     "value": 326,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "272",
+     "value": 272,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "789",
+     "value": 789,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "658",
+     "value": 658,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "146",
+     "value": 146,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "124",
+     "value": 124,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,262",
+     "value": 1262,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,054",
+     "value": 1054,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "3,923",
+     "value": 3923,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5,121",
+     "value": 5121,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "480",
+     "value": 480,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "649",
+     "value": 649,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "△29",
+     "value": -29,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△29",
+     "value": -29,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "4,373",
+     "value": 4373,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5,741",
+     "value": 5741,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "6,204",
+     "value": 6204,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "7,338",
+     "value": 7338,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "27,596",
+     "value": 27596,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "29,342",
+     "value": 29342,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "負債の部 流動負債 買掛金 未払法人税等 賞与引当金 役員賞与引当金 その他 流動負債合計 固定負債 繰延税金負債 退職給付に係る負債 役員退職慰労引当金 資産除去債務 その他 固定負債合計",
+   "cells": {
+    "c1": {
+     "text": "3,001",
+     "value": 3001,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4,282",
+     "value": 4282,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "負債の部流動負債買掛金未払法人税等賞与引当金役員賞与引当金その他流動負債合計固定負債繰延税金負債退職給付に係る負債役員退職慰労引当金資産除去債務その他固定負債合計",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "761",
+     "value": 761,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "792",
+     "value": 792,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "461",
+     "value": 461,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "498",
+     "value": 498,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "51",
+     "value": 51,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "24",
+     "value": 24,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "858",
+     "value": 858,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "619",
+     "value": 619,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "5,134",
+     "value": 5134,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6,217",
+     "value": 6217,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r24",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "211",
+     "value": 211,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "143",
+     "value": 143,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r25",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "752",
+     "value": 752,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "770",
+     "value": 770,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r26",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "239",
+     "value": 239,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "247",
+     "value": 247,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r27",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "247",
+     "value": 247,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "248",
+     "value": 248,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r28",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "153",
+     "value": 153,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "158",
+     "value": 158,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r29",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "1,604",
+     "value": 1604,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,567",
+     "value": 1567,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r30",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  },
+  {
+   "label": "",
+   "cells": {
+    "c1": {
+     "text": "6,738",
+     "value": 6738,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "7,784",
+     "value": 7784,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r31",
+   "kind": "item",
+   "parent": null,
+   "path": "",
+   "label_en": null
+  }
+ ],
+ "warnings": [
+  "table row 6: numbers without a label",
+  "table row 7: numbers without a label",
+  "table row 8: numbers without a label",
+  "table row 9: numbers without a label",
+  "table row 10: numbers without a label",
+  "table row 11: numbers without a label",
+  "table row 12: numbers without a label",
+  "table row 13: numbers without a label",
+  "table row 14: numbers without a label",
+  "table row 15: numbers without a label",
+  "table row 16: numbers without a label",
+  "table row 17: numbers without a label",
+  "table row 18: numbers without a label",
+  "table row 19: numbers without a label",
+  "table row 20: numbers without a label",
+  "table row 21: numbers without a label",
+  "table row 22: numbers without a label",
+  "table row 24: numbers without a label",
+  "table row 25: numbers without a label",
+  "table row 26: numbers without a label",
+  "table row 27: numbers without a label",
+  "table row 28: numbers without a label",
+  "table row 29: numbers without a label",
+  "table row 30: numbers without a label",
+  "table row 31: numbers without a label",
+  "table row 32: numbers without a label",
+  "table row 33: numbers without a label",
+  "table row 34: numbers without a label",
+  "table row 35: numbers without a label"
+ ],
+ "structure_from": "labels"
+}

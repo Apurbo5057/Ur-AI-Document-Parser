@@ -1,0 +1,351 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -70.95,
+   "truncate": -7.09,
+   "round": -32.56
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 6
+  },
+  "sign": {},
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 32,
+  "in_some_check": 32,
+  "ratio": 1.0,
+  "uncovered": []
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sum:r19:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r19",
+   "terms": [
+    "r09",
+    "r18"
+   ],
+   "explain": "資産合計 = sum of 資產 lines",
+   "cells": [
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ]
+   ],
+   "printed": 139669,
+   "sum": 139669,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r19:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r19",
+   "terms": [
+    "r09",
+    "r18"
+   ],
+   "explain": "資産合計 = sum of 資產 lines",
+   "cells": [
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r18",
+     "c2"
+    ]
+   ],
+   "printed": 146317,
+   "sum": 146317,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r09:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r09",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08"
+   ],
+   "explain": "流動資産合計 = sum of 流動資產 lines",
+   "cells": [
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ]
+   ],
+   "printed": 27340,
+   "sum": 27338,
+   "gap": 2,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r09:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r09",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07",
+    "r08"
+   ],
+   "explain": "流動資産合計 = sum of 流動資產 lines",
+   "cells": [
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ]
+   ],
+   "printed": 27668,
+   "sum": 27667,
+   "gap": 1,
+   "p": 0.0792,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r18:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 112329,
+   "sum": 112325,
+   "gap": 4,
+   "p": 0.2363,
+   "allowed": [
+    0,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r18:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r18",
+   "terms": [
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ]
+   ],
+   "printed": 118649,
+   "sum": 118646,
+   "gap": 3,
+   "p": 0.4794,
+   "allowed": [
+    0,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "fail",
+   "explain": "unit = None"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

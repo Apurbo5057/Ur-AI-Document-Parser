@@ -1,0 +1,361 @@
+{
+ "rounding": {
+  "mode_used": "round",
+  "inferred": "round",
+  "log_likelihood": {
+   "exact": -53.28,
+   "truncate": -38.52,
+   "round": -38.28
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 6,
+   "fail": 2
+  },
+  "sign": {
+   "pass": 2
+  },
+  "header": {
+   "pass": 4,
+   "fail": 1
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 18,
+  "in_some_check": 18,
+  "ratio": 1.0,
+  "uncovered": []
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r12",
+   "column": "c1",
+   "label": "負債純資産合計",
+   "text": "27,849"
+  },
+  {
+   "row": "r12",
+   "column": "c2",
+   "label": "負債純資産合計",
+   "text": "26,397"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r11:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r11",
+   "terms": [
+    "r07",
+    "r10"
+   ],
+   "explain": "純資産合計 = sum of 純資産の部 lines",
+   "cells": [
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ]
+   ],
+   "printed": 14058,
+   "sum": 14058,
+   "gap": 0,
+   "p": 0.75,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r11:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r11",
+   "terms": [
+    "r07",
+    "r10"
+   ],
+   "explain": "純資産合計 = sum of 純資産の部 lines",
+   "cells": [
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ]
+   ],
+   "printed": 14237,
+   "sum": 14237,
+   "gap": 0,
+   "p": 0.75,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r07:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r07",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06"
+   ],
+   "explain": "株主資本合計 = sum of 株主資本 lines",
+   "cells": [
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ]
+   ],
+   "printed": 13931,
+   "sum": 13930,
+   "gap": 1,
+   "p": 0.1979,
+   "allowed": [
+    -2,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r07:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r07",
+   "terms": [
+    "r03",
+    "r04",
+    "r05",
+    "r06"
+   ],
+   "explain": "株主資本合計 = sum of 株主資本 lines",
+   "cells": [
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ]
+   ],
+   "printed": 14085,
+   "sum": 14085,
+   "gap": 0,
+   "p": 0.599,
+   "allowed": [
+    -2,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r10:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r10",
+   "terms": [
+    "r09"
+   ],
+   "explain": "評価・換算差額等合計 = sum of 評価・換算差額等 lines",
+   "cells": [
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ]
+   ],
+   "printed": 127,
+   "sum": 127,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r10:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r10",
+   "terms": [
+    "r09"
+   ],
+   "explain": "評価・換算差額等合計 = sum of 評価・換算差額等 lines",
+   "cells": [
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ]
+   ],
+   "printed": 152,
+   "sum": 152,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "grand:r12:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r12",
+   "terms": [
+    "r11"
+   ],
+   "explain": "負債純資産合計 = 純資産合計",
+   "cells": [
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ]
+   ],
+   "printed": 27849,
+   "sum": 14058,
+   "gap": 13791,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r12:c2",
+   "type": "grand",
+   "column": "c2",
+   "target": "r12",
+   "terms": [
+    "r11"
+   ],
+   "explain": "負債純資産合計 = 純資産合計",
+   "cells": [
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ]
+   ],
+   "printed": 26397,
+   "sum": 14237,
+   "gap": 12160,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sign:r06:c1",
+   "type": "sign",
+   "target": "r06",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c2",
+   "type": "sign",
+   "target": "r06",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-11-20', '2026-08-20']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

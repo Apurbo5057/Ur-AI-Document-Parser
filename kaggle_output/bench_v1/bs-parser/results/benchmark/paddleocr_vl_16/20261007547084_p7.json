@@ -1,0 +1,294 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": "千円",
+  "unit_scale": 1000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 (2025年11月30日)",
+   "header_path": [
+    "前連結会計年度 (2025年11月30日)"
+   ],
+   "period_end": "2025-11-30",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当第3四半期連結会計期間 (2026年8月31日)",
+   "header_path": [
+    "当第3四半期連結会計期間 (2026年8月31日)"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "純資産の部",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "純資産の部",
+   "label_en": "Net assets"
+  },
+  {
+   "label": "株主資本",
+   "cells": {},
+   "id": "r02",
+   "kind": "section",
+   "parent": "r01",
+   "path": "純資産の部/株主資本",
+   "label_en": "Shareholders' equity"
+  },
+  {
+   "label": "資本金",
+   "cells": {
+    "c1": {
+     "text": "610,000",
+     "value": 610000,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "610,000",
+     "value": 610000,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r02",
+   "path": "純資産の部/株主資本/資本金",
+   "label_en": "Share capital"
+  },
+  {
+   "label": "資本剰余金",
+   "cells": {
+    "c1": {
+     "text": "58,437",
+     "value": 58437,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "58,437",
+     "value": 58437,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r02",
+   "path": "純資産の部/株主資本/資本剰余金",
+   "label_en": "Capital surplus"
+  },
+  {
+   "label": "利益剰余金",
+   "cells": {
+    "c1": {
+     "text": "2,381,849",
+     "value": 2381849,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,655,740",
+     "value": 2655740,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r02",
+   "path": "純資産の部/株主資本/利益剰余金",
+   "label_en": "Retained earnings"
+  },
+  {
+   "label": "自己株式",
+   "cells": {
+    "c1": {
+     "text": "△8,368",
+     "value": -8368,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△8,368",
+     "value": -8368,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r02",
+   "path": "純資産の部/株主資本/自己株式",
+   "label_en": "Treasury shares"
+  },
+  {
+   "label": "株主資本合計",
+   "cells": {
+    "c1": {
+     "text": "3,041,918",
+     "value": 3041918,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,315,808",
+     "value": 3315808,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "total",
+   "parent": "r02",
+   "total_of": "r02",
+   "path": "純資産の部/株主資本/株主資本合計",
+   "label_en": "Total shareholders' equity"
+  },
+  {
+   "label": "その他の包括利益累計額",
+   "cells": {},
+   "id": "r08",
+   "kind": "section",
+   "parent": "r01",
+   "path": "純資産の部/その他の包括利益累計額",
+   "label_en": "Accumulated other comprehensive income"
+  },
+  {
+   "label": "その他有価証券評価差額金",
+   "cells": {
+    "c1": {
+     "text": "22,695",
+     "value": 22695,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "33,804",
+     "value": 33804,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": "r08",
+   "path": "純資産の部/その他の包括利益累計額/その他有価証券評価差額金",
+   "label_en": "Valuation difference on available-for-sale securities"
+  },
+  {
+   "label": "為替換算調整勘定",
+   "cells": {
+    "c1": {
+     "text": "68,899",
+     "value": 68899,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "90,562",
+     "value": 90562,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r08",
+   "path": "純資産の部/その他の包括利益累計額/為替換算調整勘定",
+   "label_en": "Foreign currency translation adjustment"
+  },
+  {
+   "label": "その他の包括利益累計額合計",
+   "cells": {
+    "c1": {
+     "text": "91,594",
+     "value": 91594,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "124,366",
+     "value": 124366,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "total",
+   "parent": "r08",
+   "total_of": "r08",
+   "path": "純資産の部/その他の包括利益累計額/その他の包括利益累計額合計",
+   "label_en": "Total accumulated other comprehensive income"
+  },
+  {
+   "label": "純資産合計",
+   "cells": {
+    "c1": {
+     "text": "3,133,512",
+     "value": 3133512,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,440,175",
+     "value": 3440175,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "total",
+   "parent": "r01",
+   "total_of": "r01",
+   "path": "純資産の部/純資産合計",
+   "label_en": "Total net assets"
+  },
+  {
+   "label": "負債純資産合計",
+   "cells": {
+    "c1": {
+     "text": "8,868,081",
+     "value": 8868081,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "8,966,477",
+     "value": 8966477,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [
+    "r12"
+   ],
+   "path": "負債純資産合計",
+   "label_en": "Total liabilities and net assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "labels"
+}

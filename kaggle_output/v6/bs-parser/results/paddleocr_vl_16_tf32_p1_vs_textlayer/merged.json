@@ -1,0 +1,674 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32_p1",
+  "file": "p1.md"
+ },
+ "meta": {
+  "amendment": "after_correction",
+  "section_raw": null,
+  "title_raw": "（1）連結貸借对照表",
+  "statement": "consolidated_balance_sheet",
+  "unit_raw": "千円",
+  "unit_scale": 1000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 （2025年3月31日）",
+   "header_path": [
+    "前連結会計年度 （2025年3月31日）"
+   ],
+   "period_end": "2025-03-31",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当連結会計年度 （2026年3月31日）",
+   "header_path": [
+    "当連結会計年度 （2026年3月31日）"
+   ],
+   "period_end": "2026-03-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "（単位：千円）",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "(単位:千円)",
+   "label_en": null
+  },
+  {
+   "label": "資産の部 流動資産 現金及び預金 受取手形 売掛金 電子記録債権 商品及び製品 仕掛品 原材料及び貯蔵品 短期貸付金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物",
+   "cells": {},
+   "id": "r02",
+   "kind": "section",
+   "parent": "r01",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物",
+   "label_en": null
+  },
+  {
+   "label": "土地",
+   "cells": {
+    "c1": {
+     "text": "2, 121, 360",
+     "value": 2121360,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 880, 082",
+     "value": 1880082,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/土地",
+   "label_en": "Land"
+  },
+  {
+   "label": "リース資産",
+   "cells": {
+    "c1": {
+     "text": "△1, 923, 585",
+     "value": -1923585,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△1, 640, 253",
+     "value": -1640253,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/リース資産",
+   "label_en": "Leased assets"
+  },
+  {
+   "label": "減価償却票計額",
+   "cells": {
+    "c1": {
+     "text": "197, 775",
+     "value": 197775,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "239, 828",
+     "value": 239828,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/減価償却票計額",
+   "label_en": null
+  },
+  {
+   "label": "建物及び構築物（純額）",
+   "cells": {
+    "c1": {
+     "text": "4, 024, 922",
+     "value": 4024922,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2, 250, 799",
+     "value": 2250799,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/建物及び構築物(純額)",
+   "label_en": "Buildings and structures, net"
+  },
+  {
+   "label": "機械装置及び運搬具",
+   "cells": {
+    "c1": {
+     "text": "△3, 634, 165",
+     "value": -3634165,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△1, 914, 091",
+     "value": -1914091,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/機械装置及び運搬具",
+   "label_en": "Machinery, equipment and vehicles"
+  },
+  {
+   "label": "減価償却票計額",
+   "cells": {
+    "c1": {
+     "text": "390, 757",
+     "value": 390757,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "336, 708",
+     "value": 336708,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "adjustment",
+   "parent": "r07",
+   "adjusts": "r07",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/機械装置及び運搬具/減価償却票計額",
+   "label_en": null
+  },
+  {
+   "label": "機械装置及び運搬具（純額）",
+   "cells": {
+    "c1": {
+     "text": "768, 976",
+     "value": 768976,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "705, 403",
+     "value": 705403,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "net",
+   "parent": "r07",
+   "net_of": "r07",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/機械装置及び運搬具/機械装置及び運搬具(純額)",
+   "label_en": "Machinery, equipment and vehicles, net"
+  },
+  {
+   "label": "土地",
+   "cells": {
+    "c1": {
+     "text": "210, 746",
+     "value": 210746,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "213, 939",
+     "value": 213939,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/土地",
+   "label_en": "Land"
+  },
+  {
+   "label": "リース資産",
+   "cells": {
+    "c1": {
+     "text": "△147, 599",
+     "value": -147599,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△172, 066",
+     "value": -172066,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/リース資産",
+   "label_en": "Leased assets"
+  },
+  {
+   "label": "減価償却票計額",
+   "cells": {
+    "c1": {
+     "text": "63, 146",
+     "value": 63146,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "41, 872",
+     "value": 41872,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "adjustment",
+   "parent": "r11",
+   "adjusts": "r11",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/リース資産/減価償却票計額",
+   "label_en": null
+  },
+  {
+   "label": "リース資産（純額）",
+   "cells": {
+    "c1": {
+     "text": "-",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "4, 553",
+     "value": 4553,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "net",
+   "parent": "r11",
+   "net_of": "r11",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/リース資産/リース資産(純額)",
+   "label_en": "Leased assets, net"
+  },
+  {
+   "label": "建設仮勘定",
+   "cells": {
+    "c1": {
+     "text": "848, 814",
+     "value": 848814,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "446, 126",
+     "value": 446126,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/建設仮勘定",
+   "label_en": "Construction in progress"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "△840, 375",
+     "value": -840375,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△421, 883",
+     "value": -421883,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "減価償却票計額",
+   "cells": {
+    "c1": {
+     "text": "8, 439",
+     "value": 8439,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "24, 243",
+     "value": 24243,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "adjustment",
+   "parent": "r15",
+   "adjusts": "r15",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/その他/減価償却票計額",
+   "label_en": null
+  },
+  {
+   "label": "その他（純額）",
+   "cells": {
+    "c1": {
+     "text": "1, 429, 094",
+     "value": 1429094,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 352, 610",
+     "value": 1352610,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "net",
+   "parent": "r15",
+   "net_of": "r15",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/その他/その他(純額)",
+   "label_en": "Other, net"
+  },
+  {
+   "label": "有形固定資産合計",
+   "cells": {},
+   "id": "r18",
+   "kind": "section",
+   "parent": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計",
+   "label_en": "Total property, plant and equipment"
+  },
+  {
+   "label": "無形固定資産",
+   "cells": {},
+   "id": "r19",
+   "kind": "section",
+   "parent": "r18",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/無形固定資産",
+   "label_en": "Intangible assets"
+  },
+  {
+   "label": "リース資産",
+   "cells": {
+    "c1": {
+     "text": "34, 190",
+     "value": 34190,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "21, 402",
+     "value": 21402,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": "r19",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/無形固定資産/リース資産",
+   "label_en": "Leased assets"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "10, 070",
+     "value": 10070,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "14, 466",
+     "value": 14466,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "item",
+   "parent": "r19",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/無形固定資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "無形固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "44, 261",
+     "value": 44261,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "35, 869",
+     "value": 35869,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "total",
+   "parent": "r19",
+   "total_of": "r19",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/無形固定資産/無形固定資産合計",
+   "label_en": "Total intangible assets"
+  },
+  {
+   "label": "投資その他の資産",
+   "cells": {},
+   "id": "r23",
+   "kind": "section",
+   "parent": "r18",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産",
+   "label_en": "Investments and other assets"
+  },
+  {
+   "label": "投資有併証券",
+   "cells": {
+    "c1": {
+     "text": "44, 180",
+     "value": 44180,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "218, 836",
+     "value": 218836,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r24",
+   "kind": "item",
+   "parent": "r23",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産/投資有併証券",
+   "label_en": null
+  },
+  {
+   "label": "関係会社株式",
+   "cells": {
+    "c1": {
+     "text": "1, 123",
+     "value": 1123,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 123",
+     "value": 1123,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r25",
+   "kind": "item",
+   "parent": "r23",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産/関係会社株式",
+   "label_en": "Shares of subsidiaries and associates"
+  },
+  {
+   "label": "長期貸付金",
+   "cells": {
+    "c2": {
+     "text": "62, 000",
+     "value": 62000,
+     "nil": false,
+     "negative": false
+    },
+    "c1": {
+     "text": "－",
+     "value": null,
+     "nil": true,
+     "negative": false,
+     "bbox": null
+    }
+   },
+   "id": "r26",
+   "kind": "item",
+   "parent": "r23",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産/長期貸付金",
+   "label_en": "Long-term loans receivable"
+  },
+  {
+   "label": "退職給付に係る資産",
+   "cells": {
+    "c1": {
+     "text": "18, 404",
+     "value": 18404,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "16, 435",
+     "value": 16435,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r27",
+   "kind": "item",
+   "parent": "r23",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産/退職給付に係る資産",
+   "label_en": "Retirement benefit asset"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "133, 361",
+     "value": 133361,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "70, 967",
+     "value": 70967,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r28",
+   "kind": "item",
+   "parent": "r23",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "投資その他の資産合計",
+   "cells": {
+    "c1": {
+     "text": "197, 069",
+     "value": 197069,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "369, 362",
+     "value": 369362,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r29",
+   "kind": "total",
+   "parent": "r23",
+   "total_of": "r23",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/投資その他の資産/投資その他の資産合計",
+   "label_en": "Total investments and other assets"
+  },
+  {
+   "label": "固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "1, 670, 426",
+     "value": 1670426,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 757, 841",
+     "value": 1757841,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r30",
+   "kind": "total",
+   "parent": "r18",
+   "total_of": "r18",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/有形固定資産合計/固定資産合計",
+   "label_en": "Total non-current assets"
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "7, 534, 110",
+     "value": 7534110,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5, 135, 249",
+     "value": 5135249,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r31",
+   "kind": "total",
+   "parent": "r02",
+   "total_of": "r02",
+   "path": "(単位:千円)/資産の部流動資産現金及び預金受取手形売掛金電子記録債権商品及び製品仕掛品原材料及び貯蔵品短期貸付金その他貸倒引当金流動資産合計固定資産有形固定資産建物及び構築物/資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [
+  "table row 2: label '（単位：千円）' found in a number column; its 0 numbers re-aligned from the first number column",
+  "total '固定資産合計' closes section '有形固定資産合計'",
+  "total '資産合計' closes section '資産の部 流動資産 現金及び預金 受取手形 売掛金 電子記録債権 商品及び製品 仕掛品 原材料及び貯蔵品 短期貸付金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物'"
+ ],
+ "structure_from": "labels"
+}

@@ -1,0 +1,831 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "前連結会計年度 (2025年11月30日)",
+   "header_path": [
+    "前連結会計年度 (2025年11月30日)"
+   ],
+   "period_end": "2025-11-30",
+   "role": "prior"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当第3四半期連結会計期間 (2026年8月31日)",
+   "header_path": [
+    "当第3四半期連結会計期間 (2026年8月31日)"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "負債の部",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "負債の部",
+   "label_en": "Liabilities"
+  },
+  {
+   "label": "流動負債",
+   "cells": {},
+   "id": "r02",
+   "kind": "section",
+   "parent": "r01",
+   "path": "負債の部/流動負債",
+   "label_en": "Current liabilities"
+  },
+  {
+   "label": "支払手形及び買掛金",
+   "cells": {
+    "c1": {
+     "text": "22, 799",
+     "value": 22799,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "21, 042",
+     "value": 21042,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/支払手形及び買掛金",
+   "label_en": "Notes and accounts payable - trade"
+  },
+  {
+   "label": "電子記録債務",
+   "cells": {
+    "c1": {
+     "text": "5, 898",
+     "value": 5898,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4, 869",
+     "value": 4869,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/電子記録債務",
+   "label_en": "Electronically recorded obligations - operating"
+  },
+  {
+   "label": "短期借入金",
+   "cells": {
+    "c1": {
+     "text": "4, 356",
+     "value": 4356,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "5, 959",
+     "value": 5959,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/短期借入金",
+   "label_en": "Short-term borrowings"
+  },
+  {
+   "label": "1年内返済予定の長期借入金",
+   "cells": {
+    "c1": {
+     "text": "8, 972",
+     "value": 8972,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "10, 107",
+     "value": 10107,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/1年内返済予定の長期借入金",
+   "label_en": "Current portion of long-term borrowings"
+  },
+  {
+   "label": "未払法人税等",
+   "cells": {
+    "c1": {
+     "text": "2, 324",
+     "value": 2324,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "615",
+     "value": 615,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/未払法人税等",
+   "label_en": "Income taxes payable"
+  },
+  {
+   "label": "賞与引当金",
+   "cells": {
+    "c1": {
+     "text": "3, 132",
+     "value": 3132,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3, 081",
+     "value": 3081,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/賞与引当金",
+   "label_en": "Provision for bonuses"
+  },
+  {
+   "label": "役員賞与引当金",
+   "cells": {
+    "c1": {
+     "text": "5",
+     "value": 5,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "4",
+     "value": 4,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/役員賞与引当金",
+   "label_en": null
+  },
+  {
+   "label": "完成工事補償引当金",
+   "cells": {
+    "c1": {
+     "text": "88",
+     "value": 88,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "90",
+     "value": 90,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/完成工事補償引当金",
+   "label_en": null
+  },
+  {
+   "label": "工事損失引当金",
+   "cells": {
+    "c1": {
+     "text": "85",
+     "value": 85,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "300",
+     "value": 300,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/工事損失引当金",
+   "label_en": null
+  },
+  {
+   "label": "ポイント引当金",
+   "cells": {
+    "c1": {
+     "text": "241",
+     "value": 241,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "239",
+     "value": 239,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/ポイント引当金",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "17, 545",
+     "value": 17545,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "10, 901",
+     "value": 10901,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": "r02",
+   "path": "負債の部/流動負債/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "流動負債合計",
+   "cells": {
+    "c1": {
+     "text": "65, 449",
+     "value": 65449,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "57, 213",
+     "value": 57213,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "total",
+   "parent": "r02",
+   "total_of": "r02",
+   "path": "負債の部/流動負債/流動負債合計",
+   "label_en": "Total current liabilities"
+  },
+  {
+   "label": "固定負債",
+   "cells": {},
+   "id": "r15",
+   "kind": "section",
+   "parent": "r01",
+   "path": "負債の部/固定負債",
+   "label_en": "Non-current liabilities"
+  },
+  {
+   "label": "長期借入金",
+   "cells": {
+    "c1": {
+     "text": "46, 949",
+     "value": 46949,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "53, 903",
+     "value": 53903,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/長期借入金",
+   "label_en": "Long-term borrowings"
+  },
+  {
+   "label": "繰延税金負債",
+   "cells": {
+    "c1": {
+     "text": "312",
+     "value": 312,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1, 045",
+     "value": 1045,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r17",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/繰延税金負債",
+   "label_en": "Deferred tax liabilities"
+  },
+  {
+   "label": "役員退職慰労引当金",
+   "cells": {
+    "c1": {
+     "text": "167",
+     "value": 167,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "29",
+     "value": 29,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r18",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/役員退職慰労引当金",
+   "label_en": null
+  },
+  {
+   "label": "株式報酬引当金",
+   "cells": {
+    "c1": {
+     "text": "768",
+     "value": 768,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "676",
+     "value": 676,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r19",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/株式報酬引当金",
+   "label_en": null
+  },
+  {
+   "label": "修繕引当金",
+   "cells": {
+    "c1": {
+     "text": "87",
+     "value": 87,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "76",
+     "value": 76,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r20",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/修繕引当金",
+   "label_en": null
+  },
+  {
+   "label": "退職給付に係る負債",
+   "cells": {
+    "c1": {
+     "text": "7, 991",
+     "value": 7991,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "8, 018",
+     "value": 8018,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r21",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/退職給付に係る負債",
+   "label_en": "Retirement benefit liability"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "3, 051",
+     "value": 3051,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2, 985",
+     "value": 2985,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r22",
+   "kind": "item",
+   "parent": "r15",
+   "path": "負債の部/固定負債/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "固定負債合計",
+   "cells": {
+    "c1": {
+     "text": "59, 328",
+     "value": 59328,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "66, 734",
+     "value": 66734,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r23",
+   "kind": "total",
+   "parent": "r15",
+   "total_of": "r15",
+   "path": "負債の部/固定負債/固定負債合計",
+   "label_en": "Total non-current liabilities"
+  },
+  {
+   "label": "負債合計",
+   "cells": {
+    "c1": {
+     "text": "124, 777",
+     "value": 124777,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "123, 948",
+     "value": 123948,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r24",
+   "kind": "total",
+   "parent": "r01",
+   "total_of": "r01",
+   "path": "負債の部/負債合計",
+   "label_en": "Total liabilities"
+  },
+  {
+   "label": "純資産の部",
+   "cells": {},
+   "id": "r25",
+   "kind": "section",
+   "parent": null,
+   "path": "純資産の部",
+   "label_en": "Net assets"
+  },
+  {
+   "label": "株主資本",
+   "cells": {},
+   "id": "r26",
+   "kind": "section",
+   "parent": "r25",
+   "path": "純資産の部/株主資本",
+   "label_en": "Shareholders' equity"
+  },
+  {
+   "label": "資本金",
+   "cells": {
+    "c1": {
+     "text": "8, 025",
+     "value": 8025,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "8, 025",
+     "value": 8025,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r27",
+   "kind": "item",
+   "parent": "r26",
+   "path": "純資産の部/株主資本/資本金",
+   "label_en": "Share capital"
+  },
+  {
+   "label": "資本剰余金",
+   "cells": {
+    "c1": {
+     "text": "25, 322",
+     "value": 25322,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "25, 369",
+     "value": 25369,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r28",
+   "kind": "item",
+   "parent": "r26",
+   "path": "純資産の部/株主資本/資本剰余金",
+   "label_en": "Capital surplus"
+  },
+  {
+   "label": "利益剰余金",
+   "cells": {
+    "c1": {
+     "text": "49, 488",
+     "value": 49488,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "53, 682",
+     "value": 53682,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r29",
+   "kind": "item",
+   "parent": "r26",
+   "path": "純資産の部/株主資本/利益剰余金",
+   "label_en": "Retained earnings"
+  },
+  {
+   "label": "自己株式",
+   "cells": {
+    "c1": {
+     "text": "△1, 206",
+     "value": -1206,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△2, 120",
+     "value": -2120,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r30",
+   "kind": "item",
+   "parent": "r26",
+   "path": "純資産の部/株主資本/自己株式",
+   "label_en": "Treasury shares"
+  },
+  {
+   "label": "株主資本合計",
+   "cells": {
+    "c1": {
+     "text": "81, 630",
+     "value": 81630,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "84, 956",
+     "value": 84956,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r31",
+   "kind": "total",
+   "parent": "r26",
+   "total_of": "r26",
+   "path": "純資産の部/株主資本/株主資本合計",
+   "label_en": "Total shareholders' equity"
+  },
+  {
+   "label": "その他の包括利益累計額",
+   "cells": {},
+   "id": "r32",
+   "kind": "section",
+   "parent": "r25",
+   "path": "純資産の部/その他の包括利益累計額",
+   "label_en": "Accumulated other comprehensive income"
+  },
+  {
+   "label": "その他有価証券評価差額金",
+   "cells": {
+    "c1": {
+     "text": "2, 417",
+     "value": 2417,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "3, 756",
+     "value": 3756,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r33",
+   "kind": "item",
+   "parent": "r32",
+   "path": "純資産の部/その他の包括利益累計額/その他有価証券評価差額金",
+   "label_en": "Valuation difference on available-for-sale securities"
+  },
+  {
+   "label": "繰延ヘッジ損益",
+   "cells": {
+    "c1": {
+     "text": "543",
+     "value": 543,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "185",
+     "value": 185,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r34",
+   "kind": "item",
+   "parent": "r32",
+   "path": "純資産の部/その他の包括利益累計額/繰延ヘッジ損益",
+   "label_en": null
+  },
+  {
+   "label": "退職給付に係る調整累計額",
+   "cells": {
+    "c1": {
+     "text": "7, 124",
+     "value": 7124,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "6, 596",
+     "value": 6596,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r35",
+   "kind": "item",
+   "parent": "r32",
+   "path": "純資産の部/その他の包括利益累計額/退職給付に係る調整累計額",
+   "label_en": "Remeasurements of defined benefit plans"
+  },
+  {
+   "label": "その他の包括利益累計額合計",
+   "cells": {
+    "c1": {
+     "text": "10, 085",
+     "value": 10085,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "10, 539",
+     "value": 10539,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r36",
+   "kind": "total",
+   "parent": "r32",
+   "total_of": "r32",
+   "path": "純資産の部/その他の包括利益累計額/その他の包括利益累計額合計",
+   "label_en": "Total accumulated other comprehensive income"
+  },
+  {
+   "label": "非支配株主持分",
+   "cells": {
+    "c1": {
+     "text": "1, 852",
+     "value": 1852,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2, 010",
+     "value": 2010,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r37",
+   "kind": "item",
+   "parent": "r25",
+   "path": "純資産の部/非支配株主持分",
+   "label_en": "Non-controlling interests"
+  },
+  {
+   "label": "純資産合計",
+   "cells": {
+    "c1": {
+     "text": "93, 567",
+     "value": 93567,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "97, 506",
+     "value": 97506,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r38",
+   "kind": "total",
+   "parent": "r25",
+   "total_of": "r25",
+   "path": "純資産の部/純資産合計",
+   "label_en": "Total net assets"
+  },
+  {
+   "label": "負債純資産合計",
+   "cells": {
+    "c1": {
+     "text": "218, 345",
+     "value": 218345,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "221, 454",
+     "value": 221454,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r39",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [
+    "r24",
+    "r38"
+   ],
+   "path": "負債純資産合計",
+   "label_en": "Total liabilities and net assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "labels"
+}

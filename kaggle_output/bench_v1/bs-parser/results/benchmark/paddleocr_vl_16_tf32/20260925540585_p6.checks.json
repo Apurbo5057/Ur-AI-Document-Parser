@@ -1,0 +1,267 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2,
+   "fail": 1
+  },
+  "sign": {
+   "pass": 3,
+   "fail": 1
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "fail": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 19,
+  "in_some_check": 8,
+  "ratio": 0.421,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "現金及び預金"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "受取手形、売掛金及び契約資産"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "電子記録償権"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "商品及び製品"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "仕掛品"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "原材料及び貯蔵品"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "その他"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "貸倒引当金"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "流動資産合計"
+   },
+   {
+    "row": "r21",
+    "column": "c1",
+    "label": ""
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r09",
+   "column": "c1",
+   "label": "貸倒引当金",
+   "text": "521,939"
+  },
+  {
+   "row": "r20",
+   "column": "c1",
+   "label": "資産合計",
+   "text": "1,001,164"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r19:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r19",
+   "terms": [
+    "r12",
+    "r13",
+    "r18"
+   ],
+   "explain": "固定資産合計 = sum of 固定資産 lines",
+   "cells": [
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ]
+   ],
+   "printed": 479224,
+   "sum": 479224,
+   "gap": 0,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r18:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "explain": "投資その他の資産合計 = sum of 投資その他の資産 lines",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 391533,
+   "sum": 391533,
+   "gap": 0,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "grand:r20:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r20",
+   "terms": [
+    "r19"
+   ],
+   "explain": "資産合計 = 固定資産合計",
+   "cells": [
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ]
+   ],
+   "printed": 1001164,
+   "sum": 479224,
+   "gap": 521940,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r09:c1",
+   "type": "sign",
+   "target": "r09",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r17:c1",
+   "type": "sign",
+   "target": "r17",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r20:c1",
+   "type": "sign",
+   "target": "r20",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = interim_consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:label:r21",
+   "status": "fail",
+   "target": "r21",
+   "explain": "a row of numbers without a label"
+  }
+ ]
+}

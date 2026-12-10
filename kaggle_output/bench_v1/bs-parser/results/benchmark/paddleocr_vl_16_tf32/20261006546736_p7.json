@@ -1,0 +1,229 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_tf32"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "当第3四半期会計期間 (2026年8月31日)",
+   "header_path": [
+    "当第3四半期会計期間 (2026年8月31日)"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  },
+  {
+   "id": "c2",
+   "header_raw": "当第3四半期会計期間 (2026年8月31日)",
+   "header_path": [
+    "当第3四半期会計期間 (2026年8月31日)"
+   ],
+   "period_end": "2026-08-31",
+   "role": "current"
+  }
+ ],
+ "rows": [
+  {
+   "label": "負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 未払費用 未払法人税等 未払消費税等 契約負債 預り金 リース債務 賞与引当金 受注損失引当金 その他 流動負債合計",
+   "cells": {
+    "c1": {
+     "text": "65 131 104 196 17 48 33 48 0",
+     "value": 65131104196174833480,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "21 123 109 59 5",
+     "value": 21123109595,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r01",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "負債の部流動負債買掛金1年内返済予定の長期借入金未払金未払費用未払法人税等未払消費税等契約負債預り金リース債務賞与引当金受注損失引当金その他流動負債合計",
+   "label_en": null
+  },
+  {
+   "label": "固定負債 長期借入金 資産除去債務 退職給付引当金 リース債務 長期未払金 固定負債合計",
+   "cells": {
+    "c1": {
+     "text": "207 26 5 2",
+     "value": 2072652,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "74 0 1 451",
+     "value": 7401451,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r02",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "固定負債長期借入金資産除去債務退職給付引当金リース債務長期未払金固定負債合計",
+   "label_en": null
+  },
+  {
+   "label": "負債合計",
+   "cells": {
+    "c1": {
+     "text": "242 948",
+     "value": 242948,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "116 27 7",
+     "value": 116277,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "負債合計",
+   "label_en": "Total liabilities"
+  },
+  {
+   "label": "純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計",
+   "cells": {
+    "c2": {
+     "text": "30 183 634",
+     "value": 30183634,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "純資産の部株主資本資本金資本剰余金利益剰余金自己株式株主資本合計",
+   "label_en": null
+  },
+  {
+   "label": "評価・換算差額等 その他有価証券評価差額金",
+   "cells": {
+    "c1": {
+     "text": "466",
+     "value": 466,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "466",
+     "value": 466,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": null,
+   "path": "評価・換算差額等その他有価証券評価差額金",
+   "label_en": null
+  },
+  {
+   "label": "評価・換算差額等合計",
+   "cells": {
+    "c1": {
+     "text": "2,097",
+     "value": 2097,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,734",
+     "value": 1734,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r06",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "評価・換算差額等合計",
+   "label_en": null
+  },
+  {
+   "label": "純資産合計",
+   "cells": {
+    "c1": {
+     "text": "△334",
+     "value": -334,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△300",
+     "value": -300,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "id": "r07",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "純資産合計",
+   "label_en": "Total net assets"
+  },
+  {
+   "label": "負債純資産合計",
+   "cells": {
+    "c1": {
+     "text": "1,854",
+     "value": 1854,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,526",
+     "value": 1526,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "grand_total",
+   "parent": null,
+   "sum_of": [],
+   "path": "負債純資産合計",
+   "label_en": "Total liabilities and net assets"
+  },
+  {
+   "label": "△0 △0 1,854 2,802",
+   "cells": {},
+   "id": "r09",
+   "kind": "section",
+   "parent": null,
+   "path": "△0△01,8542,802",
+   "label_en": null
+  }
+ ],
+ "warnings": [
+  "table row 10: label '△0 △0 1,854 2,802' found in a number column; its 0 numbers re-aligned from the first number column"
+ ],
+ "structure_from": "labels"
+}

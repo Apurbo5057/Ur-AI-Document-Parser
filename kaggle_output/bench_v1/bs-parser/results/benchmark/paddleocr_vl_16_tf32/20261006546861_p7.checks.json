@@ -1,0 +1,548 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -106.41,
+   "truncate": -11.11,
+   "round": -50.35
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 8
+  },
+  "sign": {
+   "pass": 2,
+   "fail": 2
+  },
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 54,
+  "in_some_check": 34,
+  "ratio": 0.63,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "負債の部 流動負債 支払手形及び買掛金 1年内返済予定の長期借入金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "負債の部 流動負債 支払手形及び買掛金 1年内返済予定の長期借入金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "未払金"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "未払金"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "未払法人税等"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "未払法人税等"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "賞与引当金"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "賞与引当金"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "その他"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "その他"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "流動負債合計"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "流動負債合計"
+   },
+   {
+    "row": "r16",
+    "column": "c1",
+    "label": "資本働余金"
+   },
+   {
+    "row": "r16",
+    "column": "c2",
+    "label": "資本働余金"
+   },
+   {
+    "row": "r17",
+    "column": "c1",
+    "label": "利益剰余金"
+   },
+   {
+    "row": "r17",
+    "column": "c2",
+    "label": "利益剰余金"
+   },
+   {
+    "row": "r18",
+    "column": "c1",
+    "label": "自己株式"
+   },
+   {
+    "row": "r18",
+    "column": "c2",
+    "label": "自己株式"
+   },
+   {
+    "row": "r27",
+    "column": "c1",
+    "label": "負債純資産合計"
+   },
+   {
+    "row": "r27",
+    "column": "c2",
+    "label": "負債純資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r18",
+   "column": "c1",
+   "label": "自己株式",
+   "text": "40,103"
+  },
+  {
+   "row": "r18",
+   "column": "c2",
+   "label": "自己株式",
+   "text": "41,685"
+  }
+ ],
+ "checks": [
+  {
+   "id": "discovered:r24:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r24",
+   "terms": [
+    "r20",
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "explain": "その他の包括利益累計額合計 = その他の包括利益累計額 その他有価証券評価差額金 + 線延ヘッジ損益 + 為替換算調整期定 + 退職給付に係る調整累計額",
+   "cells": [
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ]
+   ],
+   "printed": 3892,
+   "sum": 3890,
+   "gap": 2,
+   "p": 0.4583,
+   "allowed": [
+    0,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r24:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r24",
+   "terms": [
+    "r20",
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "explain": "その他の包括利益累計額合計 = その他の包括利益累計額 その他有価証券評価差額金 + 線延ヘッジ損益 + 為替換算調整期定 + 退職給付に係る調整累計額",
+   "cells": [
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ]
+   ],
+   "printed": 4486,
+   "sum": 4486,
+   "gap": 0,
+   "p": 0.0417,
+   "allowed": [
+    0,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r26:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r26",
+   "terms": [
+    "r19",
+    "r24",
+    "r25"
+   ],
+   "explain": "純資産合計 = 株主資本合計 + その他の包括利益累計額合計 + 非支配株主持分",
+   "cells": [
+    [
+     "r26",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ]
+   ],
+   "printed": 62131,
+   "sum": 62130,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r26:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r26",
+   "terms": [
+    "r19",
+    "r24",
+    "r25"
+   ],
+   "explain": "純資産合計 = 株主資本合計 + その他の包括利益累計額合計 + 非支配株主持分",
+   "cells": [
+    [
+     "r26",
+     "c2"
+    ],
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ]
+   ],
+   "printed": 64720,
+   "sum": 64718,
+   "gap": 2,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r14:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r14",
+   "terms": [
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13"
+   ],
+   "explain": "負債合計 = リース償務 + 退職給付に係る負債 + 役員株式給付引当金 + 資産除去償務 + その他 + 固定負債合計",
+   "cells": [
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ]
+   ],
+   "printed": 37925,
+   "sum": 37921,
+   "gap": 4,
+   "p": 0.0792,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r14:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r14",
+   "terms": [
+    "r08",
+    "r09",
+    "r10",
+    "r11",
+    "r12",
+    "r13"
+   ],
+   "explain": "負債合計 = リース償務 + 退職給付に係る負債 + 役員株式給付引当金 + 資産除去償務 + その他 + 固定負債合計",
+   "cells": [
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ]
+   ],
+   "printed": 30824,
+   "sum": 30822,
+   "gap": 2,
+   "p": 0.4194,
+   "allowed": [
+    0,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r15:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r15",
+   "terms": [
+    "r07",
+    "r14"
+   ],
+   "explain": "純資産の部 株主資本 資本金 = 固定負債 長期借入金 + 負債合計",
+   "cells": [
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ]
+   ],
+   "printed": 69604,
+   "sum": 69603,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r15:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r15",
+   "terms": [
+    "r07",
+    "r14"
+   ],
+   "explain": "純資産の部 株主資本 資本金 = 固定負債 長期借入金 + 負債合計",
+   "cells": [
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ]
+   ],
+   "printed": 66816,
+   "sum": 66816,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c1",
+   "type": "sign",
+   "target": "r11",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c2",
+   "type": "sign",
+   "target": "r11",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r18:c1",
+   "type": "sign",
+   "target": "r18",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r18:c2",
+   "type": "sign",
+   "target": "r18",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-31', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

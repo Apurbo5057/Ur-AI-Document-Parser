@@ -1,0 +1,403 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {},
+  "sign": {
+   "fail": 2
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "fail": 29
+  }
+ },
+ "coverage": {
+  "value_cells": 62,
+  "in_some_check": 0,
+  "ratio": 0.0,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産 現金及び預金 電子記録償権 売掛金 立替金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 無形固定資産 のれん 顧客関連資産 その他 無形固定資産合計 投資その他の資産 投資有価証券 その他 貸倒引当金 投資その他の資産合計 固定資産合計 資産合計"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "資産の部 流動資産 現金及び預金 電子記録償権 売掛金 立替金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 無形固定資産 のれん 顧客関連資産 その他 無形固定資産合計 投資その他の資産 投資有価証券 その他 貸倒引当金 投資その他の資産合計 固定資産合計 資産合計"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r14",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r14",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r15",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r15",
+    "column": "c2",
+    "label": ""
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r01",
+   "column": "c1",
+   "label": "資産の部 流動資産 現金及び預金 電子記録償権 売掛金 立替金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 無形固定資産 のれん 顧客関連資産 その他 無形固定資産合計 投資その他の資産 投資有価証券 その他 貸倒引当金 投資その他の資産合計 固定資産合計 資産合計",
+   "text": "14,169"
+  },
+  {
+   "row": "r01",
+   "column": "c2",
+   "label": "資産の部 流動資産 現金及び預金 電子記録償権 売掛金 立替金 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 無形固定資産 のれん 顧客関連資産 その他 無形固定資産合計 投資その他の資産 投資有価証券 その他 貸倒引当金 投資その他の資産合計 固定資産合計 資産合計",
+   "text": "13,298"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = interim_consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:label:r02",
+   "status": "fail",
+   "target": "r02",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r03",
+   "status": "fail",
+   "target": "r03",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r06",
+   "status": "fail",
+   "target": "r06",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r07",
+   "status": "fail",
+   "target": "r07",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r08",
+   "status": "fail",
+   "target": "r08",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r09",
+   "status": "fail",
+   "target": "r09",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r10",
+   "status": "fail",
+   "target": "r10",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r11",
+   "status": "fail",
+   "target": "r11",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r12",
+   "status": "fail",
+   "target": "r12",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r13",
+   "status": "fail",
+   "target": "r13",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r14",
+   "status": "fail",
+   "target": "r14",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r15",
+   "status": "fail",
+   "target": "r15",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r16",
+   "status": "fail",
+   "target": "r16",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r17",
+   "status": "fail",
+   "target": "r17",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r18",
+   "status": "fail",
+   "target": "r18",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r20",
+   "status": "fail",
+   "target": "r20",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r21",
+   "status": "fail",
+   "target": "r21",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r22",
+   "status": "fail",
+   "target": "r22",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r23",
+   "status": "fail",
+   "target": "r23",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r24",
+   "status": "fail",
+   "target": "r24",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r25",
+   "status": "fail",
+   "target": "r25",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r26",
+   "status": "fail",
+   "target": "r26",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r27",
+   "status": "fail",
+   "target": "r27",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r28",
+   "status": "fail",
+   "target": "r28",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r29",
+   "status": "fail",
+   "target": "r29",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r30",
+   "status": "fail",
+   "target": "r30",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r31",
+   "status": "fail",
+   "target": "r31",
+   "explain": "a row of numbers without a label"
+  }
+ ]
+}

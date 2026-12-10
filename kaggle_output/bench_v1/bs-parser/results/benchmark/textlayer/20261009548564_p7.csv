@@ -1,0 +1,40 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28,value_2026-08-31
+r01,0,section,,負債の部,負債の部,Liabilities,千円,,
+r02,1,section,r01,負債の部/流動負債,流動負債,Current liabilities,千円,,
+r03,2,item,r02,負債の部/流動負債/買掛金,買掛金,Accounts payable - trade,千円,2419632,2034444
+r04,2,item,r02,負債の部/流動負債/短期借入金,短期借入金,Short-term borrowings,千円,1989313,1956013
+r05,2,item,r02,負債の部/流動負債/1年内償還予定の社債,１年内償還予定の社債,,千円,60000,62000
+r06,2,item,r02,負債の部/流動負債/リース債務,リース債務,Lease liabilities,千円,565094,439298
+r07,2,item,r02,負債の部/流動負債/未払費用,未払費用,,千円,3540975,3192761
+r08,2,item,r02,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,千円,1143397,689725
+r09,2,item,r02,負債の部/流動負債/前受警備料,前受警備料,,千円,752868,790291
+r10,2,item,r02,負債の部/流動負債/預り金,預り金,,千円,6322184,6803973
+r11,2,item,r02,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,千円,1557499,1587047
+r12,2,item,r02,負債の部/流動負債/役員賞与引当金,役員賞与引当金,,千円,84600,33425
+r13,2,item,r02,負債の部/流動負債/その他,その他,Other,千円,3200355,1624739
+r14,2,total,r02,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,千円,21635922,19213722
+r15,1,section,r01,負債の部/固定負債,固定負債,Non-current liabilities,千円,,
+r16,2,item,r15,負債の部/固定負債/社債,社債,,千円,50000,78000
+r17,2,item,r15,負債の部/固定負債/長期借入金,長期借入金,Long-term borrowings,千円,2113635,1775480
+r18,2,item,r15,負債の部/固定負債/リース債務,リース債務,Lease liabilities,千円,653432,619900
+r19,2,item,r15,負債の部/固定負債/繰延税金負債,繰延税金負債,Deferred tax liabilities,千円,1301304,1348454
+r20,2,item,r15,負債の部/固定負債/株式給付引当金,株式給付引当金,,千円,59932,50674
+r21,2,item,r15,負債の部/固定負債/退職給付に係る負債,退職給付に係る負債,Retirement benefit liability,千円,835888,852454
+r22,2,item,r15,負債の部/固定負債/資産除去債務,資産除去債務,Asset retirement obligations,千円,493960,495263
+r23,2,item,r15,負債の部/固定負債/その他,その他,Other,千円,403311,403686
+r24,2,total,r15,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,千円,5911466,5623913
+r25,1,total,r01,負債の部/負債合計,負債合計,Total liabilities,千円,27547389,24837636
+r26,0,section,,純資産の部,純資産の部,Net assets,千円,,
+r27,1,section,r26,純資産の部/株主資本,株主資本,Shareholders' equity,千円,,
+r28,2,item,r27,純資産の部/株主資本/資本金,資本金,Share capital,千円,2924000,2924000
+r29,2,item,r27,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,千円,3014854,2986209
+r30,2,item,r27,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,千円,33200928,33766289
+r31,2,item,r27,純資産の部/株主資本/自己株式,自己株式,Treasury shares,千円,-1925128,-1908068
+r32,2,total,r27,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,千円,37214654,37768431
+r33,1,section,r26,純資産の部/その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,千円,,
+r34,2,item,r33,純資産の部/その他の包括利益累計額/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,千円,2686988,2614072
+r35,2,item,r33,純資産の部/その他の包括利益累計額/退職給付に係る調整累計額,退職給付に係る調整累計額,Remeasurements of defined benefit plans,千円,1426075,1309600
+r36,2,total,r33,純資産の部/その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,千円,4113063,3923673
+r37,1,item,r26,純資産の部/非支配株主持分,非支配株主持分,Non-controlling interests,千円,2861536,2719579
+r38,1,total,r26,純資産の部/純資産合計,純資産合計,Total net assets,千円,44189255,44411684
+r39,0,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,千円,71736644,69249321

@@ -1,0 +1,44 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28,value_2026-08-31
+r01,,section,,資産の部,資産の部,Assets,千円,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,千円,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,千円,4987515,4674487
+r04,,item,r02,資産の部/流動資産/売掛金及び契約資産,売掛金及び契約資産,,千円,2245666,2177383
+r05,,item,r02,資産の部/流動資産/その他,その他,Other,千円,335376,476674
+r06,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-14360,-12975
+r07,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,千円,7554196,7315569
+r08,,section,r01,資産の部/固定資産,固定資産,Non-current assets,千円,,
+r09,,item,r08,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",千円,115937,126803
+r10,,item,r08,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,千円,421490,496170
+r11,,total,r08,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,千円,537427,622974
+r12,,total,r01,資産の部/資産合計,資産合計,Total assets,千円,8091624,7938543
+r13,,section,,負債の部,負債の部,Liabilities,千円,,
+r14,,section,r13,負債の部/流動負債,流動負債,Current liabilities,千円,,
+r15,,item,r14,負債の部/流動負債/買掛金,買掛金,Accounts payable - trade,千円,299492,256706
+r16,,item,r14,負債の部/流動負債/1年内返済予定の長期借入金,1 年内返済予定の長期借入金,Current portion of long-term borrowings,千円,2373812,399996
+r17,,item,r14,負債の部/流動負債/未払金,未払金,Accounts payable - other,千円,459455,388437
+r18,,item,r14,負債の部/流動負債/リース債務,リース債務,Lease liabilities,千円,31801,34109
+r19,,item,r14,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,千円,243264,250322
+r20,,item,r14,負債の部/流動負債/契約負債,契約負債,,千円,1964407,2002787
+r21,,item,r14,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,千円,476527,359297
+r22,,item,r14,負債の部/流動負債/その他,その他,Other,千円,324684,282097
+r23,,total,r14,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,千円,6173444,3973754
+r24,,section,r13,負債の部/固定負債,固定負債,Non-current liabilities,千円,,
+r25,,item,r24,負債の部/固定負債/長期借入金,長期借入金,Long-term borrowings,千円,,1566671
+r26,,item,r24,負債の部/固定負債/リース債務,リース債務,Lease liabilities,千円,45880,30169
+r27,,item,r24,負債の部/固定負債/線延税金負債,線延税金負債,,千円,6049,
+r28,,item,r24,負債の部/固定負債/その他,その他,Other,千円,52834,52936
+r29,,total,r24,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,千円,104764,1649777
+r30,,total,r13,負債の部/負債合計,負債合計,Total liabilities,千円,6278209,5623531
+r31,,section,,純資産の部,純資産の部,Net assets,千円,,
+r32,,section,r31,純資産の部/株主資本,株主資本,Shareholders' equity,千円,,
+r33,,item,r32,純資産の部/株主資本/資本金,資本金,Share capital,千円,484467,486108
+r34,,item,r32,純資産の部/株主資本/資本剩余金,資本剩余金,,千円,9247324,9248776
+r35,,item,r32,純資産の部/株主資本/利益剩余金,利益剩余金,,千円,-11384015,-10894965
+r36,,item,r32,純資産の部/株主資本/自己株式,自己株式,Treasury shares,千円,-278,-278
+r37,,total,r32,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,千円,-1652502,-1160358
+r38,,section,r31,純資産の部/その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,千円,,
+r39,,item,r38,純資産の部/その他の包括利益累計額/為替換算調整期定,為替換算調整期定,,千円,3391679,3399116
+r40,,total,r38,純資産の部/その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,千円,3391679,3399116
+r41,,item,r31,純資産の部/新株予約権,新株予約権,,千円,74238,76254
+r42,,total,r31,純資産の部/純資産合計,純資産合計,Total net assets,千円,1813415,2315012
+r43,,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,千円,8091624,7938543

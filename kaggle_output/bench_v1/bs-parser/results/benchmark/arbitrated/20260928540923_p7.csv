@@ -1,0 +1,16 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-05-31,value_2026-08-31
+r01,,section,,純資産の部,純資産の部,Net assets,千円,,
+r02,,section,r01,純資産の部/株主資本,株主資本,Shareholders' equity,千円,,
+r03,,item,r02,純資産の部/株主資本/資本金,資本金,Share capital,千円,3566800,3566800
+r04,,item,r02,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,千円,3951585,3951585
+r05,,item,r02,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,千円,39804708,39343848
+r06,,item,r02,純資産の部/株主資本/自己株式,自己株式,Treasury shares,千円,-25267,-25267
+r07,,total,r02,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,千円,47297826,46836965
+r08,,section,r01,純資産の部/その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,千円,,
+r09,,item,r08,純資産の部/その他の包括利益累計額/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,千円,449593,478373
+r10,,item,r08,純資産の部/その他の包括利益累計額/繰延ヘッジ損益,繰延ヘッジ損益,,千円,3107079,2956502
+r11,,item,r08,純資産の部/その他の包括利益累計額/為替換算調整勘定,為替換算調整勘定,Foreign currency translation adjustment,千円,-2033188,-2033847
+r12,,item,r08,純資産の部/その他の包括利益累計額/退職給付に係る調整累計額,退職給付に係る調整累計額,Remeasurements of defined benefit plans,千円,266187,251364
+r13,,total,r08,純資産の部/その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,千円,1789672,1652393
+r14,,total,r01,純資産の部/純資産合計,純資産合計,Total net assets,千円,49087498,48489359
+r15,,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,千円,57607737,56277638

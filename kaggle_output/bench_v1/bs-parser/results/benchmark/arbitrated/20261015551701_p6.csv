@@ -1,0 +1,24 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-05-31,value_2026-08-31
+r01,,section,,資産の部,資産の部,Assets,千円,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,千円,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,千円,5054462,4061556
+r04,,item,r02,資産の部/流動資産/受取手形、売掛金及び契約資産,受取手形、売掛金及び契約資産,,千円,2841000,2773604
+r05,,item,r02,資産の部/流動資産/棚卸資産,棚卸資産,,千円,1199594,1682532
+r06,,item,r02,資産の部/流動資産/その他,その他,Other,千円,151888,109768
+r07,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-13384,-18391
+r08,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,千円,9233561,8609070
+r09,,section,r01,資産の部/固定資産,固定資産,Non-current assets,千円,,
+r10,,section,r09,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",千円,,
+r11,,item,r10,資産の部/固定資産/有形固定資産/建物及び構築物(純額),建物及び構築物（純額）,"Buildings and structures, net",千円,481415,464253
+r12,,item,r10,資産の部/固定資産/有形固定資産/土地,土地,Land,千円,1443305,1440794
+r13,,item,r10,資産の部/固定資産/有形固定資産/建設仮勘定,建設仮勘定,Construction in progress,千円,74148,125915
+r14,,item,r10,資産の部/固定資産/有形固定資産/賃貸不動産(純額),賃貸不動産（純額）,,千円,17598138,17839255
+r15,,item,r10,資産の部/固定資産/有形固定資産/その他(純額),その他（純額）,"Other, net",千円,401341,405359
+r16,,total,r10,資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",千円,19998350,20275578
+r17,,item,r09,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,千円,242349,230700
+r18,,section,r09,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,千円,,
+r19,,item,r18,資産の部/固定資産/投資その他の資産/投資その他の資産,投資その他の資産,Investments and other assets,千円,877687,1375994
+r20,,item,r18,資産の部/固定資産/投資その他の資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-72431,-14836
+r21,,total,r18,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,千円,805255,1361157
+r22,,total,r09,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,千円,21045955,21867436
+r23,,total,r01,資産の部/資産合計,資産合計,Total assets,千円,30279517,30476506

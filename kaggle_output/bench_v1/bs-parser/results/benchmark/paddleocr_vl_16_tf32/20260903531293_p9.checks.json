@@ -1,0 +1,452 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -70.95,
+   "truncate": -4.36,
+   "round": -21.91
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 6
+  },
+  "sign": {},
+  "header": {
+   "pass": 2,
+   "fail": 3
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 54,
+  "in_some_check": 26,
+  "ratio": 0.481,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "負債"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "負債"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "流動負債"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "流動負債"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "業務及び借入金"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "業務及び借入金"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "資本"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "資本"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "非流動負債"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "非流動負債"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "資本"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "資本"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "資金"
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": "資金"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "資金"
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": "資金"
+   },
+   {
+    "row": "r19",
+    "column": "c1",
+    "label": "資本"
+   },
+   {
+    "row": "r19",
+    "column": "c2",
+    "label": "資本"
+   },
+   {
+    "row": "r20",
+    "column": "c1",
+    "label": "資金"
+   },
+   {
+    "row": "r20",
+    "column": "c2",
+    "label": "資金"
+   },
+   {
+    "row": "r21",
+    "column": "c1",
+    "label": "資金"
+   },
+   {
+    "row": "r21",
+    "column": "c2",
+    "label": "資金"
+   },
+   {
+    "row": "r22",
+    "column": "c1",
+    "label": "資金"
+   },
+   {
+    "row": "r22",
+    "column": "c2",
+    "label": "資金"
+   },
+   {
+    "row": "r23",
+    "column": "c1",
+    "label": "資金"
+   },
+   {
+    "row": "r23",
+    "column": "c2",
+    "label": "資金"
+   },
+   {
+    "row": "r27",
+    "column": "c1",
+    "label": "負債及び資本合計"
+   },
+   {
+    "row": "r27",
+    "column": "c2",
+    "label": "負債及び資本合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered:r26:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r26",
+   "terms": [
+    "r24",
+    "r25"
+   ],
+   "explain": "資金 = 資金 + 資金",
+   "cells": [
+    [
+     "r26",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ]
+   ],
+   "printed": 645230,
+   "sum": 645229,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r26:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r26",
+   "terms": [
+    "r24",
+    "r25"
+   ],
+   "explain": "資金 = 資金 + 資金",
+   "cells": [
+    [
+     "r26",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ]
+   ],
+   "printed": 687252,
+   "sum": 687251,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r17:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r17",
+   "terms": [
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "資金 = 非流動負債 + 資金 + 資金 + 資金 + 資金 + 資金 + 資金",
+   "cells": [
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ]
+   ],
+   "printed": 638896,
+   "sum": 638893,
+   "gap": 3,
+   "p": 0.4794,
+   "allowed": [
+    0,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r17:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r17",
+   "terms": [
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "資金 = 非流動負債 + 資金 + 資金 + 資金 + 資金 + 資金 + 資金",
+   "cells": [
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ]
+   ],
+   "printed": 678621,
+   "sum": 678618,
+   "gap": 3,
+   "p": 0.4794,
+   "allowed": [
+    0,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r18:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r09",
+    "r17"
+   ],
+   "explain": "資金 = 資金 + 資金",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 1377870,
+   "sum": 1377870,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r18:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r18",
+   "terms": [
+    "r09",
+    "r17"
+   ],
+   "explain": "資金 = 資金 + 資金",
+   "cells": [
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ]
+   ],
+   "printed": 1353860,
+   "sum": 1353860,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "fail",
+   "explain": "periods = ['2026-03-31', None]"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

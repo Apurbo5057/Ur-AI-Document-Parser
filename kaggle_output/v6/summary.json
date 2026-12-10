@@ -1,0 +1,538 @@
+{
+ "runs": {
+  "paddleocr_vl_16": {
+   "seconds_total": 109.0,
+   "seconds_per_page": 36.34,
+   "peak_gpu_mib": 2888,
+   "peak_used_mib": 12976,
+   "used_at_start_mib": 10088,
+   "idle_before_reader_mib": 0,
+   "gpu": "Tesla T4, Tesla T4",
+   "pipeline_version": "v1.6",
+   "setup_seconds_incl_download_and_warmup": 38.4,
+   "device": "gpu:0",
+   "paddle": "3.2.1",
+   "paddleocr": "3.7.0",
+   "paddle_cuda": "12.6",
+   "paddle_max_allocated_mib": 8121
+  },
+  "paddleocr_vl_16_tf32": {
+   "seconds_total": 93.0,
+   "seconds_per_page": 30.99,
+   "peak_gpu_mib": 714,
+   "peak_used_mib": 4584,
+   "used_at_start_mib": 3870,
+   "idle_before_reader_mib": 0,
+   "gpu": "Tesla T4, Tesla T4",
+   "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+   "dtype": "torch.float32",
+   "load_seconds": 19.9,
+   "generations": [
+    {
+     "prompt": "OCR:",
+     "input_tokens": 193,
+     "new_tokens": 41,
+     "max_new_tokens": 512,
+     "seconds": 4.1,
+     "ended_with_eos": true,
+     "image_grid_thw": [
+      [
+       1,
+       10,
+       72
+      ]
+     ]
+    },
+    {
+     "prompt": "Table Recognition:",
+     "input_tokens": 481,
+     "new_tokens": 418,
+     "max_new_tokens": 4096,
+     "seconds": 11.0,
+     "ended_with_eos": true,
+     "image_grid_thw": [
+      [
+       1,
+       36,
+       52
+      ]
+     ]
+    },
+    {
+     "prompt": "OCR:",
+     "input_tokens": 839,
+     "new_tokens": 80,
+     "max_new_tokens": 512,
+     "seconds": 3.5,
+     "ended_with_eos": true,
+     "image_grid_thw": [
+      [
+       1,
+       28,
+       118
+      ]
+     ]
+    },
+    {
+     "prompt": "Table Recognition:",
+     "input_tokens": 1273,
+     "new_tokens": 1223,
+     "max_new_tokens": 4096,
+     "seconds": 33.3,
+     "ended_with_eos": true,
+     "image_grid_thw": [
+      [
+       1,
+       84,
+       60
+      ]
+     ]
+    },
+    {
+     "prompt": "OCR:",
+     "input_tokens": 178,
+     "new_tokens": 137,
+     "max_new_tokens": 512,
+     "seconds": 3.7,
+     "ended_with_eos": true,
+     "image_grid_thw": [
+      [
+       1,
+       10,
+       66
+      ]
+     ]
+    },
+    {
+     "prompt": "Table Recognition:",
+     "input_tokens": 1069,
+     "new_tokens": 1392,
+     "max_new_tokens": 4096,
+     "seconds": 37.1,
+     "ended_with_eos": true,
+     "image_grid_thw": [
+      [
+       1,
+       64,
+       66
+      ]
+     ]
+    }
+   ],
+   "min_pixels": 112896,
+   "max_pixels": 1003520,
+   "max_seconds_per_call": 900,
+   "checkpoint_generation_use_cache": false,
+   "torch_max_allocated_mib": 3819,
+   "torch": "2.11.0+cu128",
+   "transformers": "5.16.1"
+  }
+ },
+ "readers": {
+  "paddleocr_vl_16": {
+   "boj_meiji_assets": {
+    "source_file": "vlm_out/paddleocr_vl_16/boj_meiji_assets.md",
+    "structure_from": "labels",
+    "verifier": {
+     "verdict": "flagged",
+     "arithmetic": {
+      "pass": 12
+     },
+     "rounding": "exact",
+     "coverage": 0.815,
+     "suspects": []
+    },
+    "page_exact_match": false,
+    "cell_accuracy": 1.0,
+    "label_accuracy": 0.9375,
+    "parent_accuracy": 0.375,
+    "header": {
+     "unit": true,
+     "statement": true,
+     "periods": true
+    },
+    "rows": {
+     "gold": 16,
+     "pred": 16,
+     "aligned": 16
+    },
+    "cells": {
+     "gold": 60,
+     "correct": 60,
+     "extra_in_pred": 0
+    },
+    "cell_errors": [],
+    "silent_error": false,
+    "teds_vs_gold": 0.9951
+   },
+   "p1": {
+    "source_file": "vlm_out/paddleocr_vl_16/p1.md",
+    "structure_from": "labels",
+    "verifier": {
+     "verdict": "verified",
+     "arithmetic": {
+      "pass": 20
+     },
+     "rounding": "truncate",
+     "coverage": 1.0,
+     "suspects": []
+    },
+    "page_exact_match": true,
+    "cell_accuracy": 1.0,
+    "label_accuracy": 1.0,
+    "parent_accuracy": 1.0,
+    "header": {
+     "unit": true,
+     "statement": true,
+     "periods": true
+    },
+    "rows": {
+     "gold": 43,
+     "pred": 43,
+     "aligned": 43
+    },
+    "cells": {
+     "gold": 74,
+     "correct": 74,
+     "extra_in_pred": 0
+    },
+    "cell_errors": [],
+    "silent_error": false,
+    "teds_vs_gold": 0.9887,
+    "arbitration_with_textlayer": {
+     "agreed_cells": 74,
+     "decisions": {},
+     "final_verdict": "verified",
+     "needs_human": 0,
+     "merged_page_exact_match": true,
+     "merged_cell_accuracy": 1.0
+    }
+   },
+   "segment_profit": {
+    "source_file": "vlm_out/paddleocr_vl_16/segment_profit.md",
+    "structure_from": "labels",
+    "verifier": {
+     "verdict": "flagged",
+     "arithmetic": {
+      "pass": 35,
+      "skip": 2
+     },
+     "rounding": "truncate",
+     "coverage": 0.802,
+     "suspects": []
+    },
+    "page_exact_match": false,
+    "cell_accuracy": 0.9778,
+    "label_accuracy": 0.9,
+    "parent_accuracy": 0.6,
+    "header": {
+     "unit": true,
+     "statement": true,
+     "periods": true,
+     "period": true
+    },
+    "rows": {
+     "gold": 10,
+     "pred": 10,
+     "aligned": 10
+    },
+    "cells": {
+     "gold": 90,
+     "correct": 88,
+     "extra_in_pred": 0
+    },
+    "cell_errors": [
+     {
+      "label": "非金利収支",
+      "path": "連結業務粗利益/単体/非金利収支",
+      "column": "c9",
+      "gold": "△64,429",
+      "pred": null
+     },
+     {
+      "label": "子会社等",
+      "path": "連結業務粗利益/子会社等",
+      "column": "c9",
+      "gold": "262,734",
+      "pred": null
+     }
+    ],
+    "silent_error": false,
+    "teds_vs_gold": 0.9754
+   }
+  },
+  "paddleocr_vl_16_tf32": {
+   "boj_meiji_assets": {
+    "source_file": "vlm_out/paddleocr_vl_16_tf32/boj_meiji_assets.md",
+    "structure_from": "labels",
+    "verifier": {
+     "verdict": "flagged",
+     "arithmetic": {
+      "pass": 12
+     },
+     "rounding": "exact",
+     "coverage": 0.815,
+     "suspects": []
+    },
+    "page_exact_match": false,
+    "cell_accuracy": 1.0,
+    "label_accuracy": 0.875,
+    "parent_accuracy": 0.375,
+    "header": {
+     "unit": true,
+     "statement": true,
+     "periods": true
+    },
+    "rows": {
+     "gold": 16,
+     "pred": 16,
+     "aligned": 16
+    },
+    "cells": {
+     "gold": 60,
+     "correct": 60,
+     "extra_in_pred": 0
+    },
+    "cell_errors": [],
+    "silent_error": false,
+    "teds_vs_gold": 0.9945
+   },
+   "p1": {
+    "source_file": "vlm_out/paddleocr_vl_16_tf32/p1.md",
+    "structure_from": "labels",
+    "verifier": {
+     "verdict": "flagged",
+     "arithmetic": {
+      "pass": 3,
+      "fail": 10,
+      "skip": 1
+     },
+     "rounding": "truncate",
+     "coverage": 0.92,
+     "suspects": [
+      "土地 [c1] 2, 121, 360",
+      "土地 [c2] 1, 880, 082",
+      "リース資産 [c1] △1, 923, 585",
+      "リース資産 [c2] △1, 640, 253",
+      "減価償却票計額 [c1] 197, 775",
+      "減価償却票計額 [c2] 239, 828",
+      "建物及び構築物（純額） [c1] 4, 024, 922",
+      "建物及び構築物（純額） [c2] 2, 250, 799",
+      "機械装置及び運搬具 [c1] △3, 634, 165",
+      "機械装置及び運搬具 [c2] △1, 914, 091"
+     ]
+    },
+    "page_exact_match": false,
+    "cell_accuracy": 0.2838,
+    "label_accuracy": 0.5116,
+    "parent_accuracy": 0.3488,
+    "header": {
+     "unit": true,
+     "statement": true,
+     "periods": true
+    },
+    "rows": {
+     "gold": 43,
+     "pred": 31,
+     "aligned": 26
+    },
+    "cells": {
+     "gold": 74,
+     "correct": 21,
+     "extra_in_pred": 6
+    },
+    "cell_errors": [
+     {
+      "label": "現金及び預金",
+      "path": "資産の部/流動資産/現金及び預金",
+      "column": "c1",
+      "gold": "2,002,429",
+      "pred": null
+     },
+     {
+      "label": "現金及び預金",
+      "path": "資産の部/流動資産/現金及び預金",
+      "column": "c2",
+      "gold": "608,281",
+      "pred": null
+     },
+     {
+      "label": "受取手形",
+      "path": "資産の部/流動資産/受取手形",
+      "column": "c1",
+      "gold": "20,659",
+      "pred": null
+     },
+     {
+      "label": "受取手形",
+      "path": "資産の部/流動資産/受取手形",
+      "column": "c2",
+      "gold": "26,333",
+      "pred": null
+     },
+     {
+      "label": "売掛金",
+      "path": "資産の部/流動資産/売掛金",
+      "column": "c1",
+      "gold": "2,019,476",
+      "pred": null
+     },
+     {
+      "label": "売掛金",
+      "path": "資産の部/流動資産/売掛金",
+      "column": "c2",
+      "gold": "884,339",
+      "pred": null
+     },
+     {
+      "label": "電子記録債権",
+      "path": "資産の部/流動資産/電子記録債権",
+      "column": "c1",
+      "gold": "564,667",
+      "pred": null
+     },
+     {
+      "label": "電子記録債権",
+      "path": "資産の部/流動資産/電子記録債権",
+      "column": "c2",
+      "gold": "370,468",
+      "pred": null
+     },
+     {
+      "label": "商品及び製品",
+      "path": "資産の部/流動資産/商品及び製品",
+      "column": "c1",
+      "gold": "589,488",
+      "pred": null
+     },
+     {
+      "label": "商品及び製品",
+      "path": "資産の部/流動資産/商品及び製品",
+      "column": "c2",
+      "gold": "1,019,663",
+      "pred": null
+     },
+     {
+      "label": "仕掛品",
+      "path": "資産の部/流動資産/仕掛品",
+      "column": "c1",
+      "gold": "186,748",
+      "pred": null
+     },
+     {
+      "label": "仕掛品",
+      "path": "資産の部/流動資産/仕掛品",
+      "column": "c2",
+      "gold": "55,344",
+      "pred": null
+     },
+     {
+      "label": "原材料及び貯蔵品",
+      "path": "資産の部/流動資産/原材料及び貯蔵品",
+      "column": "c1",
+      "gold": "370,403",
+      "pred": null
+     },
+     {
+      "label": "原材料及び貯蔵品",
+      "path": "資産の部/流動資産/原材料及び貯蔵品",
+      "column": "c2",
+      "gold": "136,082",
+      "pred": null
+     },
+     {
+      "label": "短期貸付金",
+      "path": "資産の部/流動資産/短期貸付金",
+      "column": "c1",
+      "gold": "7,530",
+      "pred": null
+     },
+     {
+      "label": "短期貸付金",
+      "path": "資産の部/流動資産/短期貸付金",
+      "column": "c2",
+      "gold": "30,000",
+      "pred": null
+     },
+     {
+      "label": "その他",
+      "path": "資産の部/流動資産/その他",
+      "column": "c1",
+      "gold": "105,260",
+      "pred": null
+     },
+     {
+      "label": "その他",
+      "path": "資産の部/流動資産/その他",
+      "column": "c2",
+      "gold": "246,895",
+      "pred": null
+     },
+     {
+      "label": "貸倒引当金",
+      "path": "資産の部/流動資産/貸倒引当金",
+      "column": "c1",
+      "gold": "△2,979",
+      "pred": null
+     },
+     {
+      "label": "貸倒引当金",
+      "path": "資産の部/流動資産/貸倒引当金",
+      "column": "c2",
+      "gold": "△0",
+      "pred": null
+     }
+    ],
+    "silent_error": false,
+    "teds_vs_gold": 0.583,
+    "arbitration_with_textlayer": {
+     "agreed_cells": 21,
+     "decisions": {
+      "unresolved": 26,
+      "take_b": 1
+     },
+     "final_verdict": "flagged",
+     "needs_human": 26,
+     "merged_page_exact_match": false,
+     "merged_cell_accuracy": 0.2973
+    }
+   },
+   "segment_profit": {
+    "source_file": "vlm_out/paddleocr_vl_16_tf32/segment_profit.md",
+    "structure_from": "labels",
+    "verifier": {
+     "verdict": "checks_pass_hierarchy_unknown",
+     "arithmetic": {
+      "pass": 47
+     },
+     "rounding": "truncate",
+     "coverage": 1.0,
+     "suspects": []
+    },
+    "page_exact_match": false,
+    "cell_accuracy": 1.0,
+    "label_accuracy": 1.0,
+    "parent_accuracy": 0.6,
+    "header": {
+     "unit": true,
+     "statement": true,
+     "periods": true,
+     "period": true
+    },
+    "rows": {
+     "gold": 10,
+     "pred": 10,
+     "aligned": 10
+    },
+    "cells": {
+     "gold": 90,
+     "correct": 90,
+     "extra_in_pred": 0
+    },
+    "cell_errors": [],
+    "silent_error": false,
+    "teds_vs_gold": 0.9864
+   }
+  }
+ }
+}

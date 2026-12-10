@@ -1,0 +1,82 @@
+{
+ "digit_confusion": {
+  "trials": 899,
+  "caught": 1.0,
+  "caught_naive_tolerance": 0.9944,
+  "localized": 1.0,
+  "median_suspects": 2,
+  "mean_teds": 0.99929,
+  "missed_examples": []
+ },
+ "digit_confusion_last_digit": {
+  "trials": 201,
+  "caught": 0.7811,
+  "caught_naive_tolerance": 0.4527,
+  "localized": 0.9299,
+  "median_suspects": 2,
+  "mean_teds": 0.9992,
+  "missed_examples": [
+   "現金及び預金 [c1] 2,002,429 -> 2,002,428",
+   "現金及び預金 [c1] 2,002,429 -> 2,002,424",
+   "現金及び預金 [c2] 608,281 -> 608,284"
+  ]
+ },
+ "digit_dropped": {
+  "trials": 373,
+  "caught": 1.0,
+  "caught_naive_tolerance": 1.0,
+  "localized": 1.0,
+  "median_suspects": 2,
+  "mean_teds": 0.99823,
+  "missed_examples": []
+ },
+ "transposition": {
+  "trials": 291,
+  "caught": 1.0,
+  "caught_naive_tolerance": 0.9966,
+  "localized": 1.0,
+  "median_suspects": 2,
+  "mean_teds": 0.99846,
+  "missed_examples": []
+ },
+ "columns_swapped": {
+  "trials": 34,
+  "caught": 1.0,
+  "caught_naive_tolerance": 1.0,
+  "localized": 1.0,
+  "median_suspects": 10.0,
+  "mean_teds": 0.99171,
+  "missed_examples": []
+ },
+ "sign_dropped": {
+  "trials": 9,
+  "caught": 1.0,
+  "caught_naive_tolerance": 1.0,
+  "localized": 1.0,
+  "median_suspects": 1,
+  "mean_teds": 0.99933,
+  "missed_examples": []
+ },
+ "rows_swapped": {
+  "trials": 40,
+  "caught": 0.4,
+  "caught_naive_tolerance": 0.4,
+  "localized": 0.0,
+  "median_suspects": 3.0,
+  "mean_teds": 0.99168,
+  "missed_examples": [
+   "現金及び預金 [c1] 2,002,429 -> 20,659",
+   "現金及び預金 [c2] 608,281 -> 26,333",
+   "受取手形 [c1] 20,659 -> 2,019,476"
+  ]
+ },
+ "real_screenshot_misread": {
+  "trials": 4,
+  "caught": 1.0,
+  "caught_naive_tolerance": 0.75,
+  "localized": 1.0,
+  "median_suspects": 2.0,
+  "mean_teds": 0.99924,
+  "missed_examples": []
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "file": "20261015551081",
+  "xbrl_file": "1200000-snbs16-tse-snedjpfr-50250-2026-08-31-01-2026-10-15-ixbrl.htm",
+  "reader": "filer inline XBRL",
+  "pdf_page": 6
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": "（１）中間貸借対照表",
+  "statement": "interim_balance_sheet",
+  "unit_raw": "千円",
+  "unit_scale": 1000,
+  "currency": "JPY"
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "context": "Prior1YearInstant_NonConsolidatedMember",
+   "period_end": "2026-02-28",
+   "header_raw": "前事業年度 (2026年２月28日) 前事業年度 (2026年２月28日)",
+   "role": null
+  },
+  {
+   "id": "c2",
+   "context": "InterimInstant_NonConsolidatedMember",
+   "period_end": "2026-08-31",
+   "header_raw": "当中間会計期間 (2026年８月31日) 当中間会計期間 (2026年８月31日)",
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "資産の部",
+   "cells": {},
+   "level": 0,
+   "id": "r01",
+   "parent": null,
+   "kind": "section",
+   "path": "資産の部",
+   "label_en": "Assets"
+  },
+  {
+   "label": "流動資産",
+   "cells": {},
+   "level": 1,
+   "id": "r02",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産の部/流動資産",
+   "label_en": "Current assets"
+  },
+  {
+   "label": "現金及び預金",
+   "cells": {
+    "c1": {
+     "text": "855,904",
+     "value": 855904,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "951,957",
+     "value": 951957,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r03",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/現金及び預金",
+   "label_en": "Cash and deposits"
+  },
+  {
+   "label": "売掛金及び契約資産",
+   "cells": {
+    "c1": {
+     "text": "247,213",
+     "value": 247213,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "267,685",
+     "value": 267685,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r04",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/売掛金及び契約資産",
+   "label_en": null
+  },
+  {
+   "label": "貯蔵品",
+   "cells": {
+    "c1": {
+     "text": "152",
+     "value": 152,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,934",
+     "value": 1934,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r05",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/貯蔵品",
+   "label_en": null
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "33,817",
+     "value": 33817,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "27,057",
+     "value": 27057,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r06",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "貸倒引当金",
+   "cells": {
+    "c1": {
+     "text": "△6",
+     "value": -6,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△8",
+     "value": -8,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "level": 2,
+   "id": "r07",
+   "parent": "r02",
+   "kind": "item",
+   "path": "資産の部/流動資産/貸倒引当金",
+   "label_en": "Allowance for doubtful accounts"
+  },
+  {
+   "label": "流動資産合計",
+   "cells": {
+    "c1": {
+     "text": "1,137,081",
+     "value": 1137081,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,248,626",
+     "value": 1248626,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r08",
+   "parent": "r02",
+   "kind": "total",
+   "total_of": "r02",
+   "path": "資産の部/流動資産/流動資産合計",
+   "label_en": "Total current assets"
+  },
+  {
+   "label": "固定資産",
+   "cells": {},
+   "level": 1,
+   "id": "r09",
+   "parent": "r01",
+   "kind": "section",
+   "path": "資産の部/固定資産",
+   "label_en": "Non-current assets"
+  },
+  {
+   "label": "有形固定資産",
+   "cells": {
+    "c1": {
+     "text": "27,662",
+     "value": 27662,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "24,207",
+     "value": 24207,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r10",
+   "parent": "r09",
+   "kind": "item",
+   "path": "資産の部/固定資産/有形固定資産",
+   "label_en": "Property, plant and equipment"
+  },
+  {
+   "label": "無形固定資産",
+   "cells": {},
+   "level": 2,
+   "id": "r11",
+   "parent": "r09",
+   "kind": "section",
+   "path": "資産の部/固定資産/無形固定資産",
+   "label_en": "Intangible assets"
+  },
+  {
+   "label": "ソフトウエア",
+   "cells": {
+    "c1": {
+     "text": "27,304",
+     "value": 27304,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "12,719",
+     "value": 12719,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r12",
+   "parent": "r11",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/ソフトウエア",
+   "label_en": "Software"
+  },
+  {
+   "label": "その他",
+   "cells": {
+    "c1": {
+     "text": "1,172",
+     "value": 1172,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,172",
+     "value": 1172,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r13",
+   "parent": "r11",
+   "kind": "item",
+   "path": "資産の部/固定資産/無形固定資産/その他",
+   "label_en": "Other"
+  },
+  {
+   "label": "無形固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "28,476",
+     "value": 28476,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "13,891",
+     "value": 13891,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 3,
+   "id": "r14",
+   "parent": "r11",
+   "kind": "total",
+   "total_of": "r11",
+   "path": "資産の部/固定資産/無形固定資産/無形固定資産合計",
+   "label_en": "Total intangible assets"
+  },
+  {
+   "label": "投資その他の資産",
+   "cells": {
+    "c1": {
+     "text": "164,745",
+     "value": 164745,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "140,737",
+     "value": 140737,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r15",
+   "parent": "r09",
+   "kind": "item",
+   "path": "資産の部/固定資産/投資その他の資産",
+   "label_en": "Investments and other assets"
+  },
+  {
+   "label": "固定資産合計",
+   "cells": {
+    "c1": {
+     "text": "220,884",
+     "value": 220884,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "178,836",
+     "value": 178836,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r16",
+   "parent": "r09",
+   "kind": "total",
+   "total_of": "r09",
+   "path": "資産の部/固定資産/固定資産合計",
+   "label_en": "Total non-current assets"
+  },
+  {
+   "label": "資産合計",
+   "cells": {
+    "c1": {
+     "text": "1,357,966",
+     "value": 1357966,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,427,462",
+     "value": 1427462,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r17",
+   "parent": "r01",
+   "kind": "total",
+   "total_of": "r01",
+   "path": "資産の部/資産合計",
+   "label_en": "Total assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "indentation",
+ "provenance": {
+  "status": "answer key for TDnet document 20261015551081, PDF page 6",
+  "method": "values, signs and columns from the filer's inline XBRL (benchmark/xbrl_key.py); the PDF text only locates the page that prints each row",
+  "independence": "made by no reader and by no model"
+ }
+}

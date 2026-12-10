@@ -1,0 +1,286 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "file": "20261002545339",
+  "xbrl_file": "0500000-qnbs02-tse-qnedjpfr-98720-2026-08-20-01-2026-10-02-ixbrl.htm",
+  "reader": "filer inline XBRL",
+  "pdf_page": 6
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": "百万円",
+  "unit_scale": 1000000,
+  "currency": "JPY"
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "context": "Prior1YearInstant_NonConsolidatedMember",
+   "period_end": "2025-11-20",
+   "header_raw": "前事業年度 (2025年11月20日) 前事業年度 (2025年11月20日)",
+   "role": null
+  },
+  {
+   "id": "c2",
+   "context": "CurrentQuarterInstant_NonConsolidatedMember",
+   "period_end": "2026-08-20",
+   "header_raw": "当第３四半期会計期間 (2026年８月20日) 当第３四半期会計期間 (2026年８月20日)",
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "純資産の部",
+   "cells": {},
+   "level": 0,
+   "id": "r01",
+   "parent": null,
+   "kind": "section",
+   "path": "純資産の部",
+   "label_en": "Net assets"
+  },
+  {
+   "label": "株主資本",
+   "cells": {},
+   "level": 1,
+   "id": "r02",
+   "parent": "r01",
+   "kind": "section",
+   "path": "純資産の部/株主資本",
+   "label_en": "Shareholders' equity"
+  },
+  {
+   "label": "資本金",
+   "cells": {
+    "c1": {
+     "text": "2,220",
+     "value": 2220,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,220",
+     "value": 2220,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r03",
+   "parent": "r02",
+   "kind": "item",
+   "path": "純資産の部/株主資本/資本金",
+   "label_en": "Share capital"
+  },
+  {
+   "label": "資本剰余金",
+   "cells": {
+    "c1": {
+     "text": "2,853",
+     "value": 2853,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "2,855",
+     "value": 2855,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r04",
+   "parent": "r02",
+   "kind": "item",
+   "path": "純資産の部/株主資本/資本剰余金",
+   "label_en": "Capital surplus"
+  },
+  {
+   "label": "利益剰余金",
+   "cells": {
+    "c1": {
+     "text": "9,062",
+     "value": 9062,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "9,214",
+     "value": 9214,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r05",
+   "parent": "r02",
+   "kind": "item",
+   "path": "純資産の部/株主資本/利益剰余金",
+   "label_en": "Retained earnings"
+  },
+  {
+   "label": "自己株式",
+   "cells": {
+    "c1": {
+     "text": "△205",
+     "value": -205,
+     "nil": false,
+     "negative": true
+    },
+    "c2": {
+     "text": "△204",
+     "value": -204,
+     "nil": false,
+     "negative": true
+    }
+   },
+   "level": 2,
+   "id": "r06",
+   "parent": "r02",
+   "kind": "item",
+   "path": "純資産の部/株主資本/自己株式",
+   "label_en": "Treasury shares"
+  },
+  {
+   "label": "株主資本合計",
+   "cells": {
+    "c1": {
+     "text": "13,931",
+     "value": 13931,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "14,085",
+     "value": 14085,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r07",
+   "parent": "r02",
+   "kind": "total",
+   "total_of": "r02",
+   "path": "純資産の部/株主資本/株主資本合計",
+   "label_en": "Total shareholders' equity"
+  },
+  {
+   "label": "評価・換算差額等",
+   "cells": {},
+   "level": 1,
+   "id": "r08",
+   "parent": "r01",
+   "kind": "section",
+   "path": "純資産の部/評価・換算差額等",
+   "label_en": null
+  },
+  {
+   "label": "その他有価証券評価差額金",
+   "cells": {
+    "c1": {
+     "text": "127",
+     "value": 127,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "152",
+     "value": 152,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r09",
+   "parent": "r08",
+   "kind": "item",
+   "path": "純資産の部/評価・換算差額等/その他有価証券評価差額金",
+   "label_en": "Valuation difference on available-for-sale securities"
+  },
+  {
+   "label": "評価・換算差額等合計",
+   "cells": {
+    "c1": {
+     "text": "127",
+     "value": 127,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "152",
+     "value": 152,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 2,
+   "id": "r10",
+   "parent": "r08",
+   "kind": "total",
+   "total_of": "r08",
+   "path": "純資産の部/評価・換算差額等/評価・換算差額等合計",
+   "label_en": null
+  },
+  {
+   "label": "純資産合計",
+   "cells": {
+    "c1": {
+     "text": "14,058",
+     "value": 14058,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "14,237",
+     "value": 14237,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 1,
+   "id": "r11",
+   "parent": "r01",
+   "kind": "total",
+   "total_of": "r01",
+   "path": "純資産の部/純資産合計",
+   "label_en": "Total net assets"
+  },
+  {
+   "label": "負債純資産合計",
+   "cells": {
+    "c1": {
+     "text": "27,849",
+     "value": 27849,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "26,397",
+     "value": 26397,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "level": 0,
+   "id": "r12",
+   "parent": null,
+   "kind": "grand_total",
+   "sum_of": [
+    "r11"
+   ],
+   "path": "負債純資産合計",
+   "label_en": "Total liabilities and net assets"
+  }
+ ],
+ "warnings": [],
+ "structure_from": "indentation",
+ "provenance": {
+  "status": "answer key for TDnet document 20261002545339, PDF page 6",
+  "method": "values, signs and columns from the filer's inline XBRL (benchmark/xbrl_key.py); the PDF text only locates the page that prints each row",
+  "independence": "made by no reader and by no model"
+ }
+}

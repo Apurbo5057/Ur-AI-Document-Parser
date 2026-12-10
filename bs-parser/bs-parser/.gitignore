@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+out/
+vlm_in/
+vlm_out/
+results.zip
+.pytest_cache/
+docs/architecture/*.aux
+docs/architecture/*.log
+docs/report/*.aux
+docs/report/*.log
+docs/report/*.out

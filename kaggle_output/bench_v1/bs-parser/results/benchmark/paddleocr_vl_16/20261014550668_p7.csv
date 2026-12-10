@@ -1,0 +1,34 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-08-31,value_2026-08-31
+r01,,section,,資産の部,資産の部,Assets,千円,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,千円,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,千円,2912067,2951352
+r04,,item,r02,資産の部/流動資産/売掛金及び契約資産,売掛金及び契約資産,,千円,2015202,2196518
+r05,,item,r02,資産の部/流動資産/その他,その他,Other,千円,118983,175402
+r06,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-23054,-23054
+r07,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,千円,5023198,5300218
+r08,,section,r01,資産の部/固定資産,固定資産,Non-current assets,千円,,
+r09,,section,r08,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",千円,,
+r10,,item,r09,資産の部/固定資産/有形固定資産/建物,建物,,千円,213940,213940
+r11,,adjustment,r10,資産の部/固定資産/有形固定資産/建物/減価償却累計額,減価償却累計額,Accumulated depreciation,千円,-45420,-59187
+r12,,net,r10,資産の部/固定資産/有形固定資産/建物/建物(純額),建物（純額）,,千円,168519,154752
+r13,,item,r09,資産の部/固定資産/有形固定資産/工具、器具及び備品,工具、器具及び備品,"Tools, furniture and fixtures",千円,318663,375930
+r14,,adjustment,r13,資産の部/固定資産/有形固定資産/工具、器具及び備品/減価償却累計額,減価償却累計額,Accumulated depreciation,千円,-170412,-264485
+r15,,net,r13,資産の部/固定資産/有形固定資産/工具、器具及び備品/工具、器具及び備品(純額),工具、器具及び備品（純額）,"Tools, furniture and fixtures, net",千円,148251,111445
+r16,,item,r09,資産の部/固定資産/有形固定資産/土地,土地,Land,千円,1333,1333
+r17,,item,r09,資産の部/固定資産/有形固定資産/その他,その他,Other,千円,127,
+r18,,adjustment,r17,資産の部/固定資産/有形固定資産/その他/減価償却累計額,減価償却累計額,Accumulated depreciation,千円,-39,
+r19,,net,r17,資産の部/固定資産/有形固定資産/その他/その他(純額),その他（純額）,"Other, net",千円,87,
+r20,,total,r09,資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",千円,318192,267530
+r21,,section,r08,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,千円,,
+r22,,item,r21,資産の部/固定資産/無形固定資産/ソフトウェア,ソフトウェア,Software,千円,58262,136639
+r23,,item,r21,資産の部/固定資産/無形固定資産/のれん,のれん,Goodwill,千円,723066,644896
+r24,,item,r21,資産の部/固定資産/無形固定資産/その他,その他,Other,千円,156052,149502
+r25,,total,r21,資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,千円,937381,931038
+r26,,section,r08,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,千円,,
+r27,,item,r26,資産の部/固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,千円,50248,20802
+r28,,item,r26,資産の部/固定資産/投資その他の資産/繰延税金資産,繰延税金資産,Deferred tax assets,千円,195591,156447
+r29,,item,r26,資産の部/固定資産/投資その他の資産/その他,その他,Other,千円,255553,316752
+r30,,item,r26,資産の部/固定資産/投資その他の資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-17223,-18313
+r31,,total,r26,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,千円,484169,475689
+r32,,total,r08,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,千円,1739743,1674258
+r33,,total,r01,資産の部/資産合計,資産合計,Total assets,千円,6762941,6974476

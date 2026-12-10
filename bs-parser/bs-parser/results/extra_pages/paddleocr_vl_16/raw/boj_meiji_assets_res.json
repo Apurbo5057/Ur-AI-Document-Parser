@@ -1,0 +1,95 @@
+{
+    "input_path": "vlm_in/boj_meiji_assets.png",
+    "page_index": null,
+    "page_count": null,
+    "width": 734,
+    "height": 506,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "use_seal_recognition": false,
+        "use_ocr_for_image_block": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ],
+        "return_layout_polygon_points": true
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td>年 月 末</td><td>明治\\n15年12月</td><td>16年12月</td><td>17年12月</td><td>18年12月</td></tr><tr><td>(資 座)</td><td></td><td></td><td></td><td></td></tr><tr><td>1. 地 金</td><td>—</td><td>—</td><td>—</td><td>35</td></tr><tr><td>金 地 金</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2. 現 金</td><td>① 715</td><td>2,265</td><td>3,279</td><td>9,041</td></tr><tr><td>3. 国庫金・官金</td><td>—</td><td>3,997</td><td>—</td><td>11,404</td></tr><tr><td>(1)国 庫 貸 付 金</td><td>—</td><td>② 3,997</td><td>—</td><td>⑥ 11,404</td></tr><tr><td>(2)地金銀正貨買上基預け金</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>(3)朝鮮政府貸渡金</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>(4)寄 託 預 け 金</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4. 政 府 貸 出</td><td>—</td><td>1,020</td><td>—</td><td>1,000</td></tr><tr><td>(1)政 府 貸 付 金</td><td>—</td><td>③ 1,000</td><td>—</td><td>⑦ 1,000</td></tr><tr><td>(2)政 府 法 定 貸 上 金</td><td>—</td><td>④ 20</td><td>—</td><td>—</td></tr><tr><td>5. 民 間 貸 出</td><td>477</td><td>1,248</td><td>3,404</td><td>3,933</td></tr><tr><td>(1)定 期 貸</td><td>477</td><td>692</td><td>1,021</td><td>2,586</td></tr><tr><td>(2)当 座 貸</td><td>—</td><td>—</td><td>③ 392</td><td>32</td></tr><tr><td>(3)割 引 手 形</td><td>—</td><td>556</td><td>1,991</td><td>1,315</td></tr></table>",
+            "block_bbox": [
+                8,
+                3,
+                734,
+                503
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0,
+            "block_polygon_points": [
+                [
+                    8.0,
+                    3.0
+                ],
+                [
+                    735.0,
+                    3.0
+                ],
+                [
+                    735.0,
+                    503.0
+                ],
+                [
+                    8.0,
+                    503.0
+                ]
+            ]
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9592808485031128,
+                "coordinate": [
+                    8,
+                    3,
+                    734,
+                    503
+                ],
+                "order": null,
+                "polygon_points": [
+                    [
+                        8.0,
+                        3.0
+                    ],
+                    [
+                        735.0,
+                        3.0
+                    ],
+                    [
+                        735.0,
+                        503.0
+                    ],
+                    [
+                        8.0,
+                        503.0
+                    ]
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,397 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2
+  },
+  "sign": {
+   "pass": 16
+  },
+  "header": {
+   "pass": 2,
+   "fail": 2
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 36,
+  "in_some_check": 14,
+  "ratio": 0.389,
+  "uncovered": [
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "非流動資産 有形固定資産"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "非流動資産 有形固定資産"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "使用権資産"
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": "使用権資産"
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": "のれん"
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": "のれん"
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": "無形資産"
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": "無形資産"
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": "投資不動産"
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": "投資不動産"
+   },
+   {
+    "row": "r14",
+    "column": "c1",
+    "label": "持分法で会計処理されている投資"
+   },
+   {
+    "row": "r14",
+    "column": "c2",
+    "label": "持分法で会計処理されている投資"
+   },
+   {
+    "row": "r15",
+    "column": "c1",
+    "label": "その他の金融資産"
+   },
+   {
+    "row": "r15",
+    "column": "c2",
+    "label": "その他の金融資産"
+   },
+   {
+    "row": "r16",
+    "column": "c1",
+    "label": "線延税金資産"
+   },
+   {
+    "row": "r16",
+    "column": "c2",
+    "label": "線延税金資産"
+   },
+   {
+    "row": "r17",
+    "column": "c1",
+    "label": "その他の非流動資産"
+   },
+   {
+    "row": "r17",
+    "column": "c2",
+    "label": "その他の非流動資産"
+   },
+   {
+    "row": "r18",
+    "column": "c1",
+    "label": "非流動資産合計"
+   },
+   {
+    "row": "r18",
+    "column": "c2",
+    "label": "非流動資産合計"
+   },
+   {
+    "row": "r19",
+    "column": "c1",
+    "label": "資産合計"
+   },
+   {
+    "row": "r19",
+    "column": "c2",
+    "label": "資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sum:r08:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r08",
+   "terms": [
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07"
+   ],
+   "explain": "流動資産合計 = sum of 資産 lines",
+   "cells": [
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r02",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ]
+   ],
+   "printed": 1036540,
+   "sum": 1036538,
+   "gap": 2,
+   "p": 0.4194,
+   "allowed": [
+    -3,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r08:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r08",
+   "terms": [
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06",
+    "r07"
+   ],
+   "explain": "流動資産合計 = sum of 資産 lines",
+   "cells": [
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ]
+   ],
+   "printed": 958056,
+   "sum": 958053,
+   "gap": 3,
+   "p": 0.4194,
+   "allowed": [
+    -3,
+    5
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r02:c1",
+   "type": "sign",
+   "target": "r02",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r02:c2",
+   "type": "sign",
+   "target": "r02",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r03:c1",
+   "type": "sign",
+   "target": "r03",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r03:c2",
+   "type": "sign",
+   "target": "r03",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c1",
+   "type": "sign",
+   "target": "r04",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c2",
+   "type": "sign",
+   "target": "r04",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c1",
+   "type": "sign",
+   "target": "r05",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c2",
+   "type": "sign",
+   "target": "r05",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c1",
+   "type": "sign",
+   "target": "r06",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r06:c2",
+   "type": "sign",
+   "target": "r06",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c1",
+   "type": "sign",
+   "target": "r07",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c2",
+   "type": "sign",
+   "target": "r07",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c1",
+   "type": "sign",
+   "target": "r08",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r08:c2",
+   "type": "sign",
+   "target": "r08",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r19:c1",
+   "type": "sign",
+   "target": "r19",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r19:c2",
+   "type": "sign",
+   "target": "r19",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_statement_of_financial_position"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "fail",
+   "explain": "periods = [None, None]"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  }
+ ]
+}

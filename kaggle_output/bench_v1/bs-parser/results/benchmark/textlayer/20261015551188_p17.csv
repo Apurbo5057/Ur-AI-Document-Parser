@@ -1,0 +1,52 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-08-31,value_2026-08-31
+r01,0,section,,資産の部,資産の部,Assets,百万円,,
+r02,1,section,r01,資産の部/流動資産,流動資産,Current assets,百万円,,
+r03,2,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,百万円,23726,31097
+r04,2,item,r02,資産の部/流動資産/受取手形、売掛金及び契約資産,受取手形、売掛金及び契約資産,,百万円,15400,24527
+r05,2,item,r02,資産の部/流動資産/棚卸資産,棚卸資産,,百万円,1626,1832
+r06,2,item,r02,資産の部/流動資産/その他,その他,Other,百万円,2390,3868
+r07,2,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-20,-25
+r08,2,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,百万円,43123,61300
+r09,1,section,r01,資産の部/固定資産,固定資産,Non-current assets,百万円,,
+r10,2,section,r09,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",百万円,,
+r11,3,item,r10,資産の部/固定資産/有形固定資産/建物及び構築物(純額),建物及び構築物（純額）,"Buildings and structures, net",百万円,4096,4506
+r12,3,item,r10,資産の部/固定資産/有形固定資産/工具、器具及び備品(純額),工具、器具及び備品（純額）,"Tools, furniture and fixtures, net",百万円,2605,2228
+r13,3,item,r10,資産の部/固定資産/有形固定資産/土地,土地,Land,百万円,931,931
+r14,3,item,r10,資産の部/固定資産/有形固定資産/リース資産(純額),リース資産（純額）,"Leased assets, net",百万円,240,782
+r15,3,item,r10,資産の部/固定資産/有形固定資産/その他(純額),その他（純額）,"Other, net",百万円,48,36
+r16,3,total,r10,資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",百万円,7923,8486
+r17,2,section,r09,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,百万円,,
+r18,3,item,r17,資産の部/固定資産/無形固定資産/のれん,のれん,Goodwill,百万円,7866,22344
+r19,3,item,r17,資産の部/固定資産/無形固定資産/顧客関連資産,顧客関連資産,,百万円,3921,3851
+r20,3,item,r17,資産の部/固定資産/無形固定資産/その他,その他,Other,百万円,400,1673
+r21,3,total,r17,資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,百万円,12188,27868
+r22,2,section,r09,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,百万円,,
+r23,3,item,r22,資産の部/固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,百万円,9583,4961
+r24,3,item,r22,資産の部/固定資産/投資その他の資産/退職給付に係る資産,退職給付に係る資産,Retirement benefit asset,百万円,,289
+r25,3,item,r22,資産の部/固定資産/投資その他の資産/繰延税金資産,繰延税金資産,Deferred tax assets,百万円,1527,3491
+r26,3,item,r22,資産の部/固定資産/投資その他の資産/敷金及び保証金,敷金及び保証金,,百万円,2382,3087
+r27,3,item,r22,資産の部/固定資産/投資その他の資産/その他,その他,Other,百万円,406,275
+r28,3,item,r22,資産の部/固定資産/投資その他の資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-134,-75
+r29,3,total,r22,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,13765,12029
+r30,2,total,r09,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,百万円,33877,48384
+r31,1,total,r01,資産の部/資産合計,資産合計,Total assets,百万円,77001,109685
+r32,0,section,,負債の部,負債の部,Liabilities,百万円,,
+r33,1,section,r32,負債の部/流動負債,流動負債,Current liabilities,百万円,,
+r34,2,item,r33,負債の部/流動負債/買掛金,買掛金,Accounts payable - trade,百万円,2054,3962
+r35,2,item,r33,負債の部/流動負債/1年内返済予定の長期借入金,１年内返済予定の長期借入金,Current portion of long-term borrowings,百万円,3532,7175
+r36,2,item,r33,負債の部/流動負債/未払費用,未払費用,,百万円,7308,7142
+r37,2,item,r33,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,百万円,3158,3881
+r38,2,item,r33,負債の部/流動負債/未払消費税等,未払消費税等,,百万円,3236,3386
+r39,2,item,r33,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,百万円,423,1369
+r40,2,item,r33,負債の部/流動負債/株式報酬引当金,株式報酬引当金,,百万円,80,19
+r41,2,item,r33,負債の部/流動負債/その他の引当金,その他の引当金,,百万円,16,
+r42,2,item,r33,負債の部/流動負債/その他,その他,Other,百万円,5217,6921
+r43,2,total,r33,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,百万円,25028,33858
+r44,1,section,r32,負債の部/固定負債,固定負債,Non-current liabilities,百万円,,
+r45,2,item,r44,負債の部/固定負債/長期借入金,長期借入金,Long-term borrowings,百万円,8504,27538
+r46,2,item,r44,負債の部/固定負債/繰延税金負債,繰延税金負債,Deferred tax liabilities,百万円,1194,915
+r47,2,item,r44,負債の部/固定負債/退職給付に係る負債,退職給付に係る負債,Retirement benefit liability,百万円,136,3477
+r48,2,item,r44,負債の部/固定負債/資産除去債務,資産除去債務,Asset retirement obligations,百万円,705,1169
+r49,2,item,r44,負債の部/固定負債/その他,その他,Other,百万円,395,528
+r50,2,total,r44,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,百万円,10935,33628
+r51,1,total,r32,負債の部/負債合計,負債合計,Total liabilities,百万円,35963,67487

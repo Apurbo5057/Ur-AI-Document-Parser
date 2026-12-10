@@ -1,0 +1,267 @@
+{
+ "rounding": {
+  "mode_used": "exact",
+  "inferred": "exact",
+  "log_likelihood": {
+   "exact": -53.18,
+   "truncate": -53.18,
+   "round": -53.18
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "fail": 3,
+   "skip": 1
+  },
+  "sign": {},
+  "header": {
+   "pass": 1,
+   "fail": 4
+  },
+  "structure": {
+   "fail": 1,
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 11,
+  "in_some_check": 8,
+  "ratio": 0.727,
+  "uncovered": [
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "為替換算調整期定"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "負債純資産合計"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "負債純資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r04",
+   "column": "c2",
+   "label": "その他の包括利益累計額 その他有価証券評価差額金",
+   "text": "△3 888"
+  },
+  {
+   "row": "r05",
+   "column": "c2",
+   "label": "為替換算調整期定",
+   "text": "884"
+  },
+  {
+   "row": "r06",
+   "column": "c1",
+   "label": "その他の包括利益累計額合計",
+   "text": "442"
+  },
+  {
+   "row": "r06",
+   "column": "c2",
+   "label": "その他の包括利益累計額合計",
+   "text": "468"
+  },
+  {
+   "row": "r07",
+   "column": "c1",
+   "label": "新株予約権 非支配株主持分",
+   "text": "1,580"
+  },
+  {
+   "row": "r07",
+   "column": "c2",
+   "label": "新株予約権 非支配株主持分",
+   "text": "602"
+  },
+  {
+   "row": "r08",
+   "column": "c1",
+   "label": "純資産合計",
+   "text": "38,193"
+  },
+  {
+   "row": "r08",
+   "column": "c2",
+   "label": "純資産合計",
+   "text": "87,836"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r08:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r08",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "純資産合計 = sum of 固定負債 社債 転換社債型新株予約権付社債 長期借入金 リース債務 線延税金負債 資産除去債務 その他 固定負債合計 lines",
+   "cells": [
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ]
+   ],
+   "printed": 38193,
+   "sum": 2022,
+   "gap": 36171,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r08:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r08",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "純資産合計 = sum of 固定負債 社債 転換社債型新株予約権付社債 長期借入金 リース債務 線延税金負債 資産除去債務 その他 固定負債合計 lines",
+   "cells": [
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ]
+   ],
+   "printed": 87836,
+   "sum": 1070,
+   "gap": 86766,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sum:r06:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r06",
+   "terms": [
+    "r04",
+    "r05"
+   ],
+   "explain": "その他の包括利益累計額合計 = sum of 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 lines",
+   "cells": [
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ]
+   ],
+   "status": "skip",
+   "reason": "missing cell"
+  },
+  {
+   "id": "sum:r06:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r06",
+   "terms": [
+    "r04",
+    "r05"
+   ],
+   "explain": "その他の包括利益累計額合計 = sum of 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 lines",
+   "cells": [
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ]
+   ],
+   "printed": 468,
+   "sum": -3004,
+   "gap": 3472,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "fail",
+   "explain": "periods = ['2026-08-31', None]"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "fail",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section 負債の部 流動負債 短期借入金 1 年内償還予定の社債 1 年內返済予定の長期借入金 リース債務 未払金 未払法人税等 賞与引当金 株主優待引当金 その他 流動負債合計 has no total on this page"
+  },
+  {
+   "id": "structure:cells:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "その他の包括利益累計額 その他有価証券評価差額金: no value or '－' in ['c1']"
+  }
+ ]
+}

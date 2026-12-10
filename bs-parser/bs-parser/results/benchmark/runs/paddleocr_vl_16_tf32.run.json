@@ -1,0 +1,1761 @@
+{
+ "seconds_total": 1552.6,
+ "seconds_per_page": 26.77,
+ "peak_gpu_mib": 682,
+ "peak_used_mib": 4552,
+ "used_at_start_mib": 3870,
+ "idle_before_reader_mib": 0,
+ "gpu": "Tesla T4, Tesla T4",
+ "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+ "dtype": "torch.float32",
+ "load_seconds": 25.0,
+ "generations": [
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 118,
+   "max_new_tokens": 512,
+   "seconds": 7.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1158,
+   "max_new_tokens": 4096,
+   "seconds": 30.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 129,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 973,
+   "max_new_tokens": 4096,
+   "seconds": 26.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 145,
+   "max_new_tokens": 512,
+   "seconds": 5.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 634,
+   "max_new_tokens": 4096,
+   "seconds": 18.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 150,
+   "max_new_tokens": 512,
+   "seconds": 5.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 580,
+   "max_new_tokens": 4096,
+   "seconds": 17.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 116,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 408,
+   "max_new_tokens": 4096,
+   "seconds": 13.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 122,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 777,
+   "max_new_tokens": 4096,
+   "seconds": 22.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 128,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1020,
+   "max_new_tokens": 4096,
+   "seconds": 27.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 125,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 500,
+   "max_new_tokens": 4096,
+   "seconds": 15.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 102,
+   "max_new_tokens": 512,
+   "seconds": 4.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 577,
+   "max_new_tokens": 4096,
+   "seconds": 17.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 74,
+   "max_new_tokens": 512,
+   "seconds": 3.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 793,
+   "max_new_tokens": 4096,
+   "seconds": 22.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 124,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 821,
+   "max_new_tokens": 4096,
+   "seconds": 23.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 121,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 384,
+   "max_new_tokens": 4096,
+   "seconds": 12.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 127,
+   "max_new_tokens": 512,
+   "seconds": 5.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1139,
+   "max_new_tokens": 4096,
+   "seconds": 30.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 104,
+   "max_new_tokens": 512,
+   "seconds": 4.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 635,
+   "max_new_tokens": 4096,
+   "seconds": 18.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 118,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 670,
+   "max_new_tokens": 4096,
+   "seconds": 19.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 109,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 323,
+   "max_new_tokens": 4096,
+   "seconds": 11.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 111,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 941,
+   "max_new_tokens": 4096,
+   "seconds": 26.1,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 93,
+   "max_new_tokens": 512,
+   "seconds": 4.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 795,
+   "max_new_tokens": 4096,
+   "seconds": 22.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 124,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 892,
+   "max_new_tokens": 4096,
+   "seconds": 24.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 114,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 750,
+   "max_new_tokens": 4096,
+   "seconds": 21.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 128,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 721,
+   "max_new_tokens": 4096,
+   "seconds": 20.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 101,
+   "max_new_tokens": 512,
+   "seconds": 4.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 775,
+   "max_new_tokens": 4096,
+   "seconds": 22.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 139,
+   "max_new_tokens": 512,
+   "seconds": 5.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 530,
+   "max_new_tokens": 4096,
+   "seconds": 16.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 115,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 657,
+   "max_new_tokens": 4096,
+   "seconds": 19.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 119,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 614,
+   "max_new_tokens": 4096,
+   "seconds": 18.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 112,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 612,
+   "max_new_tokens": 4096,
+   "seconds": 18.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 127,
+   "max_new_tokens": 512,
+   "seconds": 5.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 675,
+   "max_new_tokens": 4096,
+   "seconds": 19.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 103,
+   "max_new_tokens": 512,
+   "seconds": 4.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 702,
+   "max_new_tokens": 4096,
+   "seconds": 20.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 126,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1103,
+   "max_new_tokens": 4096,
+   "seconds": 30.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 119,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 348,
+   "max_new_tokens": 4096,
+   "seconds": 11.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 108,
+   "max_new_tokens": 512,
+   "seconds": 4.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 738,
+   "max_new_tokens": 4096,
+   "seconds": 21.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 108,
+   "max_new_tokens": 512,
+   "seconds": 4.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 671,
+   "max_new_tokens": 4096,
+   "seconds": 19.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 127,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 588,
+   "max_new_tokens": 4096,
+   "seconds": 17.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 129,
+   "max_new_tokens": 512,
+   "seconds": 5.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 789,
+   "max_new_tokens": 4096,
+   "seconds": 22.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 109,
+   "max_new_tokens": 512,
+   "seconds": 4.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1010,
+   "max_new_tokens": 4096,
+   "seconds": 27.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 92,
+   "max_new_tokens": 512,
+   "seconds": 4.1,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 967,
+   "max_new_tokens": 4096,
+   "seconds": 26.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 116,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 807,
+   "max_new_tokens": 4096,
+   "seconds": 22.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 113,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 614,
+   "max_new_tokens": 4096,
+   "seconds": 18.3,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 125,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1281,
+   "max_new_tokens": 4096,
+   "seconds": 34.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 127,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1122,
+   "max_new_tokens": 4096,
+   "seconds": 30.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 86,
+   "max_new_tokens": 512,
+   "seconds": 3.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 633,
+   "max_new_tokens": 4096,
+   "seconds": 18.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 105,
+   "max_new_tokens": 512,
+   "seconds": 4.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 722,
+   "max_new_tokens": 4096,
+   "seconds": 20.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 111,
+   "max_new_tokens": 512,
+   "seconds": 4.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1128,
+   "max_new_tokens": 4096,
+   "seconds": 30.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 125,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 964,
+   "max_new_tokens": 4096,
+   "seconds": 26.4,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 109,
+   "max_new_tokens": 512,
+   "seconds": 4.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 650,
+   "max_new_tokens": 4096,
+   "seconds": 19.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 92,
+   "max_new_tokens": 512,
+   "seconds": 4.1,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 778,
+   "max_new_tokens": 4096,
+   "seconds": 22.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 113,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 976,
+   "max_new_tokens": 4096,
+   "seconds": 27.1,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 91,
+   "max_new_tokens": 512,
+   "seconds": 4.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 804,
+   "max_new_tokens": 4096,
+   "seconds": 22.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 115,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 454,
+   "max_new_tokens": 4096,
+   "seconds": 14.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 122,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 590,
+   "max_new_tokens": 4096,
+   "seconds": 17.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 114,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1083,
+   "max_new_tokens": 4096,
+   "seconds": 29.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 112,
+   "max_new_tokens": 512,
+   "seconds": 4.6,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 418,
+   "max_new_tokens": 4096,
+   "seconds": 13.5,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 122,
+   "max_new_tokens": 512,
+   "seconds": 4.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1270,
+   "max_new_tokens": 4096,
+   "seconds": 34.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 127,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 615,
+   "max_new_tokens": 4096,
+   "seconds": 18.2,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 116,
+   "max_new_tokens": 512,
+   "seconds": 4.7,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 602,
+   "max_new_tokens": 4096,
+   "seconds": 17.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 121,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 1293,
+   "max_new_tokens": 4096,
+   "seconds": 34.8,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 126,
+   "max_new_tokens": 512,
+   "seconds": 4.9,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 730,
+   "max_new_tokens": 4096,
+   "seconds": 21.0,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  },
+  {
+   "prompt": "OCR:",
+   "input_tokens": 839,
+   "new_tokens": 134,
+   "max_new_tokens": 512,
+   "seconds": 5.1,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     28,
+     118
+    ]
+   ]
+  },
+  {
+   "prompt": "Table Recognition:",
+   "input_tokens": 1273,
+   "new_tokens": 901,
+   "max_new_tokens": 4096,
+   "seconds": 25.1,
+   "ended_with_eos": true,
+   "image_grid_thw": [
+    [
+     1,
+     84,
+     60
+    ]
+   ]
+  }
+ ],
+ "min_pixels": 112896,
+ "max_pixels": 1003520,
+ "max_seconds_per_call": 900,
+ "checkpoint_generation_use_cache": false,
+ "torch_max_allocated_mib": 3818,
+ "torch": "2.11.0+cu128",
+ "transformers": "5.16.1"
+}

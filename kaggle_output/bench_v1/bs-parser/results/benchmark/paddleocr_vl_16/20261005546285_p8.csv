@@ -1,0 +1,40 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-11-30,value_2026-08-31
+r01,,section,,負債の部,負債の部,Liabilities,百万円,,
+r02,,section,r01,負債の部/流動負債,流動負債,Current liabilities,百万円,,
+r03,,item,r02,負債の部/流動負債/支払手形及び買掛金,支払手形及び買掛金,Notes and accounts payable - trade,百万円,22799,21042
+r04,,item,r02,負債の部/流動負債/電子記録債務,電子記録債務,Electronically recorded obligations - operating,百万円,5898,4869
+r05,,item,r02,負債の部/流動負債/短期借入金,短期借入金,Short-term borrowings,百万円,4356,5959
+r06,,item,r02,負債の部/流動負債/1年内返済予定の長期借入金,1年内返済予定の長期借入金,Current portion of long-term borrowings,百万円,8972,10107
+r07,,item,r02,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,百万円,2324,615
+r08,,item,r02,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,百万円,3132,3081
+r09,,item,r02,負債の部/流動負債/役員賞与引当金,役員賞与引当金,,百万円,5,4
+r10,,item,r02,負債の部/流動負債/完成工事補償引当金,完成工事補償引当金,,百万円,88,90
+r11,,item,r02,負債の部/流動負債/工事損失引当金,工事損失引当金,,百万円,85,300
+r12,,item,r02,負債の部/流動負債/ポイント引当金,ポイント引当金,,百万円,241,239
+r13,,item,r02,負債の部/流動負債/その他,その他,Other,百万円,17545,10901
+r14,,total,r02,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,百万円,65449,57213
+r15,,section,r01,負債の部/固定負債,固定負債,Non-current liabilities,百万円,,
+r16,,item,r15,負債の部/固定負債/長期借入金,長期借入金,Long-term borrowings,百万円,46949,53903
+r17,,item,r15,負債の部/固定負債/繰延税金負債,繰延税金負債,Deferred tax liabilities,百万円,312,1045
+r18,,item,r15,負債の部/固定負債/役員退職慰労引当金,役員退職慰労引当金,,百万円,167,29
+r19,,item,r15,負債の部/固定負債/株式報酬引当金,株式報酬引当金,,百万円,768,676
+r20,,item,r15,負債の部/固定負債/修繕引当金,修繕引当金,,百万円,87,76
+r21,,item,r15,負債の部/固定負債/退職給付に係る負債,退職給付に係る負債,Retirement benefit liability,百万円,7991,8018
+r22,,item,r15,負債の部/固定負債/その他,その他,Other,百万円,3051,2985
+r23,,total,r15,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,百万円,59328,66734
+r24,,total,r01,負債の部/負債合計,負債合計,Total liabilities,百万円,124777,123948
+r25,,section,,純資産の部,純資産の部,Net assets,百万円,,
+r26,,section,r25,純資産の部/株主資本,株主資本,Shareholders' equity,百万円,,
+r27,,item,r26,純資産の部/株主資本/資本金,資本金,Share capital,百万円,8025,8025
+r28,,item,r26,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,百万円,25322,25369
+r29,,item,r26,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,百万円,49488,53682
+r30,,item,r26,純資産の部/株主資本/自己株式,自己株式,Treasury shares,百万円,-1206,-2120
+r31,,total,r26,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,百万円,81630,84956
+r32,,section,r25,純資産の部/その他の包括利益累計額,その他の包括利益累計額,Accumulated other comprehensive income,百万円,,
+r33,,item,r32,純資産の部/その他の包括利益累計額/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,百万円,2417,3756
+r34,,item,r32,純資産の部/その他の包括利益累計額/繰延ヘッジ損益,繰延ヘッジ損益,,百万円,543,185
+r35,,item,r32,純資産の部/その他の包括利益累計額/退職給付に係る調整累計額,退職給付に係る調整累計額,Remeasurements of defined benefit plans,百万円,7124,6596
+r36,,total,r32,純資産の部/その他の包括利益累計額/その他の包括利益累計額合計,その他の包括利益累計額合計,Total accumulated other comprehensive income,百万円,10085,10539
+r37,,item,r25,純資産の部/非支配株主持分,非支配株主持分,Non-controlling interests,百万円,1852,2010
+r38,,total,r25,純資産の部/純資産合計,純資産合計,Total net assets,百万円,93567,97506
+r39,,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,百万円,218345,221454

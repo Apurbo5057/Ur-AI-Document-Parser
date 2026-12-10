@@ -1,0 +1,404 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "sign": {
+   "pass": 6
+  },
+  "header": {
+   "pass": 4,
+   "fail": 1
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 60,
+  "in_some_check": 10,
+  "ratio": 0.167,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "負債の部 流動負債 支払手形及び買掛金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "負債の部 流動負債 支払手形及び買掛金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "短期借入金"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "短期借入金"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "1年内返済予定の長期借入金"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "1年内返済予定の長期借入金"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "リース債務"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "リース債務"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "未払法人税等"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "未払法人税等"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "賞与引当金"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "賞与引当金"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "役員賞与引当金"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "株主優待引当金"
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": "株主優待引当金"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "資産除去債務"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "資産除去債務"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "その他"
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": "その他"
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": "流動負債合計"
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": "流動負債合計"
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": "固定負債 長期借入金"
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": "固定負債 長期借入金"
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": "リース債務"
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": "リース債務"
+   },
+   {
+    "row": "r14",
+    "column": "c2",
+    "label": "退職給付に係る負債"
+   },
+   {
+    "row": "r15",
+    "column": "c1",
+    "label": "資産除去債務"
+   },
+   {
+    "row": "r15",
+    "column": "c2",
+    "label": "資産除去債務"
+   },
+   {
+    "row": "r16",
+    "column": "c1",
+    "label": "関係会社事業損失引当金"
+   },
+   {
+    "row": "r16",
+    "column": "c2",
+    "label": "関係会社事業損失引当金"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r31",
+   "column": "c1",
+   "label": "純資産合計",
+   "text": "68,712"
+  },
+  {
+   "row": "r31",
+   "column": "c2",
+   "label": "純資産合計",
+   "text": "69,904"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r29:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r29",
+   "terms": [
+    "r26",
+    "r27",
+    "r28"
+   ],
+   "explain": "その他の包括利益累計額合計 = sum of その他の包括利益累計額 lines",
+   "cells": [
+    [
+     "r29",
+     "c1"
+    ],
+    [
+     "r26",
+     "c1"
+    ],
+    [
+     "r27",
+     "c1"
+    ],
+    [
+     "r28",
+     "c1"
+    ]
+   ],
+   "printed": 363,
+   "sum": 363,
+   "gap": 0,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r29:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r29",
+   "terms": [
+    "r26",
+    "r27",
+    "r28"
+   ],
+   "explain": "その他の包括利益累計額合計 = sum of その他の包括利益累計額 lines",
+   "cells": [
+    [
+     "r29",
+     "c2"
+    ],
+    [
+     "r26",
+     "c2"
+    ],
+    [
+     "r27",
+     "c2"
+    ],
+    [
+     "r28",
+     "c2"
+    ]
+   ],
+   "printed": 886,
+   "sum": 886,
+   "gap": 0,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "grand:r31:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r31",
+   "terms": [
+    "r29"
+   ],
+   "explain": "純資産合計 = その他の包括利益累計額合計",
+   "cells": [
+    [
+     "r31",
+     "c1"
+    ],
+    [
+     "r29",
+     "c1"
+    ]
+   ],
+   "printed": 68712,
+   "sum": 363,
+   "gap": 68349,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r31:c2",
+   "type": "grand",
+   "column": "c2",
+   "target": "r31",
+   "terms": [
+    "r29"
+   ],
+   "explain": "純資産合計 = その他の包括利益累計額合計",
+   "cells": [
+    [
+     "r31",
+     "c2"
+    ],
+    [
+     "r29",
+     "c2"
+    ]
+   ],
+   "printed": 69904,
+   "sum": 886,
+   "gap": 69018,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sign:r09:c1",
+   "type": "sign",
+   "target": "r09",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r09:c2",
+   "type": "sign",
+   "target": "r09",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r15:c1",
+   "type": "sign",
+   "target": "r15",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r15:c2",
+   "type": "sign",
+   "target": "r15",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r23:c1",
+   "type": "sign",
+   "target": "r23",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r23:c2",
+   "type": "sign",
+   "target": "r23",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-31', '2027-02-28']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

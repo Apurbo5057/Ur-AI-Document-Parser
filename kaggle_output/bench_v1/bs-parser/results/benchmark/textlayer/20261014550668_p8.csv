@@ -1,0 +1,33 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-08-31,value_2026-08-31
+r01,0,section,,負債の部,負債の部,Liabilities,千円,,
+r02,1,section,r01,負債の部/流動負債,流動負債,Current liabilities,千円,,
+r03,2,item,r02,負債の部/流動負債/買掛金,買掛金,Accounts payable - trade,千円,1104621,667266
+r04,2,item,r02,負債の部/流動負債/短期借入金,短期借入金,Short-term borrowings,千円,940000,1080000
+r05,2,item,r02,負債の部/流動負債/1年内償還予定の社債,１年内償還予定の社債,,千円,20000,20000
+r06,2,item,r02,負債の部/流動負債/1年内返済予定の長期借入金,１年内返済予定の長期借入金,Current portion of long-term borrowings,千円,190321,168133
+r07,2,item,r02,負債の部/流動負債/未払費用,未払費用,,千円,858577,913122
+r08,2,item,r02,負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,千円,318608,198788
+r09,2,item,r02,負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,千円,67545,74769
+r10,2,item,r02,負債の部/流動負債/役員賞与引当金,役員賞与引当金,,千円,38200,30703
+r11,2,item,r02,負債の部/流動負債/受注損失引当金,受注損失引当金,,千円,15674,
+r12,2,item,r02,負債の部/流動負債/その他,その他,Other,千円,522136,584086
+r13,2,total,r02,負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,千円,4075685,3736870
+r14,1,section,r01,負債の部/固定負債,固定負債,Non-current liabilities,千円,,
+r15,2,item,r14,負債の部/固定負債/社債,社債,,千円,30000,10000
+r16,2,item,r14,負債の部/固定負債/長期借入金,長期借入金,Long-term borrowings,千円,351128,212120
+r17,2,item,r14,負債の部/固定負債/長期未払金,長期未払金,,千円,22102,14064
+r18,2,item,r14,負債の部/固定負債/退職給付に係る負債,退職給付に係る負債,Retirement benefit liability,千円,91228,93734
+r19,2,item,r14,負債の部/固定負債/資産除去債務,資産除去債務,Asset retirement obligations,千円,23767,23529
+r20,2,total,r14,負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,千円,518225,353448
+r21,1,total,r01,負債の部/負債合計,負債合計,Total liabilities,千円,4593911,4090319
+r22,0,section,,純資産の部,純資産の部,Net assets,千円,,
+r23,1,section,r22,純資産の部/株主資本,株主資本,Shareholders' equity,千円,,
+r24,2,item,r23,純資産の部/株主資本/資本金,資本金,Share capital,千円,141717,143636
+r25,2,item,r23,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,千円,244219,246138
+r26,2,item,r23,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,千円,2046296,2759995
+r27,2,item,r23,純資産の部/株主資本/自己株式,自己株式,Treasury shares,千円,-308248,-308248
+r28,2,total,r23,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,千円,2123985,2841522
+r29,1,item,r22,純資産の部/新株予約権,新株予約権,,千円,,0
+r30,1,item,r22,純資産の部/非支配株主持分,非支配株主持分,Non-controlling interests,千円,45044,42634
+r31,1,total,r22,純資産の部/純資産合計,純資産合計,Total net assets,千円,2169029,2884157
+r32,0,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,千円,6762941,6974476

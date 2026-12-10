@@ -1,0 +1,292 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2,
+   "fail": 2
+  },
+  "sign": {
+   "pass": 2
+  },
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 24,
+  "in_some_check": 10,
+  "ratio": 0.417,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "純資産の部 株主資本 資本金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "純資産の部 株主資本 資本金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "資本剰余金"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "資本剰余金"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "利益剰余金"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "利益剰余金"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "自己株式"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "自己株式"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "株主資本合計"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "株主資本合計"
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": "非支配株主持分"
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": "非支配株主持分"
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": "負債純資産合計"
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": "負債純資産合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r12",
+   "column": "c1",
+   "label": "純資産合計",
+   "text": "20,858"
+  },
+  {
+   "row": "r12",
+   "column": "c2",
+   "label": "純資産合計",
+   "text": "21,558"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r10:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r10",
+   "terms": [
+    "r07",
+    "r08",
+    "r09"
+   ],
+   "explain": "その他の包括利益累計額合計 = sum of その他の包括利益累計額 lines",
+   "cells": [
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r09",
+     "c1"
+    ]
+   ],
+   "printed": 1797,
+   "sum": 1795,
+   "gap": 2,
+   "p": 0.1667,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r10:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r10",
+   "terms": [
+    "r07",
+    "r08",
+    "r09"
+   ],
+   "explain": "その他の包括利益累計額合計 = sum of その他の包括利益累計額 lines",
+   "cells": [
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r09",
+     "c2"
+    ]
+   ],
+   "printed": 2155,
+   "sum": 2154,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "grand:r12:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r12",
+   "terms": [
+    "r10"
+   ],
+   "explain": "純資産合計 = その他の包括利益累計額合計",
+   "cells": [
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ]
+   ],
+   "printed": 20858,
+   "sum": 1797,
+   "gap": 19061,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r12:c2",
+   "type": "grand",
+   "column": "c2",
+   "target": "r12",
+   "terms": [
+    "r10"
+   ],
+   "explain": "純資産合計 = その他の包括利益累計額合計",
+   "cells": [
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ]
+   ],
+   "printed": 21558,
+   "sum": 2155,
+   "gap": 19403,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sign:r04:c1",
+   "type": "sign",
+   "target": "r04",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c2",
+   "type": "sign",
+   "target": "r04",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-31', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

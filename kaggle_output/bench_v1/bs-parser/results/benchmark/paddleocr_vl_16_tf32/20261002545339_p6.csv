@@ -1,0 +1,10 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-08-20,value_2026-11-30
+r01,,item,,純資産の部株主資本資本金,純資産の部 株主資本 資本金,,百万円,2220,2220
+r02,,item,,資本剰余金,資本剰余金,Capital surplus,百万円,2853,2855
+r03,,item,,利益剰余金,利益剰余金,Retained earnings,百万円,9062,9214
+r04,,item,,自己株式,自己株式,Treasury shares,百万円,-205,-204
+r05,,grand_total,,株主資本合計,株主資本合計,Total shareholders' equity,百万円,13931,14085
+r06,,item,,評価・換算差額等その他有価証券評価差額金,評価・換算差額等 その他有価証券評価差額金,,百万円,127,152
+r07,,grand_total,,評価・換算差額等合計,評価・換算差額等合計,,百万円,127,152
+r08,,grand_total,,純資産合計,純資産合計,Total net assets,百万円,14058,14237
+r09,,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,百万円,27849,26397

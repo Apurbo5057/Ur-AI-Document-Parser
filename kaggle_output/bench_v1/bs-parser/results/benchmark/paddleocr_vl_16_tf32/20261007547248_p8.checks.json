@@ -1,0 +1,262 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 4
+  },
+  "sign": {},
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {
+   "fail": 6,
+   "warn": 4
+  }
+ },
+ "coverage": {
+  "value_cells": 12,
+  "in_some_check": 10,
+  "ratio": 0.833,
+  "uncovered": [
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": ""
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered:r05:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r05",
+   "terms": [
+    "r06"
+   ],
+   "explain": " = ",
+   "cells": [
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ]
+   ],
+   "printed": 543,
+   "sum": 543,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r05:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r05",
+   "terms": [
+    "r06"
+   ],
+   "explain": " = ",
+   "cells": [
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ]
+   ],
+   "printed": 466,
+   "sum": 466,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r08:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r08",
+   "terms": [
+    "r04",
+    "r05",
+    "r07"
+   ],
+   "explain": " =  +  + ",
+   "cells": [
+    [
+     "r08",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ]
+   ],
+   "printed": 24426185,
+   "sum": 24426185,
+   "gap": 0,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r08:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r08",
+   "terms": [
+    "r04",
+    "r05",
+    "r07"
+   ],
+   "explain": " =  +  + ",
+   "cells": [
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ]
+   ],
+   "printed": 25190154,
+   "sum": 25190153,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    -1,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-31', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section 負債の部 流動負債 買掛金 短期借入金 未払金 未払費用 未払法人税等 賞与引当金 その他 流動負債合計 固定負債 退職給付に係る負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剰余金 利益剰余金 自己株式 株主資本合計 その他の包括利益累計額 その他有佃証券評価差額金 その他の包括利益累計額合計 has no total on this page"
+  },
+  {
+   "id": "structure:open:r02",
+   "status": "warn",
+   "target": "r02",
+   "explain": "section 109,772 19,620 129,392 2,472,170 has no total on this page"
+  },
+  {
+   "id": "structure:open:r03",
+   "status": "warn",
+   "target": "r03",
+   "explain": "section 4,190,714 3,524,504 16,676,803 △234 has no total on this page"
+  },
+  {
+   "id": "structure:label:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r06",
+   "status": "fail",
+   "target": "r06",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r07",
+   "status": "fail",
+   "target": "r07",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r08",
+   "status": "fail",
+   "target": "r08",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r09",
+   "status": "fail",
+   "target": "r09",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:hierarchy",
+   "status": "warn",
+   "explain": "1 totals are printed above their parts, but the reader kept no indentation: the row hierarchy is not checked"
+  }
+ ]
+}

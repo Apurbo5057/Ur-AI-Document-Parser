@@ -1,0 +1,536 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -53.24,
+   "truncate": -4.28,
+   "round": -7.22
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 6
+  },
+  "sign": {
+   "pass": 16
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 75,
+  "in_some_check": 18,
+  "ratio": 0.24,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産 現金及び預金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "資産の部 流動資産 現金及び預金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "運輸警備用現金及び預金"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "運輸警備用現金及び預金"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "受取手形、売掛金及び契約資産"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "受取手形、売掛金及び契約資産"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "電子記録償権"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "電子記録償権"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "未収警備料"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "未収警備料"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "リース投資資産"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "リース投資資産"
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": "有価証券"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "貯蔵品"
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": "貯蔵品"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "立替金"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "立替金"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "その他"
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": "その他"
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": "貸倒引当金"
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": "貸倒引当金"
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": "流動資産合計"
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": "流動資産合計"
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": "固定資産 有形固定資産 建物及び構築物"
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": "固定資産 有形固定資産 建物及び構築物"
+   },
+   {
+    "row": "r14",
+    "column": "c1",
+    "label": "減価償却累計額"
+   },
+   {
+    "row": "r14",
+    "column": "c2",
+    "label": "減価償却累計額"
+   },
+   {
+    "row": "r15",
+    "column": "c1",
+    "label": "建物及び構築物（純額）"
+   },
+   {
+    "row": "r15",
+    "column": "c2",
+    "label": "建物及び構築物（純額）"
+   },
+   {
+    "row": "r19",
+    "column": "c1",
+    "label": "土地"
+   }
+  ]
+ },
+ "verdict": "checks_pass_partial_coverage",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "net:r18:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r16",
+    "r17"
+   ],
+   "explain": "警報機器及び運搬具（純額） = 警報機器及び運搬具 + 減価償却累計額",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 4870339,
+   "sum": 4870340,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r18:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r18",
+   "terms": [
+    "r16",
+    "r17"
+   ],
+   "explain": "警報機器及び運搬具（純額） = 警報機器及び運搬具 + 減価償却累計額",
+   "cells": [
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ]
+   ],
+   "printed": 4584373,
+   "sum": 4584373,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r22:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r22",
+   "terms": [
+    "r20",
+    "r21"
+   ],
+   "explain": "リース資産（純額） = リース資産 + 減価償却累計額",
+   "cells": [
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ]
+   ],
+   "printed": 303847,
+   "sum": 303847,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r22:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r22",
+   "terms": [
+    "r20",
+    "r21"
+   ],
+   "explain": "リース資産（純額） = リース資産 + 減価償却累計額",
+   "cells": [
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ]
+   ],
+   "printed": 211920,
+   "sum": 211921,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r25:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r25",
+   "terms": [
+    "r23",
+    "r24"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却累計額",
+   "cells": [
+    [
+     "r25",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ]
+   ],
+   "printed": 396435,
+   "sum": 396436,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r25:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r25",
+   "terms": [
+    "r23",
+    "r24"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却累計額",
+   "cells": [
+    [
+     "r25",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ]
+   ],
+   "printed": 349599,
+   "sum": 349599,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c1",
+   "type": "sign",
+   "target": "r11",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c2",
+   "type": "sign",
+   "target": "r11",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c1",
+   "type": "sign",
+   "target": "r14",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r14:c2",
+   "type": "sign",
+   "target": "r14",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r17:c1",
+   "type": "sign",
+   "target": "r17",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r17:c2",
+   "type": "sign",
+   "target": "r17",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c1",
+   "type": "sign",
+   "target": "r21",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c2",
+   "type": "sign",
+   "target": "r21",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r24:c1",
+   "type": "sign",
+   "target": "r24",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r24:c2",
+   "type": "sign",
+   "target": "r24",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r35:c1",
+   "type": "sign",
+   "target": "r35",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r35:c2",
+   "type": "sign",
+   "target": "r35",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r38:c1",
+   "type": "sign",
+   "target": "r38",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r38:c2",
+   "type": "sign",
+   "target": "r38",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = interim_consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  }
+ ]
+}

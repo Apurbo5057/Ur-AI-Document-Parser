@@ -1,0 +1,40 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-08-31,value_2026-08-31
+r01,,section,,資産の部,資産の部,Assets,百万円,,
+r02,,section,r01,資産の部/流動資産,流動資産,Current assets,百万円,,
+r03,,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,百万円,24016,41791
+r04,,item,r02,資産の部/流動資産/売掛金,売掛金,Accounts receivable - trade,百万円,1417,4095
+r05,,item,r02,資産の部/流動資産/契約資産,契約資産,Contract assets,百万円,844,674
+r06,,item,r02,資産の部/流動資産/開発事業等支出金,開発事業等支出金,,百万円,16940,6325
+r07,,item,r02,資産の部/流動資産/販売用不動産,販売用不動産,,百万円,36381,64888
+r08,,item,r02,資産の部/流動資産/前払金,前払金,,百万円,3199,5189
+r09,,item,r02,資産の部/流動資産/その他,その他,Other,百万円,4566,22574
+r10,,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,百万円,-26,-41
+r11,,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,百万円,87339,145498
+r12,,section,r01,資産の部/固定資産,固定資産,Non-current assets,百万円,,
+r13,,section,r12,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",百万円,,
+r14,,item,r13,資産の部/固定資産/有形固定資産/建物及び構築物,建物及び構築物,Buildings and structures,百万円,7111,31224
+r15,,adjustment,r14,資産の部/固定資産/有形固定資産/建物及び構築物/減価償却累計額,減価償却累計額,Accumulated depreciation,百万円,-745,-2952
+r16,,net,r14,資産の部/固定資産/有形固定資産/建物及び構築物/建物及び構築物(純額),建物及び構築物（純額）,"Buildings and structures, net",百万円,6365,28271
+r17,,item,r13,資産の部/固定資産/有形固定資産/機械装置及び運搬具,機械装置及び運搬具,"Machinery, equipment and vehicles",百万円,2451,3151
+r18,,adjustment,r17,資産の部/固定資産/有形固定資産/機械装置及び運搬具/減価償却累計額,減価償却累計額,Accumulated depreciation,百万円,-760,-1298
+r19,,net,r17,資産の部/固定資産/有形固定資産/機械装置及び運搬具/機械装置及び運搬具(純額),機械装置及び運搬具（純額）,"Machinery, equipment and vehicles, net",百万円,1690,1852
+r20,,item,r13,資産の部/固定資産/有形固定資産/工具、器具及び備品,工具、器具及び備品,"Tools, furniture and fixtures",百万円,1287,2303
+r21,,adjustment,r20,資産の部/固定資産/有形固定資産/工具、器具及び備品/減価償却累計額,減価償却累計額,Accumulated depreciation,百万円,-304,-739
+r22,,net,r20,資産の部/固定資産/有形固定資産/工具、器具及び備品/工具、器具及び備品(純額),工具、器具及び備品（純額）,"Tools, furniture and fixtures, net",百万円,983,1564
+r23,,item,r13,資産の部/固定資産/有形固定資産/土地,土地,Land,百万円,607,6630
+r24,,item,r13,資産の部/固定資産/有形固定資産/リース資産,リース資産,Leased assets,百万円,3328,3325
+r25,,adjustment,r24,資産の部/固定資産/有形固定資産/リース資産/減価償却累計額,減価償却累計額,Accumulated depreciation,百万円,-425,-524
+r26,,net,r24,資産の部/固定資産/有形固定資産/リース資産/リース資産(純額),リース資産（純額）,"Leased assets, net",百万円,2902,2801
+r27,,item,r13,資産の部/固定資産/有形固定資産/建設仮勘定,建設仮勘定,Construction in progress,百万円,363,4992
+r28,,total,r13,資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",百万円,12914,46112
+r29,,item,r12,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,百万円,798,1925
+r30,,section,r12,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,百万円,,
+r31,,item,r30,資産の部/固定資産/投資その他の資産/投資有価証券,投資有価証券,Investment securities,百万円,10658,16151
+r32,,item,r30,資産の部/固定資産/投資その他の資産/繰延税金資産,繰延税金資産,Deferred tax assets,百万円,1430,1618
+r33,,item,r30,資産の部/固定資産/投資その他の資産/その他,その他,Other,百万円,8439,10642
+r34,,total,r30,資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,百万円,20528,28412
+r35,,total,r12,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,百万円,34241,76450
+r36,,section,r01,資産の部/繰延資産,繰延資産,,百万円,,
+r37,,item,r36,資産の部/繰延資産/社債発行費,社債発行費,,百万円,106,182
+r38,,total,r36,資産の部/繰延資産/繰延資産合計,繰延資産合計,,百万円,106,182
+r39,,total,r01,資産の部/資産合計,資産合計,Total assets,百万円,121688,222132

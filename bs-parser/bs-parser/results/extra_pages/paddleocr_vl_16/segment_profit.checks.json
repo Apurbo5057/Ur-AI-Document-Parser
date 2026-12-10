@@ -1,0 +1,1468 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -372.56,
+   "truncate": -24.46,
+   "round": -77.19
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 35,
+   "skip": 2
+  },
+  "sign": {},
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "fail": 3,
+   "warn": 1
+  }
+ },
+ "coverage": {
+  "value_cells": 86,
+  "in_some_check": 69,
+  "ratio": 0.802,
+  "uncovered": [
+   {
+    "row": "r02",
+    "column": "c9",
+    "label": "単体"
+   },
+   {
+    "row": "r03",
+    "column": "c9",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "固定資産"
+   },
+   {
+    "row": "r08",
+    "column": "c6",
+    "label": "固定資産"
+   },
+   {
+    "row": "r08",
+    "column": "c7",
+    "label": "固定資産"
+   },
+   {
+    "row": "r08",
+    "column": "c8",
+    "label": "固定資産"
+   },
+   {
+    "row": "r08",
+    "column": "c9",
+    "label": "固定資産"
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "固定資産の増加額"
+   },
+   {
+    "row": "r09",
+    "column": "c6",
+    "label": "固定資産の増加額"
+   },
+   {
+    "row": "r09",
+    "column": "c7",
+    "label": "固定資産の増加額"
+   },
+   {
+    "row": "r09",
+    "column": "c8",
+    "label": "固定資産の増加額"
+   },
+   {
+    "row": "r09",
+    "column": "c9",
+    "label": "固定資産の増加額"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "減価償却費"
+   },
+   {
+    "row": "r10",
+    "column": "c6",
+    "label": "減価償却費"
+   },
+   {
+    "row": "r10",
+    "column": "c7",
+    "label": "減価償却費"
+   },
+   {
+    "row": "r10",
+    "column": "c8",
+    "label": "減価償却費"
+   },
+   {
+    "row": "r10",
+    "column": "c9",
+    "label": "減価償却費"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered:r02:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c1"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r04",
+     "c1"
+    ]
+   ],
+   "printed": 39200,
+   "sum": 39200,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r04",
+     "c2"
+    ]
+   ],
+   "printed": 100903,
+   "sum": 100903,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c3",
+   "type": "discovered",
+   "column": "c3",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c3"
+    ],
+    [
+     "r03",
+     "c3"
+    ],
+    [
+     "r04",
+     "c3"
+    ]
+   ],
+   "printed": 45110,
+   "sum": 45110,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c4",
+   "type": "discovered",
+   "column": "c4",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c4"
+    ],
+    [
+     "r03",
+     "c4"
+    ],
+    [
+     "r04",
+     "c4"
+    ]
+   ],
+   "printed": 42657,
+   "sum": 42657,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c5",
+   "type": "discovered",
+   "column": "c5",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c5"
+    ],
+    [
+     "r03",
+     "c5"
+    ],
+    [
+     "r04",
+     "c5"
+    ]
+   ],
+   "printed": 13135,
+   "sum": 13134,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c6",
+   "type": "discovered",
+   "column": "c6",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c6"
+    ],
+    [
+     "r03",
+     "c6"
+    ],
+    [
+     "r04",
+     "c6"
+    ]
+   ],
+   "printed": 105409,
+   "sum": 105409,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c7",
+   "type": "discovered",
+   "column": "c7",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c7"
+    ],
+    [
+     "r03",
+     "c7"
+    ],
+    [
+     "r04",
+     "c7"
+    ]
+   ],
+   "printed": 21355,
+   "sum": 21355,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c8",
+   "type": "discovered",
+   "column": "c8",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c8"
+    ],
+    [
+     "r03",
+     "c8"
+    ],
+    [
+     "r04",
+     "c8"
+    ]
+   ],
+   "printed": 39607,
+   "sum": 39607,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r02:c9",
+   "type": "discovered",
+   "column": "c9",
+   "target": "r02",
+   "terms": [
+    "r03",
+    "r04"
+   ],
+   "explain": "単体 =  + 非金利収支",
+   "cells": [
+    [
+     "r02",
+     "c9"
+    ],
+    [
+     "r03",
+     "c9"
+    ],
+    [
+     "r04",
+     "c9"
+    ]
+   ],
+   "status": "skip",
+   "reason": "missing cell"
+  },
+  {
+   "id": "discovered:r01:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c1"
+    ],
+    [
+     "r02",
+     "c1"
+    ],
+    [
+     "r05",
+     "c1"
+    ]
+   ],
+   "printed": 56049,
+   "sum": 56048,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c2"
+    ],
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r05",
+     "c2"
+    ]
+   ],
+   "printed": 111572,
+   "sum": 111571,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c3",
+   "type": "discovered",
+   "column": "c3",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c3"
+    ],
+    [
+     "r02",
+     "c3"
+    ],
+    [
+     "r05",
+     "c3"
+    ]
+   ],
+   "printed": 50894,
+   "sum": 50894,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c4",
+   "type": "discovered",
+   "column": "c4",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c4"
+    ],
+    [
+     "r02",
+     "c4"
+    ],
+    [
+     "r05",
+     "c4"
+    ]
+   ],
+   "printed": 47536,
+   "sum": 47535,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c5",
+   "type": "discovered",
+   "column": "c5",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c5"
+    ],
+    [
+     "r02",
+     "c5"
+    ],
+    [
+     "r05",
+     "c5"
+    ]
+   ],
+   "printed": 13141,
+   "sum": 13140,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c6",
+   "type": "discovered",
+   "column": "c6",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c6"
+    ],
+    [
+     "r02",
+     "c6"
+    ],
+    [
+     "r05",
+     "c6"
+    ]
+   ],
+   "printed": 353553,
+   "sum": 353552,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c7",
+   "type": "discovered",
+   "column": "c7",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c7"
+    ],
+    [
+     "r02",
+     "c7"
+    ],
+    [
+     "r05",
+     "c7"
+    ]
+   ],
+   "printed": 28245,
+   "sum": 28244,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c8",
+   "type": "discovered",
+   "column": "c8",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c8"
+    ],
+    [
+     "r02",
+     "c8"
+    ],
+    [
+     "r05",
+     "c8"
+    ]
+   ],
+   "printed": 19790,
+   "sum": 19791,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c9",
+   "type": "discovered",
+   "column": "c9",
+   "target": "r01",
+   "terms": [
+    "r02",
+    "r05"
+   ],
+   "explain": "連結業務粗利益 = 単体 + 子会社等",
+   "cells": [
+    [
+     "r01",
+     "c9"
+    ],
+    [
+     "r02",
+     "c9"
+    ],
+    [
+     "r05",
+     "c9"
+    ]
+   ],
+   "status": "skip",
+   "reason": "missing cell"
+  },
+  {
+   "id": "discovered:r01:c1",
+   "type": "discovered",
+   "column": "c1",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c1"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r07",
+     "c1"
+    ]
+   ],
+   "printed": 56049,
+   "sum": 56048,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c2",
+   "type": "discovered",
+   "column": "c2",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c2"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r07",
+     "c2"
+    ]
+   ],
+   "printed": 111572,
+   "sum": 111572,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c3",
+   "type": "discovered",
+   "column": "c3",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c3"
+    ],
+    [
+     "r06",
+     "c3"
+    ],
+    [
+     "r07",
+     "c3"
+    ]
+   ],
+   "printed": 50894,
+   "sum": 50894,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c4",
+   "type": "discovered",
+   "column": "c4",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c4"
+    ],
+    [
+     "r06",
+     "c4"
+    ],
+    [
+     "r07",
+     "c4"
+    ]
+   ],
+   "printed": 47536,
+   "sum": 47535,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c5",
+   "type": "discovered",
+   "column": "c5",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c5"
+    ],
+    [
+     "r06",
+     "c5"
+    ],
+    [
+     "r07",
+     "c5"
+    ]
+   ],
+   "printed": 13141,
+   "sum": 13140,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c6",
+   "type": "discovered",
+   "column": "c6",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c6"
+    ],
+    [
+     "r06",
+     "c6"
+    ],
+    [
+     "r07",
+     "c6"
+    ]
+   ],
+   "printed": 353553,
+   "sum": 353552,
+   "gap": 1,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c7",
+   "type": "discovered",
+   "column": "c7",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c7"
+    ],
+    [
+     "r06",
+     "c7"
+    ],
+    [
+     "r07",
+     "c7"
+    ]
+   ],
+   "printed": 28245,
+   "sum": 28245,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c8",
+   "type": "discovered",
+   "column": "c8",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c8"
+    ],
+    [
+     "r06",
+     "c8"
+    ],
+    [
+     "r07",
+     "c8"
+    ]
+   ],
+   "printed": 19790,
+   "sum": 19791,
+   "gap": -1,
+   "p": 0.5,
+   "allowed": [
+    -1,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered:r01:c9",
+   "type": "discovered",
+   "column": "c9",
+   "target": "r01",
+   "terms": [
+    "r06",
+    "r07"
+   ],
+   "explain": "連結業務粗利益 = 経費 + 連結実質業務純益",
+   "cells": [
+    [
+     "r01",
+     "c9"
+    ],
+    [
+     "r06",
+     "c9"
+    ],
+    [
+     "r07",
+     "c9"
+    ]
+   ],
+   "printed": 569210,
+   "sum": 569210,
+   "gap": 0,
+   "p": 0.5,
+   "allowed": [
+    0,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r01",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r01",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r01",
+     "c2"
+    ],
+    [
+     "r01",
+     "c3"
+    ],
+    [
+     "r01",
+     "c4"
+    ],
+    [
+     "r01",
+     "c5"
+    ]
+   ],
+   "printed": 111572,
+   "sum": 111571,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r02",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r02",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r02",
+     "c3"
+    ],
+    [
+     "r02",
+     "c4"
+    ],
+    [
+     "r02",
+     "c5"
+    ]
+   ],
+   "printed": 100903,
+   "sum": 100902,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r03",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r03",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r03",
+     "c3"
+    ],
+    [
+     "r03",
+     "c4"
+    ],
+    [
+     "r03",
+     "c5"
+    ]
+   ],
+   "printed": 2581,
+   "sum": 2581,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r04",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r04",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r04",
+     "c3"
+    ],
+    [
+     "r04",
+     "c4"
+    ],
+    [
+     "r04",
+     "c5"
+    ]
+   ],
+   "printed": 98322,
+   "sum": 98320,
+   "gap": 2,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r05",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r05",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r05",
+     "c3"
+    ],
+    [
+     "r05",
+     "c4"
+    ],
+    [
+     "r05",
+     "c5"
+    ]
+   ],
+   "printed": 10668,
+   "sum": 10667,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r06",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r06",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r06",
+     "c3"
+    ],
+    [
+     "r06",
+     "c4"
+    ],
+    [
+     "r06",
+     "c5"
+    ]
+   ],
+   "printed": 39426,
+   "sum": 39425,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r07",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r07",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r07",
+     "c3"
+    ],
+    [
+     "r07",
+     "c4"
+    ],
+    [
+     "r07",
+     "c5"
+    ]
+   ],
+   "printed": 72146,
+   "sum": 72144,
+   "gap": 2,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r08",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r08",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r08",
+     "c2"
+    ],
+    [
+     "r08",
+     "c3"
+    ],
+    [
+     "r08",
+     "c4"
+    ],
+    [
+     "r08",
+     "c5"
+    ]
+   ],
+   "printed": 11767,
+   "sum": 11766,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r09",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r09",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r09",
+     "c2"
+    ],
+    [
+     "r09",
+     "c3"
+    ],
+    [
+     "r09",
+     "c4"
+    ],
+    [
+     "r09",
+     "c5"
+    ]
+   ],
+   "printed": 6555,
+   "sum": 6554,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r10",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r10",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r10",
+     "c3"
+    ],
+    [
+     "r10",
+     "c4"
+    ],
+    [
+     "r10",
+     "c5"
+    ]
+   ],
+   "printed": 4446,
+   "sum": 4446,
+   "gap": 0,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 百万円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = segment_information"
+  },
+  {
+   "id": "header:period",
+   "status": "pass",
+   "explain": "period = 2023-03-31 (from the title: the columns are not periods)"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:label:r03",
+   "status": "fail",
+   "target": "r03",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:cells:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "非金利収支: no value or '－' in ['c9']"
+  },
+  {
+   "id": "structure:cells:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": "子会社等: no value or '－' in ['c9']"
+  },
+  {
+   "id": "structure:hierarchy",
+   "status": "warn",
+   "explain": "3 totals are printed above their parts, but the reader kept no indentation: the row hierarchy is not checked"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {},
+  "sign": {
+   "pass": 4
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "warn": 3
+  }
+ },
+ "coverage": {
+  "value_cells": 4,
+  "in_some_check": 0,
+  "ratio": 0.0,
+  "uncovered": [
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "127 △39 87"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "318,192"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "58,262"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "50,248"
+   }
+  ]
+ },
+ "verdict": "checks_pass_partial_coverage",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sign:r03:c1",
+   "type": "sign",
+   "target": "r03",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r04:c1",
+   "type": "sign",
+   "target": "r04",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r05:c1",
+   "type": "sign",
+   "target": "r05",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r07:c1",
+   "type": "sign",
+   "target": "r07",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:open:r01",
+   "status": "warn",
+   "target": "r01",
+   "explain": "section 資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物 減儲償却累計額 建物（純額） 工具、器具及び備品 減儲償却累計額 工具、器具及び備品（純額） 土地 その他 減儲償却累計額 その他（純額） 有形固定資産合計 無形固定資産 ソフトウェア のれん その他 無形固定資産合計 投資その他の資産 投資有価証券 縁延税金資産 その他 貸倒引当金 投資その他の資産合計 固定資産合計 資産合計 2,912,067 2,015,202 118,983 △23,054 5,023,198 has no total on this page"
+  },
+  {
+   "id": "structure:open:r02",
+   "status": "warn",
+   "target": "r02",
+   "explain": "section 213,940 △45,420 168,519 318,663 △170,412 148,251 1,333 has no total on this page"
+  },
+  {
+   "id": "structure:open:r06",
+   "status": "warn",
+   "target": "r06",
+   "explain": "section 723,066 156,052 937,381 has no total on this page"
+  }
+ ]
+}

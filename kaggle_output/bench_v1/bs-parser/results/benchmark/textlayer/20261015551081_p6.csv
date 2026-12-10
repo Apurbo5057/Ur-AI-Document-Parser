@@ -1,0 +1,18 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2026-02-28,value_2026-08-31
+r01,0,section,,資産の部,資産の部,Assets,千円,,
+r02,1,section,r01,資産の部/流動資産,流動資産,Current assets,千円,,
+r03,2,item,r02,資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,千円,855904,951957
+r04,2,item,r02,資産の部/流動資産/売掛金及び契約資産,売掛金及び契約資産,,千円,247213,267685
+r05,2,item,r02,資産の部/流動資産/貯蔵品,貯蔵品,,千円,152,1934
+r06,2,item,r02,資産の部/流動資産/その他,その他,Other,千円,33817,27057
+r07,2,item,r02,資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-6,-8
+r08,2,total,r02,資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,千円,1137081,1248626
+r09,1,section,r01,資産の部/固定資産,固定資産,Non-current assets,千円,,
+r10,2,item,r09,資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",千円,27662,24207
+r11,2,section,r09,資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,千円,,
+r12,3,item,r11,資産の部/固定資産/無形固定資産/ソフトウエア,ソフトウエア,Software,千円,27304,12719
+r13,3,item,r11,資産の部/固定資産/無形固定資産/その他,その他,Other,千円,1172,1172
+r14,3,total,r11,資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,千円,28476,13891
+r15,2,item,r09,資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,千円,164745,140737
+r16,2,total,r09,資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,千円,220884,178836
+r17,1,total,r01,資産の部/資産合計,資産合計,Total assets,千円,1357966,1427462

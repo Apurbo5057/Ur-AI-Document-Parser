@@ -1,0 +1,46 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-11-30,value_2026-08-31
+r01,,section,,(単位:千円),（単位：千円）,,千円,,
+r02,,section,r01,(単位:千円)/資産の部,資産の部,Assets,千円,,
+r03,,section,r02,(単位:千円)/資産の部/流動資産,流動資産,Current assets,千円,,
+r04,,item,r03,(単位:千円)/資産の部/流動資産/現金及び預金,現金及び預金,Cash and deposits,千円,1212523,1900084
+r05,,item,r03,(単位:千円)/資産の部/流動資産/受取手形及び売掛金,受取手形及び売掛金,Notes and accounts receivable - trade,千円,3064776,1792763
+r06,,item,r03,(単位:千円)/資産の部/流動資産/電子記録償権,電子記録償権,,千円,230407,227705
+r07,,item,r03,(単位:千円)/資産の部/流動資産/商品及び製品,商品及び製品,Merchandise and finished goods,千円,1051054,1470547
+r08,,item,r03,(単位:千円)/資産の部/流動資産/仕掛品,仕掛品,Work in process,千円,317915,417542
+r09,,item,r03,(単位:千円)/資産の部/流動資産/原材料及び貯蔵品,原材料及び貯蔵品,Raw materials and supplies,千円,450367,525165
+r10,,item,r03,(単位:千円)/資産の部/流動資産/その他,その他,Other,千円,50107,111220
+r11,,item,r03,(単位:千円)/資産の部/流動資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-5601,-3434
+r12,,total,r03,(単位:千円)/資産の部/流動資産/流動資産合計,流動資産合計,Total current assets,千円,6371550,6441593
+r13,,section,r02,(単位:千円)/資産の部/固定資産,固定資産,Non-current assets,千円,,
+r14,,section,r13,(単位:千円)/資産の部/固定資産/有形固定資産,有形固定資産,"Property, plant and equipment",千円,,
+r15,,item,r14,(単位:千円)/資産の部/固定資産/有形固定資産/機械装置及び運搬具(純額),機械装置及び運搬具（純額）,"Machinery, equipment and vehicles, net",千円,1305150,1182385
+r16,,item,r14,(単位:千円)/資産の部/固定資産/有形固定資産/その他(純額),その他（純額）,"Other, net",千円,1030183,1068971
+r17,,total,r14,(単位:千円)/資産の部/固定資産/有形固定資産/有形固定資産合計,有形固定資産合計,"Total property, plant and equipment",千円,2335333,2251356
+r18,,section,r13,(単位:千円)/資産の部/固定資産/無形固定資産,無形固定資産,Intangible assets,千円,,
+r19,,item,r18,(単位:千円)/資産の部/固定資産/無形固定資産/その他,その他,Other,千円,9687,9157
+r20,,total,r18,(単位:千円)/資産の部/固定資産/無形固定資産/無形固定資産合計,無形固定資産合計,Total intangible assets,千円,9687,9157
+r21,,section,r13,(単位:千円)/資産の部/固定資産/投資その他の資産,投資その他の資産,Investments and other assets,千円,,
+r22,,item,r21,(単位:千円)/資産の部/固定資産/投資その他の資産/その他,その他,Other,千円,152809,265668
+r23,,item,r21,(単位:千円)/資産の部/固定資産/投資その他の資産/貸倒引当金,貸倒引当金,Allowance for doubtful accounts,千円,-1300,-1300
+r24,,total,r21,(単位:千円)/資産の部/固定資産/投資その他の資産/投資その他の資産合計,投資その他の資産合計,Total investments and other assets,千円,151509,264368
+r25,,total,r13,(単位:千円)/資産の部/固定資産/固定資産合計,固定資産合計,Total non-current assets,千円,2496531,2524883
+r26,,total,r02,(単位:千円)/資産の部/資産合計,資産合計,Total assets,千円,8868081,8966477
+r27,,section,r01,(単位:千円)/負債の部,負債の部,Liabilities,千円,,
+r28,,section,r27,(単位:千円)/負債の部/流動負債,流動負債,Current liabilities,千円,,
+r29,,item,r28,(単位:千円)/負債の部/流動負債/支払手形及び買掛金,支払手形及び買掛金,Notes and accounts payable - trade,千円,1197504,1335200
+r30,,item,r28,(単位:千円)/負債の部/流動負債/電子記録償務,電子記録償務,,千円,113760,151191
+r31,,item,r28,(単位:千円)/負債の部/流動負債/短期借入金,短期借入金,Short-term borrowings,千円,2160000,1970000
+r32,,item,r28,(単位:千円)/負債の部/流動負債/1年内返済予定の長期借入金,1年内返済予定の長期借入金,Current portion of long-term borrowings,千円,99666,226228
+r33,,item,r28,(単位:千円)/負債の部/流動負債/未払金,未払金,Accounts payable - other,千円,339888,307944
+r34,,item,r28,(単位:千円)/負債の部/流動負債/未払法人税等,未払法人税等,Income taxes payable,千円,37973,46142
+r35,,item,r28,(単位:千円)/負債の部/流動負債/未払消費税等,未払消費税等,,千円,58006,
+r36,,item,r28,(単位:千円)/負債の部/流動負債/賞与引当金,賞与引当金,Provision for bonuses,千円,,97312
+r37,,item,r28,(単位:千円)/負債の部/流動負債/役員賞与引当金,役員賞与引当金,,千円,18600,12866
+r38,,item,r28,(単位:千円)/負債の部/流動負債/その他,その他,Other,千円,250934,96606
+r39,,total,r28,(単位:千円)/負債の部/流動負債/流動負債合計,流動負債合計,Total current liabilities,千円,4276334,4243492
+r40,,section,r27,(単位:千円)/負債の部/固定負債,固定負債,Non-current liabilities,千円,,
+r41,,item,r40,(単位:千円)/負債の部/固定負債/長期借入金,長期借入金,Long-term borrowings,千円,1255668,1053497
+r42,,item,r40,(単位:千円)/負債の部/固定負債/役員退職懲罰引当金,役員退職懲罰引当金,,千円,101553,95894
+r43,,item,r40,(単位:千円)/負債の部/固定負債/その他,その他,Other,千円,101012,133417
+r44,,total,r40,(単位:千円)/負債の部/固定負債/固定負債合計,固定負債合計,Total non-current liabilities,千円,1458234,1282809
+r45,,total,r27,(単位:千円)/負債の部/負債合計,負債合計,Total liabilities,千円,5734568,5526301

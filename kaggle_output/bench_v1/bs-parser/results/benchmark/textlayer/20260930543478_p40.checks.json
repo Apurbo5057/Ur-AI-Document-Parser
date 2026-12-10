@@ -1,0 +1,406 @@
+{
+ "rounding": {
+  "mode_used": "exact",
+  "inferred": "exact",
+  "log_likelihood": {
+   "exact": -0.12,
+   "truncate": -35.87,
+   "round": -3.62
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 6
+  },
+  "sign": {},
+  "header": {
+   "fail": 4
+  },
+  "structure": {
+   "fail": 1,
+   "warn": 6
+  }
+ },
+ "coverage": {
+  "value_cells": 35,
+  "in_some_check": 34,
+  "ratio": 0.971,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "ニデック㈱2026年３月期決算短信"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "sum:r27:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r27",
+   "terms": [
+    "r16",
+    "r26"
+   ],
+   "explain": "資産合計 = sum of 資産の部 lines",
+   "cells": [
+    [
+     "r27",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r26",
+     "c1"
+    ]
+   ],
+   "printed": 2919765,
+   "sum": 2919765,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r27:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r27",
+   "terms": [
+    "r16",
+    "r26"
+   ],
+   "explain": "資産合計 = sum of 資産の部 lines",
+   "cells": [
+    [
+     "r27",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r26",
+     "c2"
+    ]
+   ],
+   "printed": 3107621,
+   "sum": 3107621,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r16:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r16",
+   "terms": [
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15"
+   ],
+   "explain": "流動資産合計 = sum of 流動資産 lines",
+   "cells": [
+    [
+     "r16",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ]
+   ],
+   "printed": 1566465,
+   "sum": 1566465,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r16:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r16",
+   "terms": [
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15"
+   ],
+   "explain": "流動資産合計 = sum of 流動資産 lines",
+   "cells": [
+    [
+     "r16",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ]
+   ],
+   "printed": 2274898,
+   "sum": 2274898,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r26:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r26",
+   "terms": [
+    "r18",
+    "r19",
+    "r20",
+    "r21",
+    "r22",
+    "r23",
+    "r24",
+    "r25"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r26",
+     "c1"
+    ],
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r19",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ]
+   ],
+   "printed": 1353300,
+   "sum": 1353300,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r26:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r26",
+   "terms": [
+    "r18",
+    "r19",
+    "r20",
+    "r21",
+    "r22",
+    "r23",
+    "r24",
+    "r25"
+   ],
+   "explain": "非流動資産合計 = sum of 非流動資産 lines",
+   "cells": [
+    [
+     "r26",
+     "c2"
+    ],
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r19",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ]
+   ],
+   "printed": 832723,
+   "sum": 832723,
+   "gap": 0,
+   "p": 1.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "fail",
+   "explain": "unit = None"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period",
+   "status": "fail",
+   "explain": "period = None (from the title: the columns are not periods)"
+  },
+  {
+   "id": "header:columns",
+   "status": "fail",
+   "explain": "every number column has a heading"
+  },
+  {
+   "id": "structure:cells:r01",
+   "status": "fail",
+   "target": "r01",
+   "explain": "ニデック㈱2026年３月期決算短信: no value or '－' in ['c2']"
+  },
+  {
+   "id": "structure:open:r02",
+   "status": "warn",
+   "target": "r02",
+   "explain": "section ４４４４４．．．．．連連連連連結結結結結財財財財財務務務務務諸諸諸諸諸表表表表表及及及及及びびびびび主主主主主ななななな注注注注注記記記記記 has no total on this page"
+  },
+  {
+   "id": "structure:open:r03",
+   "status": "warn",
+   "target": "r03",
+   "explain": "section （（（（（１１１１１）））））連連連連連結結結結結財財財財財政政政政政状状状状状態態態態態計計計計計算算算算算書書書書書 has no total on this page"
+  },
+  {
+   "id": "structure:open:r04",
+   "status": "warn",
+   "target": "r04",
+   "explain": "section （単位：百万円） has no total on this page"
+  },
+  {
+   "id": "structure:open:r05",
+   "status": "warn",
+   "target": "r05",
+   "explain": "section 前連結会計年度当連結会計年度 has no total on this page"
+  },
+  {
+   "id": "structure:open:r06",
+   "status": "warn",
+   "target": "r06",
+   "explain": "section （2025年３月31日）（2026年３月31日） has no total on this page"
+  },
+  {
+   "id": "structure:open:r07",
+   "status": "warn",
+   "target": "r07",
+   "explain": "section （修正再表示後） has no total on this page"
+  }
+ ]
+}

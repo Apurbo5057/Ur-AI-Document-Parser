@@ -1,0 +1,442 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {},
+  "sign": {
+   "fail": 3
+  },
+  "header": {
+   "pass": 2,
+   "fail": 2
+  },
+  "structure": {
+   "fail": 33
+  }
+ },
+ "coverage": {
+  "value_cells": 83,
+  "in_some_check": 0,
+  "ratio": 0.0,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 投資その他の資産 固定資産合計 資産合計 負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 リース債務 未払法人税等 契約負債 賞与引当金 その他 流動負債合計 固定負債 長期借入金 リース債務 帳延税金負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 その他の包括利益累計額 為替換算調整期定 その他の包括利益累計額合計"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 投資その他の資産 固定資産合計 資産合計 負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 リース債務 未払法人税等 契約負債 賞与引当金 その他 流動負債合計 固定負債 長期借入金 リース債務 帳延税金負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 その他の包括利益累計額 為替換算調整期定 その他の包括利益累計額合計"
+   },
+   {
+    "row": "r01",
+    "column": "c3",
+    "label": "資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 投資その他の資産 固定資産合計 資産合計 負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 リース債務 未払法人税等 契約負債 賞与引当金 その他 流動負債合計 固定負債 長期借入金 リース債務 帳延税金負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 その他の包括利益累計額 為替換算調整期定 その他の包括利益累計額合計"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r02",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r05",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r10",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r11",
+    "column": "c3",
+    "label": ""
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": ""
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r01",
+   "column": "c1",
+   "label": "資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 投資その他の資産 固定資産合計 資産合計 負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 リース債務 未払法人税等 契約負債 賞与引当金 その他 流動負債合計 固定負債 長期借入金 リース債務 帳延税金負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 その他の包括利益累計額 為替換算調整期定 その他の包括利益累計額合計",
+   "text": "4,987,515"
+  },
+  {
+   "row": "r01",
+   "column": "c2",
+   "label": "資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 投資その他の資産 固定資産合計 資産合計 負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 リース債務 未払法人税等 契約負債 賞与引当金 その他 流動負債合計 固定負債 長期借入金 リース債務 帳延税金負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 その他の包括利益累計額 為替換算調整期定 その他の包括利益累計額合計",
+   "text": "4,674,487"
+  },
+  {
+   "row": "r01",
+   "column": "c3",
+   "label": "資産の部 流動資産 現金及び預金 売掛金及び契約資産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 投資その他の資産 固定資産合計 資産合計 負債の部 流動負債 買掛金 1年内返済予定の長期借入金 未払金 リース債務 未払法人税等 契約負債 賞与引当金 その他 流動負債合計 固定負債 長期借入金 リース債務 帳延税金負債 その他 固定負債合計 負債合計 純資産の部 株主資本 資本金 資本剩余金 利益剩余金 自己株式 株主資本合計 その他の包括利益累計額 為替換算調整期定 その他の包括利益累計額合計",
+   "text": "2,177,383"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c3",
+   "type": "sign",
+   "target": "r01",
+   "column": "c3",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = interim_consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "fail",
+   "explain": "periods = ['2026-02-28', '2026-08-31', None]"
+  },
+  {
+   "id": "header:period_order",
+   "status": "fail",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:label:r02",
+   "status": "fail",
+   "target": "r02",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:cells:r02",
+   "status": "fail",
+   "target": "r02",
+   "explain": ": no value or '－' in ['c1']"
+  },
+  {
+   "id": "structure:label:r03",
+   "status": "fail",
+   "target": "r03",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:cells:r03",
+   "status": "fail",
+   "target": "r03",
+   "explain": ": no value or '－' in ['c1']"
+  },
+  {
+   "id": "structure:label:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:cells:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": ": no value or '－' in ['c1']"
+  },
+  {
+   "id": "structure:label:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:cells:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": ": no value or '－' in ['c1']"
+  },
+  {
+   "id": "structure:label:r06",
+   "status": "fail",
+   "target": "r06",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r07",
+   "status": "fail",
+   "target": "r07",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r08",
+   "status": "fail",
+   "target": "r08",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r09",
+   "status": "fail",
+   "target": "r09",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r10",
+   "status": "fail",
+   "target": "r10",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r11",
+   "status": "fail",
+   "target": "r11",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r12",
+   "status": "fail",
+   "target": "r12",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r13",
+   "status": "fail",
+   "target": "r13",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r14",
+   "status": "fail",
+   "target": "r14",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r15",
+   "status": "fail",
+   "target": "r15",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r16",
+   "status": "fail",
+   "target": "r16",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r17",
+   "status": "fail",
+   "target": "r17",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r18",
+   "status": "fail",
+   "target": "r18",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r19",
+   "status": "fail",
+   "target": "r19",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r20",
+   "status": "fail",
+   "target": "r20",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r21",
+   "status": "fail",
+   "target": "r21",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r22",
+   "status": "fail",
+   "target": "r22",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r23",
+   "status": "fail",
+   "target": "r23",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r24",
+   "status": "fail",
+   "target": "r24",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r25",
+   "status": "fail",
+   "target": "r25",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r26",
+   "status": "fail",
+   "target": "r26",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r27",
+   "status": "fail",
+   "target": "r27",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r28",
+   "status": "fail",
+   "target": "r28",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r29",
+   "status": "fail",
+   "target": "r29",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r30",
+   "status": "fail",
+   "target": "r30",
+   "explain": "a row of numbers without a label"
+  }
+ ]
+}

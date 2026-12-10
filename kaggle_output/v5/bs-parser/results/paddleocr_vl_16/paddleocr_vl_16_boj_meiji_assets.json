@@ -1,0 +1,600 @@
+{
+ "schema": "bsparse/0.1",
+ "source": {
+  "reader": "vlm:paddleocr_vl_16_boj_meiji_assets",
+  "file": "boj_meiji_assets.md"
+ },
+ "meta": {
+  "amendment": null,
+  "section_raw": null,
+  "title_raw": null,
+  "statement": null,
+  "unit_raw": null,
+  "unit_scale": null,
+  "currency": "JPY",
+  "period_raw": null,
+  "period_end": null
+ },
+ "columns": [
+  {
+   "id": "c1",
+   "header_raw": "明治 15年12月",
+   "header_path": [
+    "明治 15年12月"
+   ],
+   "period_end": "1882-12-31",
+   "role": null
+  },
+  {
+   "id": "c2",
+   "header_raw": "16年12月",
+   "header_path": [
+    "16年12月"
+   ],
+   "period_end": "1883-12-31",
+   "role": null
+  },
+  {
+   "id": "c3",
+   "header_raw": "17年12月",
+   "header_path": [
+    "17年12月"
+   ],
+   "period_end": "1884-12-31",
+   "role": null
+  },
+  {
+   "id": "c4",
+   "header_raw": "18年12月",
+   "header_path": [
+    "18年12月"
+   ],
+   "period_end": "1885-12-31",
+   "role": null
+  }
+ ],
+ "rows": [
+  {
+   "label": "(資 座)",
+   "cells": {},
+   "id": "r01",
+   "kind": "section",
+   "parent": null,
+   "path": "(資座)",
+   "label_en": null
+  },
+  {
+   "label": "1. 地 金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "35",
+     "value": 35,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r02",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/1.地金",
+   "label_en": null
+  },
+  {
+   "label": "金 地 金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    }
+   },
+   "id": "r03",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/金地金",
+   "label_en": null
+  },
+  {
+   "label": "2. 現 金",
+   "cells": {
+    "c1": {
+     "text": "① 715",
+     "value": 715,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "①"
+     ]
+    },
+    "c2": {
+     "text": "2,265",
+     "value": 2265,
+     "nil": false,
+     "negative": false
+    },
+    "c3": {
+     "text": "3,279",
+     "value": 3279,
+     "nil": false,
+     "negative": false
+    },
+    "c4": {
+     "text": "9,041",
+     "value": 9041,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r04",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/2.現金",
+   "label_en": null
+  },
+  {
+   "label": "3. 国庫金・官金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "3,997",
+     "value": 3997,
+     "nil": false,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "11,404",
+     "value": 11404,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r05",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/3.国庫金・官金",
+   "label_en": null
+  },
+  {
+   "label": "(1)国 庫 貸 付 金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "② 3,997",
+     "value": 3997,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "②"
+     ]
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "⑥ 11,404",
+     "value": 11404,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "⑥"
+     ]
+    }
+   },
+   "id": "r06",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(1)国庫貸付金",
+   "label_en": null
+  },
+  {
+   "label": "(2)地金銀正貨買上基預け金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    }
+   },
+   "id": "r07",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(2)地金銀正貨買上基預け金",
+   "label_en": null
+  },
+  {
+   "label": "(3)朝鮮政府貸渡金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    }
+   },
+   "id": "r08",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(3)朝鮮政府貸渡金",
+   "label_en": null
+  },
+  {
+   "label": "(4)寄 託 預 け 金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    }
+   },
+   "id": "r09",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(4)寄託預け金",
+   "label_en": null
+  },
+  {
+   "label": "4. 政 府 貸 出",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,020",
+     "value": 1020,
+     "nil": false,
+     "negative": false
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "1,000",
+     "value": 1000,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r10",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/4.政府貸出",
+   "label_en": null
+  },
+  {
+   "label": "(1)政 府 貸 付 金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "③ 1,000",
+     "value": 1000,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "③"
+     ]
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "⑦ 1,000",
+     "value": 1000,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "⑦"
+     ]
+    }
+   },
+   "id": "r11",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(1)政府貸付金",
+   "label_en": null
+  },
+  {
+   "label": "(2)政 府 法 定 貸 上 金",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "④ 20",
+     "value": 20,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "④"
+     ]
+    },
+    "c3": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c4": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    }
+   },
+   "id": "r12",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(2)政府法定貸上金",
+   "label_en": null
+  },
+  {
+   "label": "5. 民 間 貸 出",
+   "cells": {
+    "c1": {
+     "text": "477",
+     "value": 477,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "1,248",
+     "value": 1248,
+     "nil": false,
+     "negative": false
+    },
+    "c3": {
+     "text": "3,404",
+     "value": 3404,
+     "nil": false,
+     "negative": false
+    },
+    "c4": {
+     "text": "3,933",
+     "value": 3933,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r13",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/5.民間貸出",
+   "label_en": null
+  },
+  {
+   "label": "(1)定 期 貸",
+   "cells": {
+    "c1": {
+     "text": "477",
+     "value": 477,
+     "nil": false,
+     "negative": false
+    },
+    "c2": {
+     "text": "692",
+     "value": 692,
+     "nil": false,
+     "negative": false
+    },
+    "c3": {
+     "text": "1,021",
+     "value": 1021,
+     "nil": false,
+     "negative": false
+    },
+    "c4": {
+     "text": "2,586",
+     "value": 2586,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r14",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(1)定期貸",
+   "label_en": null
+  },
+  {
+   "label": "(2)当 座 貸",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c3": {
+     "text": "③ 392",
+     "value": 392,
+     "nil": false,
+     "negative": false,
+     "notes": [
+      "③"
+     ]
+    },
+    "c4": {
+     "text": "32",
+     "value": 32,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r15",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(2)当座貸",
+   "label_en": null
+  },
+  {
+   "label": "(3)割 引 手 形",
+   "cells": {
+    "c1": {
+     "text": "—",
+     "value": null,
+     "nil": true,
+     "negative": false
+    },
+    "c2": {
+     "text": "556",
+     "value": 556,
+     "nil": false,
+     "negative": false
+    },
+    "c3": {
+     "text": "1,991",
+     "value": 1991,
+     "nil": false,
+     "negative": false
+    },
+    "c4": {
+     "text": "1,315",
+     "value": 1315,
+     "nil": false,
+     "negative": false
+    }
+   },
+   "id": "r16",
+   "kind": "item",
+   "parent": "r01",
+   "path": "(資座)/(3)割引手形",
+   "label_en": null
+  }
+ ],
+ "warnings": [],
+ "structure_from": "labels"
+}

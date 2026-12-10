@@ -1,0 +1,249 @@
+% Short report for the Ur AI take-home.
+% Build (from this folder): xelatex report.tex && xelatex report.tex
+% Every number here comes from results/ (benchmark: results/benchmark/summary.json and pages.json;
+% stress test: results/inject_errors.md).
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=17mm,bottom=17mm,left=21mm,right=21mm,footskip=8mm]{geometry}
+
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{xeCJK}
+\setmainfont{LibertinusSerif}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-Semibold,
+  ItalicFont=*-Italic, BoldItalicFont=*-SemiboldItalic]
+\setsansfont{FiraSans}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-SemiBold,
+  ItalicFont=*-Italic, BoldItalicFont=*-SemiBoldItalic, Scale=0.94]
+\setmonofont{FiraMono}[Extension=.otf, UprightFont=*-Regular, Scale=0.86]
+\setmathfont{LibertinusMath-Regular.otf}
+\setCJKmainfont{HaranoAjiMincho}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-Bold]
+\setCJKsansfont{HaranoAjiGothic}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-Bold]
+\setCJKmonofont{HaranoAjiGothic-Regular.otf}
+% Curly quotes and dashes are Western here.
+\xeCJKDeclareCharClass{Default}{"2013, "2014, "2018, "2019, "201C, "201D}
+% △ (a negative amount) comes from the Japanese font in every family, including the code font.
+\xeCJKDeclareCharClass{CJK}{"25B2, "25B3}
+\usepackage{fancyvrb}
+
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs,tabularx,array,makecell}
+\usepackage[skip=4pt,font={small,sf},labelfont=bf,labelsep=period]{caption}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+
+\definecolor{inkA}{HTML}{2F6FA7}  % reader A blue, as in the architecture figure
+\definecolor{inkH}{HTML}{C62828}  % problems the checker flagged
+\definecolor{gapc}{HTML}{B26A00}  % sums that are not exact but within what rounding allows
+\definecolor{ink}{HTML}{1F2A37}\definecolor{muted}{HTML}{5B6573}
+
+\usepackage[colorlinks=true,linkcolor=inkA,urlcolor=inkA,
+  pdftitle={Tables that check themselves},pdfauthor={Mosharaf Hossain Apurbo}]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\makeatletter\setlength{\@fptop}{0pt}\makeatother  % a page of figures starts at the top
+\titleformat{\section}{\sffamily\bfseries\color{ink}\large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{1pt}
+\setlist{nosep,leftmargin=1.2em,itemsep=3pt,topsep=2pt}
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\sffamily\scriptsize\color{muted}\thepage}
+
+\begin{document}
+
+{\sffamily\bfseries\fontsize{21}{24}\selectfont\color{ink}Tables that check themselves}\par\vspace{4pt}
+{\sffamily\small\color{muted}Ur AI take-home\,·\,Mosharaf Hossain Apurbo\,·\,2105057@ugrad.cse.buet.ac.bd\,·\,23 October
+2026\,·\,code and every result: the \texttt{bs-parser} repository}\par\vspace{8pt}
+
+\textbf{In short.} The page you sent comes out exactly right: 43 rows in 5 levels, all 72 numbers with their signs,
+and the two figures it marks as corrected (Figure~\ref{fig:sample}). Two independent readings agree on every cell, one
+from the PDF's text layer and one from the page image alone, and all 20 sums on the page check out. On 58 held-out
+balance-sheet pages from 30 other companies, the text-layer reader got 50 pages exactly right (2,970 of 2,972 numbers)
+and never passed a wrong page. It was cautious, though: it accepted 27 pages and sent 31 to review, 23 of them
+needlessly. A state-of-the-art image model read all 2,972 numbers right, yet 7 of its wrong pages passed the checks,
+all because of wrong characters in row names: sums cannot see spelling. Scope: balance sheets only, and the XBRL told
+the parser where they were.
+
+\section*{The idea}
+For financial tables, a parser that is right most of the time is not enough. The dangerous case is a table that is
+wrong and looks fine. So I defined \emph{correct} strictly: every row name, parent row, number and header fact (unit,
+dates) must match the page. Then I built the parser around one question: can it tell when it is wrong, without an
+answer key? On a balance sheet it can, because almost every number is part of a sum. I don't read Japanese, so this
+suited me: the numbers have to add up, whatever the words say.
+
+Each page comes out as a table plus a verdict: \emph{verified}, or \emph{flagged} with the cells to re-read. The number
+I care about most is the \emph{silent-error rate}: pages marked verified that are actually wrong.
+
+\section*{How it works}
+\begin{itemize}
+\item \textbf{Reader A} uses the PDF's text layer: exact characters and positions, rebuilt into rows, columns and
+  hierarchy. No OCR, 0.15\,s per page on a CPU.
+\item \textbf{Reader B} reads the page image, for scans and screenshots. It runs PaddleOCR-VL-1.6's official pipeline
+  (layout detection, then a 0.9B VLM on each region), about 30\,s per page on a free Kaggle T4.
+\item \textbf{The checker} tests every sum on the page. Companies round or cut yen to the unit, so a total rarely equals
+  its printed parts. Instead of a fixed tolerance, I compute the exact gap the rounding allows (cutting $p$ positive and
+  $q$ negative parts gives a gap between $-q$ and $p-1$). The page's own gaps show which rounding the company used. For
+  tables that are not balance sheets, it finds the sums from the numbers alone.
+\item If the two readers disagree, the sums decide; ties go to a person.
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{../architecture/architecture.pdf}
+\caption{Two independent readers, one table format, and checks that need no answer key. Dashed boxes are planned.}
+\end{figure}
+
+\section*{The page you sent, parsed}
+Figure~\ref{fig:sample} is the complete output for your page, next to the page. For each page the parser writes a
+JSON table (the main output), the same table as Markdown and CSV, and a check report. Each row's level comes from how
+far its name is indented on the page, so 減価償却累計額 sits under the asset it reduces, and the (純額) row after it
+is that asset's net value. That structure is what lets the checker test gross + depreciation = net. PaddleOCR-VL-1.6,
+reading only the image, produced the same table, cell for cell.
+
+The check report (Figure~\ref{fig:samplechecks}) shows why the checks need the rounding model. The company cuts
+amounts to thousands of yen, so 13 of the 20 sums on this correct page are off by 1 to 3, and every gap is inside the
+range that cutting allows. A rule that totals must equal their parts would reject this page. The usual shortcut, a
+gap of at most the number of parts, passes it, but it is so loose that it misses more than half of units-digit
+misreads (next section).
+
+\begin{figure}[tp]
+\centering
+\begin{minipage}[t]{0.43\textwidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{page_full.png}\par\vspace{2pt}
+{\sffamily\footnotesize (a) The page you sent.\par}\vspace{14pt}
+{\sffamily\footnotesize\raggedright\setlist{leftmargin=1em,itemsep=1pt,topsep=2pt}\input{sample_summary.tex}\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\textwidth}
+\vspace{0pt}
+{\sffamily\scriptsize\setlength{\tabcolsep}{3pt}\input{sample_table.tex}}\par\vspace{2pt}
+{\sffamily\footnotesize\raggedright (b) The parser's table: every row at its level, signed values, and the kind of
+each row. Bold: totals. Underlined: the figures the page marks as corrected.\par}
+\end{minipage}
+\caption{The complete output for the page Ur AI sent.}\label{fig:sample}
+\end{figure}
+
+\begin{figure}[tp]
+\centering
+\begin{minipage}[t]{0.61\textwidth}
+\vspace{0pt}
+{\sffamily\scriptsize\setlength{\tabcolsep}{3pt}\input{sample_checks.tex}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\textwidth}
+\vspace{0pt}
+{\sffamily\footnotesize\raggedright (a) The check report. Gap: the printed total minus the sum of its printed parts.
+Each part is cut down to thousands of yen, so a total may sit a little above its parts; the allowed range follows
+from how many parts are positive and negative. Amber: sums that are not exact but allowed.\par}
+\end{minipage}\par\vspace{10pt}
+\begin{minipage}[t]{0.63\textwidth}
+\vspace{0pt}
+\input{output_row.tex}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.34\textwidth}
+\vspace{0pt}
+{\sffamily\footnotesize\raggedright (b) One indented row of the JSON output (abridged): its parent, the row it
+adjusts, its path in the hierarchy, its signed values, and the box each value came from on the page.\par}
+\end{minipage}
+\caption{How the page Ur AI sent was checked, and what the JSON output holds.}\label{fig:samplechecks}
+\end{figure}
+
+\section*{Does the checker work?}
+On the sample page, I injected every realistic single reading error into the correct table, one at a time (1,851
+cases). The checker caught 97.5\% of one-character misreads and usually pointed at the right cell. For the hardest
+case, a misread units digit, it caught 78\%; the usual tolerance catches 45\%. TEDS, a common table score, gives those
+wrong tables 0.999, so it cannot tell them from the right one. The blind spot is two lines
+swapped inside one group: the sum still holds. That is why there is a second reader.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\textwidth]{overlay_crop.png}
+\caption{The checker on the sample page. I changed land (土地, right column) from 705,403 to 705,408. One sum
+stops adding up (orange), and the checker asks to re-read two cells first (red); the error is one of them. Green
+cells are in sums that hold.}
+\end{figure}
+
+\section*{A held-out test with real answer keys}
+I drew 30 random earnings releases (決算短信) from the 487 that TDnet published with XBRL between 22 September and 22
+October 2026: 20 JP-GAAP consolidated, 5 standalone and 5 IFRS. The answer key for each page comes from the company's
+own XBRL, so no model made it. I froze the parser before scoring. That gives 58 balance-sheet pages with 2,972 numbers.
+
+\begin{table}[h]
+\centering\sffamily\footnotesize
+\caption{58 balance-sheet pages from 30 TDnet filings. A page is exact only if every row name, parent, number and
+header fact matches the XBRL answer key.}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Reader & \makecell[r]{Pages\\exact} & \makecell[r]{Numbers\\right} & \makecell[r]{Row names\\right}
+& \makecell[r]{Parents\\right} & Verified & \makecell[r]{Wrong but\\verified} & \makecell[r]{Time\\per page}\\
+\midrule
+A\,·\,PDF text layer & \textbf{50/58} & 2,970/2,972 & \textbf{99.9\%} & \textbf{99.9\%} & 27 & \textbf{0}
+& 0.15\,s, CPU\\
+B\,·\,PaddleOCR-VL-1.6 pipeline & 28/58 & \textbf{2,972/2,972} & 97.7\% & 99.0\% & 22 & 7 & 30\,s, T4\\
+B\,·\,same model, whole page & 0/58 & 913/2,972 & 41\%* & 19\%* & 2 & 2 & 27\,s, T4\\
+\bottomrule
+\end{tabular*}\par\vspace{2pt}
+{\raggedright *On the 46 pages for which it produced a table at all.\par}
+\end{table}
+
+What I learned:
+\begin{itemize}
+\item The text layer's 23 needless flags are all second pages of two-page balance sheets, whose sums start on the
+  page before.
+\item The image model read every single number right, and still got half the pages wrong, because of look-alike
+  characters in row names, mostly 繰延 read as 線延. This was the most useful surprise for me.
+\item The same model given the whole page at once, without cutting out regions first, got 0 of 58 pages: shrunk to fit
+  the model, the digits blur. The step around the model mattered more than the model.
+\end{itemize}
+
+\section*{A harder page: a real error, caught}
+The benchmark pages are clean PDFs. For a harder case, I gave reader B a screenshot of a trust bank's segment table:
+segments as columns, a two-level header, totals above their parts, and no text layer. The model dropped one row name
+and two cells of the total column (Figure~\ref{fig:segment}). The checker flagged all three, and from the numbers
+alone it still found the sums that hold the table together, including a subtraction (粗利益 = 経費 + 純益) and a sum
+across columns. On a Meiji-era Bank of Japan ledger, the same reader got all 60 values right, but the page stays
+flagged: it shows no unit and no section total, so the checker cannot confirm everything.
+
+\begin{figure}[h!]
+\centering
+\begin{minipage}[t]{0.47\textwidth}
+\vspace{0pt}
+\includegraphics[width=\linewidth]{segment_page.png}\par\vspace{2pt}
+{\sffamily\footnotesize (a) The page: a screenshot, no text layer.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\textwidth}
+\vspace{0pt}
+{\sffamily\footnotesize\raggedright\setlist{leftmargin=1em,itemsep=1pt,topsep=1pt}
+\input{segment_checks.tex}\par\vspace{4pt}
+(b) The checker's report.\par}
+\end{minipage}\par\vspace{8pt}
+{\sffamily\scriptsize
+\input{segment_table.tex}\par\vspace{1pt}
+\raggedright (c) What reader B produced. Red: the three problems the checker flagged.\par}
+\caption{A real reading error on an image-only page (PaddleOCR-VL-1.6 pipeline, Kaggle run). The checker does not
+know the missing words or numbers, but it knows that something is missing, and where.}\label{fig:segment}
+\end{figure}
+
+\section*{Limits}
+A real system would also need its own page finder. IFRS layouts are weak (5 of 10 pages exact). And there is no
+frontier-model comparison yet: I tried Gemini, but my free-tier API key was refused.
+
+\section*{Next steps}
+\begin{enumerate}
+\item Take row names from the text layer when there is one. Check names read from images against EDINET's official
+  list of account names: all 14 real misreads were one character away from a valid name.
+\item Link the pages of one statement. This should remove most of the false alarms.
+\item Draw a fresh test set, and add the other statements. Their answer keys are already in the same XBRL files.
+\end{enumerate}
+
+\section*{Why this could matter for Ur AI}
+Hundreds of earnings releases on TDnet each month, and every annual report on EDINET, come with XBRL, so exact
+answer keys are free and keep growing. Next to RCRR, which
+tests whether meaning survives, they would give an exact test of every number. The checker could also run behind
+Nebula: flag a doubtful table before a customer sees it, or act as a reward signal when fine-tuning an open model such
+as Nebula Sovereign.
+
+\end{document}

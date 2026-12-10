@@ -1,0 +1,38 @@
+{
+ "pip_cpu": {
+  "exit_code": 0,
+  "seconds": 7.0
+ },
+ "bench_keys": {
+  "exit_code": 0,
+  "seconds": 102.1
+ },
+ "pip_transformers": {
+  "exit_code": 0,
+  "seconds": 3.4
+ },
+ "reader_tf32": {
+  "exit_code": 0,
+  "seconds": 1614.1
+ },
+ "pip_paddle": {
+  "exit_code": 0,
+  "seconds": 435.9
+ },
+ "pip_paddleocr": {
+  "exit_code": 0,
+  "seconds": 21.3
+ },
+ "pip_restore_cuda_libs": {
+  "exit_code": 0,
+  "seconds": 262.3
+ },
+ "reader_paddle": {
+  "exit_code": 0,
+  "seconds": 1810.1
+ },
+ "bench_score": {
+  "exit_code": 0,
+  "seconds": 35.9
+ }
+}

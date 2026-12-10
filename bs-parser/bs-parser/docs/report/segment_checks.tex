@@ -1,0 +1,15 @@
+\textbf{Verdict: flagged}\par\smallskip
+Problems found:
+\begin{itemize}
+\item \textcolor{inkH}{a row of numbers without a label}
+\item \textcolor{inkH}{非金利収支: no value in 合計 (c9)}
+\item \textcolor{inkH}{子会社等: no value in 合計 (c9)}
+\end{itemize}\smallskip
+Sums found from the numbers alone (35 hold, 2 cannot be tested):
+\begin{itemize}
+\item 単体 = (no label) + 非金利収支 \textcolor{muted}{(holds in 8 columns, 1 untestable)}
+\item 連結業務粗利益 = 単体 + 子会社等 \textcolor{muted}{(holds in 8 columns, 1 untestable)}
+\item 連結業務粗利益 = 経費 + 連結実質業務純益 \textcolor{muted}{(holds in 9 columns)}
+\item 法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業 \textcolor{muted}{(holds in 10 rows)}
+\end{itemize}
+Rounding: truncation (切捨て) (inferred from the gaps)

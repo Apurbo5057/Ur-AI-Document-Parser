@@ -1,0 +1,13 @@
+row_id,level,kind,parent,path,label,label_en,unit,value_2025-11-20,value_2026-08-20
+r01,0,section,,純資産の部,純資産の部,Net assets,百万円,,
+r02,1,section,r01,純資産の部/株主資本,株主資本,Shareholders' equity,百万円,,
+r03,2,item,r02,純資産の部/株主資本/資本金,資本金,Share capital,百万円,2220,2220
+r04,2,item,r02,純資産の部/株主資本/資本剰余金,資本剰余金,Capital surplus,百万円,2853,2855
+r05,2,item,r02,純資産の部/株主資本/利益剰余金,利益剰余金,Retained earnings,百万円,9062,9214
+r06,2,item,r02,純資産の部/株主資本/自己株式,自己株式,Treasury shares,百万円,-205,-204
+r07,2,total,r02,純資産の部/株主資本/株主資本合計,株主資本合計,Total shareholders' equity,百万円,13931,14085
+r08,1,section,r01,純資産の部/評価・換算差額等,評価・換算差額等,,百万円,,
+r09,2,item,r08,純資産の部/評価・換算差額等/その他有価証券評価差額金,その他有価証券評価差額金,Valuation difference on available-for-sale securities,百万円,127,152
+r10,2,total,r08,純資産の部/評価・換算差額等/評価・換算差額等合計,評価・換算差額等合計,,百万円,127,152
+r11,1,total,r01,純資産の部/純資産合計,純資産合計,Total net assets,百万円,14058,14237
+r12,0,grand_total,,負債純資産合計,負債純資産合計,Total liabilities and net assets,百万円,27849,26397

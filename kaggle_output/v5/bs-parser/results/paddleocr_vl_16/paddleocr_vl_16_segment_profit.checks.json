@@ -1,0 +1,682 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -230.48,
+   "truncate": -13.8,
+   "round": -80.19
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 14
+  },
+  "sign": {},
+  "header": {
+   "pass": 3,
+   "fail": 1
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 63,
+  "in_some_check": 63,
+  "ratio": 1.0,
+  "uncovered": []
+ },
+ "verdict": "flagged",
+ "suspects": [],
+ "checks": [
+  {
+   "id": "discovered_across:c2:r01",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r01",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r01",
+     "c2"
+    ],
+    [
+     "r01",
+     "c3"
+    ],
+    [
+     "r01",
+     "c4"
+    ],
+    [
+     "r01",
+     "c5"
+    ]
+   ],
+   "printed": 111572,
+   "sum": 111571,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r02",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r02",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r02",
+     "c3"
+    ],
+    [
+     "r02",
+     "c4"
+    ],
+    [
+     "r02",
+     "c5"
+    ]
+   ],
+   "printed": 100903,
+   "sum": 100902,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r03",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r03",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r03",
+     "c3"
+    ],
+    [
+     "r03",
+     "c4"
+    ],
+    [
+     "r03",
+     "c5"
+    ]
+   ],
+   "printed": 39426,
+   "sum": 39425,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r04",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r04",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r04",
+     "c3"
+    ],
+    [
+     "r04",
+     "c4"
+    ],
+    [
+     "r04",
+     "c5"
+    ]
+   ],
+   "printed": 72146,
+   "sum": 72144,
+   "gap": 2,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r05",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r05",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r05",
+     "c3"
+    ],
+    [
+     "r05",
+     "c4"
+    ],
+    [
+     "r05",
+     "c5"
+    ]
+   ],
+   "printed": 11767,
+   "sum": 11766,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r06",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r06",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r06",
+     "c3"
+    ],
+    [
+     "r06",
+     "c4"
+    ],
+    [
+     "r06",
+     "c5"
+    ]
+   ],
+   "printed": 6555,
+   "sum": 6554,
+   "gap": 1,
+   "p": 0.6667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c2:r07",
+   "type": "discovered_across",
+   "column": "c2",
+   "row": "r07",
+   "target": "c2",
+   "terms": [
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "explain": "法人マーケット 部門 = 法人マーケット 不動産事業 + 法人マーケット 証券代行事業 + 法人マーケット 資産金融事業",
+   "cells": [
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r07",
+     "c3"
+    ],
+    [
+     "r07",
+     "c4"
+    ],
+    [
+     "r07",
+     "c5"
+    ]
+   ],
+   "printed": 4446,
+   "sum": 4446,
+   "gap": 0,
+   "p": 0.1667,
+   "allowed": [
+    0,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r01",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r01",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r01",
+     "c9"
+    ],
+    [
+     "r01",
+     "c1"
+    ],
+    [
+     "r01",
+     "c2"
+    ],
+    [
+     "r01",
+     "c6"
+    ],
+    [
+     "r01",
+     "c7"
+    ],
+    [
+     "r01",
+     "c8"
+    ]
+   ],
+   "printed": 569210,
+   "sum": 569209,
+   "gap": 1,
+   "p": 0.2167,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r02",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r02",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r02",
+     "c9"
+    ],
+    [
+     "r02",
+     "c1"
+    ],
+    [
+     "r02",
+     "c2"
+    ],
+    [
+     "r02",
+     "c6"
+    ],
+    [
+     "r02",
+     "c7"
+    ],
+    [
+     "r02",
+     "c8"
+    ]
+   ],
+   "printed": 306476,
+   "sum": 306474,
+   "gap": 2,
+   "p": 0.55,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r03",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r03",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r03",
+     "c9"
+    ],
+    [
+     "r03",
+     "c1"
+    ],
+    [
+     "r03",
+     "c2"
+    ],
+    [
+     "r03",
+     "c6"
+    ],
+    [
+     "r03",
+     "c7"
+    ],
+    [
+     "r03",
+     "c8"
+    ]
+   ],
+   "printed": 416578,
+   "sum": 416575,
+   "gap": 3,
+   "p": 0.2167,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r04",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r04",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r04",
+     "c9"
+    ],
+    [
+     "r04",
+     "c1"
+    ],
+    [
+     "r04",
+     "c2"
+    ],
+    [
+     "r04",
+     "c6"
+    ],
+    [
+     "r04",
+     "c7"
+    ],
+    [
+     "r04",
+     "c8"
+    ]
+   ],
+   "printed": 152632,
+   "sum": 152633,
+   "gap": -1,
+   "p": 0.2167,
+   "allowed": [
+    -2,
+    2
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r05",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r05",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r05",
+     "c9"
+    ],
+    [
+     "r05",
+     "c1"
+    ],
+    [
+     "r05",
+     "c2"
+    ],
+    [
+     "r05",
+     "c6"
+    ],
+    [
+     "r05",
+     "c7"
+    ],
+    [
+     "r05",
+     "c8"
+    ]
+   ],
+   "printed": 217539,
+   "sum": 217537,
+   "gap": 2,
+   "p": 0.55,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r06",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r06",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r06",
+     "c9"
+    ],
+    [
+     "r06",
+     "c1"
+    ],
+    [
+     "r06",
+     "c2"
+    ],
+    [
+     "r06",
+     "c6"
+    ],
+    [
+     "r06",
+     "c7"
+    ],
+    [
+     "r06",
+     "c8"
+    ]
+   ],
+   "printed": 49023,
+   "sum": 49020,
+   "gap": 3,
+   "p": 0.2167,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "discovered_across:c9:r07",
+   "type": "discovered_across",
+   "column": "c9",
+   "row": "r07",
+   "target": "c9",
+   "terms": [
+    "c1",
+    "c2",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "explain": "合計 = リテール部門 + 法人マーケット 部門 + 受託財産部門 + 市場部門 + その他",
+   "cells": [
+    [
+     "r07",
+     "c9"
+    ],
+    [
+     "r07",
+     "c1"
+    ],
+    [
+     "r07",
+     "c2"
+    ],
+    [
+     "r07",
+     "c6"
+    ],
+    [
+     "r07",
+     "c7"
+    ],
+    [
+     "r07",
+     "c8"
+    ]
+   ],
+   "printed": 30815,
+   "sum": 30813,
+   "gap": 2,
+   "p": 0.55,
+   "allowed": [
+    0,
+    4
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "fail",
+   "explain": "unit = None"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = segment_information"
+  },
+  {
+   "id": "header:period",
+   "status": "pass",
+   "explain": "period = 2023-03-31 (from the title: the columns are not periods)"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}

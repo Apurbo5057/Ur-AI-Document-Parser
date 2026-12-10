@@ -1,0 +1,478 @@
+{
+ "rounding": {
+  "mode_used": "unknown",
+  "inferred": "unknown",
+  "log_likelihood": {}
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 2
+  },
+  "sign": {
+   "pass": 10,
+   "fail": 6
+  },
+  "header": {
+   "pass": 4
+  },
+  "structure": {
+   "fail": 7
+  }
+ },
+ "coverage": {
+  "value_cells": 69,
+  "in_some_check": 6,
+  "ratio": 0.087,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "資産の部 流動資産 現金及び預金 受取手形・完成工事未収入金等 未成工事支出金 原材料及び貯備品 販売用不動産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "資産の部 流動資産 現金及び預金 受取手形・完成工事未収入金等 未成工事支出金 原材料及び貯備品 販売用不動産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": ""
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": ""
+   },
+   {
+    "row": "r09",
+    "column": "c1",
+    "label": "土地 土地"
+   },
+   {
+    "row": "r09",
+    "column": "c2",
+    "label": "土地 土地"
+   },
+   {
+    "row": "r10",
+    "column": "c1",
+    "label": "リース資産 減価償却累計額"
+   },
+   {
+    "row": "r10",
+    "column": "c2",
+    "label": "リース資産 減価償却累計額"
+   },
+   {
+    "row": "r11",
+    "column": "c1",
+    "label": "減価償却累計額"
+   },
+   {
+    "row": "r11",
+    "column": "c2",
+    "label": "減価償却累計額"
+   },
+   {
+    "row": "r12",
+    "column": "c1",
+    "label": "リース資産（純額）"
+   },
+   {
+    "row": "r12",
+    "column": "c2",
+    "label": "リース資産（純額）"
+   },
+   {
+    "row": "r13",
+    "column": "c1",
+    "label": "機械装置及び運搬具 減価償却累計額"
+   },
+   {
+    "row": "r13",
+    "column": "c2",
+    "label": "機械装置及び運搬具 減価償却累計額"
+   },
+   {
+    "row": "r14",
+    "column": "c1",
+    "label": "機械装置及び運搬具（純額）"
+   },
+   {
+    "row": "r14",
+    "column": "c2",
+    "label": "機械装置及び運搬具（純額）"
+   },
+   {
+    "row": "r15",
+    "column": "c1",
+    "label": "土地"
+   },
+   {
+    "row": "r15",
+    "column": "c2",
+    "label": "土地"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r01",
+   "column": "c1",
+   "label": "資産の部 流動資産 現金及び預金 受取手形・完成工事未収入金等 未成工事支出金 原材料及び貯備品 販売用不動産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物",
+   "text": "3,059,019"
+  },
+  {
+   "row": "r01",
+   "column": "c2",
+   "label": "資産の部 流動資産 現金及び預金 受取手形・完成工事未収入金等 未成工事支出金 原材料及び貯備品 販売用不動産 その他 貸倒引当金 流動資産合計 固定資産 有形固定資産 建物及び構築物",
+   "text": "3,319,769"
+  },
+  {
+   "row": "r11",
+   "column": "c1",
+   "label": "減価償却累計額",
+   "text": "871,666"
+  },
+  {
+   "row": "r11",
+   "column": "c2",
+   "label": "減価償却累計額",
+   "text": "916,513"
+  },
+  {
+   "row": "r16",
+   "column": "c1",
+   "label": "リース資産 減価償却累計額",
+   "text": "146,157"
+  },
+  {
+   "row": "r16",
+   "column": "c2",
+   "label": "リース資産 減価償却累計額",
+   "text": "101,632"
+  }
+ ],
+ "checks": [
+  {
+   "id": "net:r22:c1",
+   "type": "net",
+   "column": "c1",
+   "target": "r22",
+   "terms": [
+    "r20",
+    "r21"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却累計額",
+   "cells": [
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ]
+   ],
+   "printed": 52880,
+   "sum": 52880,
+   "gap": 0,
+   "p": 0.75,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "net:r22:c2",
+   "type": "net",
+   "column": "c2",
+   "target": "r22",
+   "terms": [
+    "r20",
+    "r21"
+   ],
+   "explain": "その他（純額） = その他 + 減価償却累計額",
+   "cells": [
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ]
+   ],
+   "printed": 44297,
+   "sum": 44297,
+   "gap": 0,
+   "p": 0.75,
+   "allowed": [
+    -1,
+    1
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sign:r01:c1",
+   "type": "sign",
+   "target": "r01",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r01:c2",
+   "type": "sign",
+   "target": "r01",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r10:c1",
+   "type": "sign",
+   "target": "r10",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r10:c2",
+   "type": "sign",
+   "target": "r10",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r11:c1",
+   "type": "sign",
+   "target": "r11",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r11:c2",
+   "type": "sign",
+   "target": "r11",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r13:c1",
+   "type": "sign",
+   "target": "r13",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r13:c2",
+   "type": "sign",
+   "target": "r13",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r16:c1",
+   "type": "sign",
+   "target": "r16",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r16:c2",
+   "type": "sign",
+   "target": "r16",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "fail"
+  },
+  {
+   "id": "sign:r21:c1",
+   "type": "sign",
+   "target": "r21",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r21:c2",
+   "type": "sign",
+   "target": "r21",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r32:c1",
+   "type": "sign",
+   "target": "r32",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r32:c2",
+   "type": "sign",
+   "target": "r32",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r35:c1",
+   "type": "sign",
+   "target": "r35",
+   "column": "c1",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r35:c2",
+   "type": "sign",
+   "target": "r35",
+   "column": "c2",
+   "rule": ">=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "pass",
+   "explain": "unit = 千円"
+  },
+  {
+   "id": "header:statement",
+   "status": "pass",
+   "explain": "statement = consolidated_balance_sheet"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2025-08-31', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "structure:label:r02",
+   "status": "fail",
+   "target": "r02",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r03",
+   "status": "fail",
+   "target": "r03",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r04",
+   "status": "fail",
+   "target": "r04",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r05",
+   "status": "fail",
+   "target": "r05",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r06",
+   "status": "fail",
+   "target": "r06",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r07",
+   "status": "fail",
+   "target": "r07",
+   "explain": "a row of numbers without a label"
+  },
+  {
+   "id": "structure:label:r08",
+   "status": "fail",
+   "target": "r08",
+   "explain": "a row of numbers without a label"
+  }
+ ]
+}

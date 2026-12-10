@@ -1,0 +1,534 @@
+{
+ "rounding": {
+  "mode_used": "truncate",
+  "inferred": "truncate",
+  "log_likelihood": {
+   "exact": -124.11,
+   "truncate": -75.3,
+   "round": -85.38
+  }
+ },
+ "summary": {
+  "arithmetic": {
+   "pass": 4,
+   "fail": 4
+  },
+  "sign": {
+   "pass": 2
+  },
+  "header": {
+   "pass": 3,
+   "fail": 2
+  },
+  "structure": {}
+ },
+ "coverage": {
+  "value_cells": 52,
+  "in_some_check": 32,
+  "ratio": 0.615,
+  "uncovered": [
+   {
+    "row": "r01",
+    "column": "c1",
+    "label": "流動負債 社債及び借入金"
+   },
+   {
+    "row": "r01",
+    "column": "c2",
+    "label": "流動負債 社債及び借入金"
+   },
+   {
+    "row": "r02",
+    "column": "c1",
+    "label": "営業債務及びその他の債務"
+   },
+   {
+    "row": "r02",
+    "column": "c2",
+    "label": "営業債務及びその他の債務"
+   },
+   {
+    "row": "r03",
+    "column": "c1",
+    "label": "リース負債"
+   },
+   {
+    "row": "r03",
+    "column": "c2",
+    "label": "リース負債"
+   },
+   {
+    "row": "r04",
+    "column": "c1",
+    "label": "その他の金融負債"
+   },
+   {
+    "row": "r04",
+    "column": "c2",
+    "label": "その他の金融負債"
+   },
+   {
+    "row": "r05",
+    "column": "c1",
+    "label": "未払法人所得税等"
+   },
+   {
+    "row": "r05",
+    "column": "c2",
+    "label": "未払法人所得税等"
+   },
+   {
+    "row": "r06",
+    "column": "c1",
+    "label": "引当金"
+   },
+   {
+    "row": "r06",
+    "column": "c2",
+    "label": "引当金"
+   },
+   {
+    "row": "r07",
+    "column": "c1",
+    "label": "その他の流動負債"
+   },
+   {
+    "row": "r07",
+    "column": "c2",
+    "label": "その他の流動負債"
+   },
+   {
+    "row": "r08",
+    "column": "c1",
+    "label": "流動負債合計"
+   },
+   {
+    "row": "r08",
+    "column": "c2",
+    "label": "流動負債合計"
+   },
+   {
+    "row": "r26",
+    "column": "c1",
+    "label": "非支配持分"
+   },
+   {
+    "row": "r26",
+    "column": "c2",
+    "label": "非支配持分"
+   },
+   {
+    "row": "r28",
+    "column": "c1",
+    "label": "負債及び資本合計"
+   },
+   {
+    "row": "r28",
+    "column": "c2",
+    "label": "負債及び資本合計"
+   }
+  ]
+ },
+ "verdict": "flagged",
+ "suspects": [
+  {
+   "row": "r18",
+   "column": "c1",
+   "label": "負債合計",
+   "text": "713,544"
+  },
+  {
+   "row": "r18",
+   "column": "c2",
+   "label": "負債合計",
+   "text": "707,310"
+  },
+  {
+   "row": "r27",
+   "column": "c1",
+   "label": "資本合計",
+   "text": "428,022"
+  },
+  {
+   "row": "r27",
+   "column": "c2",
+   "label": "資本合計",
+   "text": "428,814"
+  }
+ ],
+ "checks": [
+  {
+   "id": "sum:r17:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r17",
+   "terms": [
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "非流動負債合計 = sum of 非流動負債 lines",
+   "cells": [
+    [
+     "r17",
+     "c1"
+    ],
+    [
+     "r10",
+     "c1"
+    ],
+    [
+     "r11",
+     "c1"
+    ],
+    [
+     "r12",
+     "c1"
+    ],
+    [
+     "r13",
+     "c1"
+    ],
+    [
+     "r14",
+     "c1"
+    ],
+    [
+     "r15",
+     "c1"
+    ],
+    [
+     "r16",
+     "c1"
+    ]
+   ],
+   "printed": 389042,
+   "sum": 389040,
+   "gap": 2,
+   "p": 0.2363,
+   "allowed": [
+    0,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r17:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r17",
+   "terms": [
+    "r10",
+    "r11",
+    "r12",
+    "r13",
+    "r14",
+    "r15",
+    "r16"
+   ],
+   "explain": "非流動負債合計 = sum of 非流動負債 lines",
+   "cells": [
+    [
+     "r17",
+     "c2"
+    ],
+    [
+     "r10",
+     "c2"
+    ],
+    [
+     "r11",
+     "c2"
+    ],
+    [
+     "r12",
+     "c2"
+    ],
+    [
+     "r13",
+     "c2"
+    ],
+    [
+     "r14",
+     "c2"
+    ],
+    [
+     "r15",
+     "c2"
+    ],
+    [
+     "r16",
+     "c2"
+    ]
+   ],
+   "printed": 350545,
+   "sum": 350542,
+   "gap": 3,
+   "p": 0.4794,
+   "allowed": [
+    0,
+    6
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r25:c1",
+   "type": "sum",
+   "column": "c1",
+   "target": "r25",
+   "terms": [
+    "r20",
+    "r21",
+    "r22",
+    "r23",
+    "r24"
+   ],
+   "explain": "親会社の所有者に帰属する持分合計 = sum of 資本 lines",
+   "cells": [
+    [
+     "r25",
+     "c1"
+    ],
+    [
+     "r20",
+     "c1"
+    ],
+    [
+     "r21",
+     "c1"
+    ],
+    [
+     "r22",
+     "c1"
+    ],
+    [
+     "r23",
+     "c1"
+    ],
+    [
+     "r24",
+     "c1"
+    ]
+   ],
+   "printed": 415586,
+   "sum": 415586,
+   "gap": 0,
+   "p": 0.2167,
+   "allowed": [
+    -1,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "sum:r25:c2",
+   "type": "sum",
+   "column": "c2",
+   "target": "r25",
+   "terms": [
+    "r20",
+    "r21",
+    "r22",
+    "r23",
+    "r24"
+   ],
+   "explain": "親会社の所有者に帰属する持分合計 = sum of 資本 lines",
+   "cells": [
+    [
+     "r25",
+     "c2"
+    ],
+    [
+     "r20",
+     "c2"
+    ],
+    [
+     "r21",
+     "c2"
+    ],
+    [
+     "r22",
+     "c2"
+    ],
+    [
+     "r23",
+     "c2"
+    ],
+    [
+     "r24",
+     "c2"
+    ]
+   ],
+   "printed": 416531,
+   "sum": 416530,
+   "gap": 1,
+   "p": 0.55,
+   "allowed": [
+    -1,
+    3
+   ],
+   "status": "pass"
+  },
+  {
+   "id": "grand:r18:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r18",
+   "terms": [
+    "r17"
+   ],
+   "explain": "負債合計 = 非流動負債合計",
+   "cells": [
+    [
+     "r18",
+     "c1"
+    ],
+    [
+     "r17",
+     "c1"
+    ]
+   ],
+   "printed": 713544,
+   "sum": 389042,
+   "gap": 324502,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r18:c2",
+   "type": "grand",
+   "column": "c2",
+   "target": "r18",
+   "terms": [
+    "r17"
+   ],
+   "explain": "負債合計 = 非流動負債合計",
+   "cells": [
+    [
+     "r18",
+     "c2"
+    ],
+    [
+     "r17",
+     "c2"
+    ]
+   ],
+   "printed": 707310,
+   "sum": 350545,
+   "gap": 356765,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r27:c1",
+   "type": "grand",
+   "column": "c1",
+   "target": "r27",
+   "terms": [
+    "r25"
+   ],
+   "explain": "資本合計 = 親会社の所有者に帰属する持分合計",
+   "cells": [
+    [
+     "r27",
+     "c1"
+    ],
+    [
+     "r25",
+     "c1"
+    ]
+   ],
+   "printed": 428022,
+   "sum": 415586,
+   "gap": 12436,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "grand:r27:c2",
+   "type": "grand",
+   "column": "c2",
+   "target": "r27",
+   "terms": [
+    "r25"
+   ],
+   "explain": "資本合計 = 親会社の所有者に帰属する持分合計",
+   "cells": [
+    [
+     "r27",
+     "c2"
+    ],
+    [
+     "r25",
+     "c2"
+    ]
+   ],
+   "printed": 428814,
+   "sum": 416531,
+   "gap": 12283,
+   "p": 0.0,
+   "allowed": [
+    0,
+    0
+   ],
+   "status": "fail"
+  },
+  {
+   "id": "sign:r22:c1",
+   "type": "sign",
+   "target": "r22",
+   "column": "c1",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "sign:r22:c2",
+   "type": "sign",
+   "target": "r22",
+   "column": "c2",
+   "rule": "<=0",
+   "status": "pass"
+  },
+  {
+   "id": "header:unit",
+   "status": "fail",
+   "explain": "unit = None"
+  },
+  {
+   "id": "header:statement",
+   "status": "fail",
+   "explain": "statement = None"
+  },
+  {
+   "id": "header:period_dates",
+   "status": "pass",
+   "explain": "periods = ['2026-02-28', '2026-08-31']"
+  },
+  {
+   "id": "header:period_order",
+   "status": "pass",
+   "explain": "columns run oldest to newest"
+  },
+  {
+   "id": "header:columns",
+   "status": "pass",
+   "explain": "every number column has a heading"
+  }
+ ]
+}
